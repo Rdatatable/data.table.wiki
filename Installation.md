@@ -7,7 +7,7 @@ update.packages()                             # keep up to date
 ```
 <br>
 **Try latest development version from GitHub**<br>
-NB: Windows users should first install Rtools from <http://cran.r-project.org/bin/windows/Rtools/>
+NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).
 ```
 require(devtools)
 install_github("Rdatatable/data.table")
