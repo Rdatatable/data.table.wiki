@@ -1,4 +1,6 @@
 [[Home]]<br>
 [[Installation]]<br>
-[[Articles]]
+[[Articles]]<br>
+[[Tips and Tricks]]<br>
+[[Do's and Don'ts]]
 
