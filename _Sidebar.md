@@ -1,3 +1,3 @@
-Custom
-side
-bar
+Installation
+[[Articles]]
+
