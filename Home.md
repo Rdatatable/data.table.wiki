@@ -1,5 +1,5 @@
 <!-- --- title: data.table wiki -->
-Please add and edit at will!
+*Welcome to the data.table wiki. Feel free to add and edit at will!*
 
 Ported from [SciViews wiki](http://rwiki.sciviews.org/doku.php?id=packages:cran:data.table) on 22 Aug 2014 where it had been hosted for 6 years - thank you.
 
