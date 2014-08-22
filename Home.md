@@ -15,13 +15,6 @@ Ported from [SciViews wiki](http://rwiki.sciviews.org/doku.php?id=packages:cran:
   * [Stack Overflow data.table tag](http://stackoverflow.com/search?q=data.table)
   * [datatable-help mailing list](http://r.789695.n4.nabble.com/datatable-help-f2315188.html)
 
-```R
-> install.packages("data.table")   # install
-> library(data.table)              # load
-> help("data.table")               # read
-> update.packages()                # keep up to date
-```
-
 ## Tips and Tricks
 
 ### 1. How to update/remove columns of a data.table
