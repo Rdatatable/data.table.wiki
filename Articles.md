@@ -4,6 +4,7 @@ Date | Title | Author
 ---- | ----- | ------
 [2014.06](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesman
 [2014.05](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - The data.table module | Kamil Bartocha
+[2014.04](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | BRODIEG
 [2014.01](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
 [2013.09](http://www.r-statistics.com/2013/09/a-speed-test-comparison-of-plyr-data-table-and-dplyr/) | A speed comparison of plyr, data.table and dplyr | Jake Russ
 [2013.04](http://procomun.wordpress.com/2013/04/22/using-data-table-for-binning/) | Using data.table for binning | Oscar Perpiñán Lamigueiro
