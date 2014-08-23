@@ -1,4 +1,4 @@
-If you know of an article about data.table that may be of interest to others, please add it here.
+All these articles are either about data.table solely or mention it in a significant way. If you know of an article about data.table that may be of interest to others, please add it here.
 
 Date | Title | Author
 ---- | ----- | ------
