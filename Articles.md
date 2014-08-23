@@ -6,7 +6,9 @@ Date | Title | Author
 [2014.05](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - The data.table module | Kamil Bartocha
 [2014.04](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
 [2014.01](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
+[2013.12](http://lamages.blogspot.com/2013/12/review-kolner-r-meeting-13-december-2013.html) | Review: Kölner R Meeting 13 December 2013 | Markus Gesmann
 [2013.09](http://www.r-statistics.com/2013/09/a-speed-test-comparison-of-plyr-data-table-and-dplyr/) | A speed comparison of plyr, data.table and dplyr | Jake Russ
+[2013.08](http://news.mrdwab.com/2013/08/28/an-r-function-like-order-from-stata/) | An R function like “order” from Stata | Ananda Mahto
 [2013.06](http://allthingsr.blogspot.co.uk/2013/06/simulating-map-reduce-in-r-for-big-data.html) | Simulating Map-Reduce in R for Big Data Analysis Using Flights Data | Jitender Aswani
 [2013.06](http://statcompute.wordpress.com/2013/06/09/improve-the-efficiency-in-joining-data-with-index/) |  Improve The Efficiency in Joining Data with Index | statcompute
 [2013.04](http://procomun.wordpress.com/2013/04/22/using-data-table-for-binning/) | Using data.table for binning | Oscar Perpiñán Lamigueiro
