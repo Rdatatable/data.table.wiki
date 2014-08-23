@@ -3,6 +3,8 @@
 
 Ported from [SciViews wiki](http://rwiki.sciviews.org/doku.php?id=packages:cran:data.table) on 22 Aug 2014 where it had been hosted for 6 years - thank you.
 
+**Don't miss the pages in the side bar  ===========>**
+
   * Vignettes :
      * [10 minute quick start guide](http://datatable.r-forge.r-project.org/datatable-intro.pdf)
      * [Frequently asked questions](http://datatable.r-forge.r-project.org/datatable-faq.pdf)
