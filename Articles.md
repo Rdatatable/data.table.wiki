@@ -2,6 +2,7 @@ All these articles are either about data.table solely or mention it in a signifi
 
 Date | Title | Author
 ---- | ----- | ------
+[2014.07](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) | Dependencies of popular R packages | Andrie de Vries
 [2014.07](http://kbroman.wordpress.com/2014/07/02/2014-user-conference-days-1-2/) | 2014 useR! conference, days 1-2 | Karl Broman
 [2014.06](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesman
 [2014.06](http://www.exegetic.biz/blog/2014/06/concatenating-a-list-of-data-frames/?utm_source=rss&utm_medium=rss&utm_campaign=concatenating-a-list-of-data-frames) | Concatenating a list of data frames | Andrew
