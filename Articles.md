@@ -5,7 +5,7 @@ Date | Title | Author
 [2014.08](http://blog.r-enthusiasts.com/2014/08/22/pro-grammar-and-devel-hoper/) | Pro Grammar and Devel Hoper | Romain Francois
 [2014.07](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) | Dependencies of popular R packages | Andrie de Vries
 [2014.07](http://kbroman.wordpress.com/2014/07/02/2014-user-conference-days-1-2/) | 2014 useR! conference, days 1-2 | Karl Broman
-[2014.06](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesman
+[2014.06](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesmann
 [2014.06](http://www.exegetic.biz/blog/2014/06/concatenating-a-list-of-data-frames/?utm_source=rss&utm_medium=rss&utm_campaign=concatenating-a-list-of-data-frames) | Concatenating a list of data frames | Andrew
 [2014.05](http://www.information-management.com/blogs/r-finance-2014-10025690-1.html) | R/Finance 2014 | Steve Miller
 [2014.05](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - data.table and dcast | Kamil Bartocha
@@ -29,7 +29,7 @@ Date | Title | Author
 [2013.01](http://statcompute.wordpress.com/2013/01/01/efficiecy-of-extracting-rows-from-a-data-frame-in-r/) | Efficiecy of Extracting Rows from A Data Frame in R | statcompute
 [2013.01](http://statcompute.wordpress.com/2013/01/29/efficiency-in-joining-two-data-frames/) | Efficiency in Joining Two Data Frames | statcompute
 [2012.12](http://statcompute.wordpress.com/2012/12/29/surprising-performance-of-data-table-in-data-aggregation/) | Surprising Performance of data.table in Data Aggregation | Wensui Liu
-[2012.11](http://lamages.blogspot.com/2012/11/datatable-rocks-data-manipulation-fast.html) | Data.table rocks! Data manipulation the fast way in R | Markus Gesman
+[2012.11](http://lamages.blogspot.com/2012/11/datatable-rocks-data-manipulation-fast.html) | Data.table rocks! Data manipulation the fast way in R | Markus Gesmann
 [2012.10](http://freigeist.devmag.net/r/650-r-function-generate-a-panel-data-table-or-data-frame-to-fill-with-data.html) | Generate a panel data.table or data.frame to fill with data | Thiemo Fetzer
 [2012.06](http://lamages.blogspot.com/2012/06/transforming-subsets-of-data-in-r-with.html) | Transforming subsets of data in R with by, ddply and data.table | Markus Gesmann
 [2012.06](http://www.milanor.net/blog/?p=286) | Access data quickly and easily: data.table package | Anna Longari
