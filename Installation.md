@@ -1,5 +1,6 @@
 **Last version released to CRAN**
-```
+
+```R
 install.packages("data.table")                # install it
 require(data.table)                           # load it
 example(data.table)                           # run some examples
@@ -8,8 +9,9 @@ update.packages()                             # keep up to date
 ```
 <br>
 **Try latest development version from GitHub**<br>
-NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).
-```
+> NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).
+
+```R
 require(devtools)
 install_github("Rdatatable/data.table")
 
