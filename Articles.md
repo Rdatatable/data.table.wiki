@@ -8,7 +8,7 @@ Date | Title | Author
 [2014.01](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
 [2013.09](http://www.r-statistics.com/2013/09/a-speed-test-comparison-of-plyr-data-table-and-dplyr/) | A speed comparison of plyr, data.table and dplyr | Jake Russ
 [2013.06](http://allthingsr.blogspot.co.uk/2013/06/simulating-map-reduce-in-r-for-big-data.html) | Simulating Map-Reduce in R for Big Data Analysis Using Flights Data | Jitender Aswani
-[2013.06](http://statcompute.wordpress.com/2013/06/09/improve-the-efficiency-in-joining-data-with-index/)  Improve The Efficiency in Joining Data with Index | statcompute
+[2013.06](http://statcompute.wordpress.com/2013/06/09/improve-the-efficiency-in-joining-data-with-index/) |  Improve The Efficiency in Joining Data with Index | statcompute
 [2013.04](http://procomun.wordpress.com/2013/04/22/using-data-table-for-binning/) | Using data.table for binning | Oscar Perpiñán Lamigueiro
 [2013.03](http://xrgb.blogspot.co.uk/2013/03/rmark-datatable-merge-vs-core-merge.html) | RMark: data.table merge vs core merge | Xachriel
 [2013.02](http://www.dataparadigms.com/posts/2013/02/data-dot-frame-or-data-dot-table/) | data.table or data.frame? | DataParadigms
