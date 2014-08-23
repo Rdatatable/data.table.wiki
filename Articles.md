@@ -33,3 +33,4 @@ Date | Title | Author
 [2011.03](http://zvfak.blogspot.co.uk/2011/03/applying-functions-on-groups-sqldf-plyr.html) | Applying functions on groups: sqldf, plyr, doBy, aggregate or data.table ? | altuna
 [2011.03](http://zvfak.blogspot.com/2011/03/fastish-extraction-of-exon-locations.html) | Fast(ish) extraction of exon locations from a BED12 file using data.table | altuna
 [2011.03](data.table: an R package everyone should use) | data.table: an R package everyone should use | Jason
+[2011.02](http://www.information-management.com/blogs/open_source_R_bygroup_processing_data_management-10019778-1.html) | By-Group Processing, the R data.table and the Power of Open Source | Steve Millar
