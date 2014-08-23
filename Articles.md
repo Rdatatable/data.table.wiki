@@ -29,6 +29,7 @@ Date | Title | Author
 [2012.06](http://lamages.blogspot.com/2012/06/transforming-subsets-of-data-in-r-with.html) | Transforming subsets of data in R with by, ddply and data.table | Markus Gesmann
 [2012.06](http://www.milanor.net/blog/?p=286) | Access data quickly and easily: data.table package | Anna Longari
 [2012.05](http://www.r-statistics.com/2012/05/data-table-version-1-8-1-now-allowed-numeric-columns-and-big-number-via-bit64-in-keys/) | data.table 1.8.1 - Now allows numeric columns and big-number (via bit64) in keys!  | Branson Owen
+[2012.03](http://feeds.cybaea.net/~r/CybaeaData/~3/xXf6MBgxJM8/R-code-for-Chapter-2-of-Non_Life-Insurance-Pricing-with-GLM.html) | R code for Chapter 2 of Non-Life Insurance Pricing with GLM | Allan Engelhardt
 [2012.02](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html) | Elegant & fast data manipulation with data.table | Carl Boettiger
 [2011.08](http://www.r-statistics.com/2011/08/comparison-of-ave-ddply-and-data-table/) | Comparison of ave, ddply and data.table | Paul Hiemstra
 [2011.04](http://www.psychwire.co.uk/2011/04/data-aggregation-in-r-plyr-sqldf-and-data-table/) | Data Aggregation in R: plyr, sqldf and data.table | hayward
