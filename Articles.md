@@ -27,3 +27,4 @@ Date | Title | Author
 [2012.06](http://www.milanor.net/blog/?p=286) | Access data quickly and easily: data.table package | Anna Longari
 [2012.05](http://www.r-statistics.com/2012/05/data-table-version-1-8-1-now-allowed-numeric-columns-and-big-number-via-bit64-in-keys/) | data.table 1.8.1 - Now allows numeric columns and big-number (via bit64) in keys!  | Branson Owen
 [2012.02](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html) | Elegant & fast data manipulation with data.table | Carl Boettiger
+[2011.03](http://zvfak.blogspot.co.uk/2011/03/applying-functions-on-groups-sqldf-plyr.html) | Applying functions on groups: sqldf, plyr, doBy, aggregate or data.table ? | altuna
