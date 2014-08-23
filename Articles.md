@@ -4,6 +4,7 @@ Date | Title | Author
 ---- | ----- | ------
 [2014.06](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesman
 [2014.05](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - The data.table module | Kamil Bartocha
+[2014.05](http://fabiomarroni.wordpress.com/2014/05/02/reading-larga-data-tables-in-r/) | Reading large data tables in R | Fabio Marroni
 [2014.04](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
 [2014.02](http://statcompute.wordpress.com/2014/02/11/efficiency-of-importing-large-csv-files-in-r/) | Efficiency of Importing Large CSV Files in R | statcompute
 [2014.01](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
