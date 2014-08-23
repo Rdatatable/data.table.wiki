@@ -20,6 +20,7 @@ Date | Title | Author
 [2013.08](http://news.mrdwab.com/2013/08/28/an-r-function-like-order-from-stata/) | An R function like “order” from Stata | Ananda Mahto
 [2013.06](http://allthingsr.blogspot.co.uk/2013/06/simulating-map-reduce-in-r-for-big-data.html) | Simulating Map-Reduce in R for Big Data Analysis Using Flights Data | Jitender Aswani
 [2013.06](http://statcompute.wordpress.com/2013/06/09/improve-the-efficiency-in-joining-data-with-index/) |  Improve The Efficiency in Joining Data with Index | statcompute
+[2013.04](http://www.noamross.net/blog/2013/4/25/faster-talk.html) | FasteR! HigheR! StrongeR! – A Guide to Speeding Up R Code for Busy People | Noam Ross
 [2013.04](http://procomun.wordpress.com/2013/04/22/using-data-table-for-binning/) | Using data.table for binning | Oscar Perpiñán Lamigueiro
 [2013.03](http://xrgb.blogspot.co.uk/2013/03/rmark-datatable-merge-vs-core-merge.html) | RMark: data.table merge vs core merge | Xachriel
 [2013.02](http://www.dataparadigms.com/posts/2013/02/data-dot-frame-or-data-dot-table/) | data.table or data.frame? | DataParadigms
