@@ -2,6 +2,8 @@
 
 ![](https://static.licdn.com/scds/common/u/img/webpromo/btn_in_20x15.png)
 
+[[icons/twitter-bird-16x16.png]]
+
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
 src="http://c.statcounter.com/6237851/0/518c93ca/1/"
