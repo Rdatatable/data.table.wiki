@@ -8,7 +8,6 @@ Ported from [SciViews wiki](http://rwiki.sciviews.org/doku.php?id=packages:cran:
   * Vignettes :
      * [10 minute quick start guide](http://datatable.r-forge.r-project.org/datatable-intro.pdf)
      * [Frequently asked questions](http://datatable.r-forge.r-project.org/datatable-faq.pdf)
-     * [Timings of common tasks](http://datatable.r-forge.r-project.org/datatable-timings.pdf)
   * [data.table homepage](http://datatable.r-forge.r-project.org)
   * [CRAN status](http://cran.r-project.org/package=data.table)
   * [Stack Overflow data.table tag](http://stackoverflow.com/search?q=data.table)
