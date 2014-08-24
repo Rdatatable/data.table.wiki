@@ -38,7 +38,7 @@ Date | Title | Author
 [2012.02](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html) | Elegant & fast data manipulation with data.table | Carl Boettiger
 [2012.01](http://lamages.blogspot.co.uk/2012/01/say-it-in-r-with-by-apply-and-friends.html) | Say it in R with "by", "apply" and friends | Markus Gesmann
 [2011.08](http://www.r-statistics.com/2011/08/comparison-of-ave-ddply-and-data-table/) | Comparison of ave, ddply and data.table | Paul Hiemstra
-[2011.04](http://www.psychwire.co.uk/2011/04/data-aggregation-in-r-plyr-sqldf-and-data-table/) | Data Aggregation in R: plyr, sqldf and data.table | hayward
+[2011.04](http://www.psychwire.co.uk/2011/04/data-aggregation-in-r-plyr-sqldf-and-data-table/) | Data Aggregation in R: plyr, sqldf and data.table | Hayward Godwin
 [2011.03](http://zvfak.blogspot.co.uk/2011/03/applying-functions-on-groups-sqldf-plyr.html) | Applying functions on groups: sqldf, plyr, doBy, aggregate or data.table ? | altuna
 [2011.03](http://zvfak.blogspot.com/2011/03/fastish-extraction-of-exon-locations.html) | Fast(ish) extraction of exon locations from a BED12 file using data.table | altuna
 [2011.03](data.table: an R package everyone should use) | data.table: an R package everyone should use | Jason
