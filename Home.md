@@ -14,4 +14,7 @@ Ported from [SciViews wiki](http://rwiki.sciviews.org/doku.php?id=packages:cran:
   * [Stack Overflow data.table tag](http://stackoverflow.com/search?q=data.table)
   * [datatable-help mailing list](http://r.789695.n4.nabble.com/datatable-help-f2315188.html)
 
-<a href="http://uk.linkedin.com/pub/matthew-dowle/8/435/512" style="text-decoration:none;"><span style="font: 80% Arial,sans-serif; color:#0783B6;"><img src="https://static.licdn.com/scds/common/u/img/webpromo/btn_in_20x15.png" width="20" height="15" alt="View Matthew Dowle's LinkedIn profile" style="vertical-align:middle" border="0">View Matt Dowle's profile</span></a>
+![](https://static.licdn.com/scds/common/u/img/webpromo/btn_in_20x15.png) [Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)<br>
+[@MattDowle](https://twitter.com/MattDowle)
+[@arun_sriniv](https://twitter.com/arun_sriniv)
+
