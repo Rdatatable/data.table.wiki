@@ -44,4 +44,6 @@ Date | Title | Author
 [2011.03](data.table: an R package everyone should use) | data.table: an R package everyone should use | Jason
 [2011.02](http://www.information-management.com/blogs/open_source_R_bygroup_processing_data_management-10019778-1.html) | By-Group Processing, the R data.table and the Power of Open Source | Steve Miller
 
+<a href="http://uk.linkedin.com/pub/matthew-dowle/8/435/512" style="text-decoration:none;"><span style="font: 80% Arial,sans-serif; color:#0783B6;"><img src="https://static.licdn.com/scds/common/u/img/webpromo/btn_in_20x15.png" width="20" height="15" alt="View Matthew Dowle's LinkedIn profile" style="vertical-align:middle" border="0">View Matthew Dowle's profile</span></a>
+
 ![Alt Text](http://c.statcounter.com/6237851/0/518c93ca/1/)
