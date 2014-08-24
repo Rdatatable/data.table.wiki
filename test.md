@@ -3,6 +3,7 @@
 ![](https://static.licdn.com/scds/common/u/img/webpromo/btn_in_20x15.png)
 
 [[icons/twitter-bird-16x16.png]]
+[[icons/linkedin-16x16.png]]
 
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
