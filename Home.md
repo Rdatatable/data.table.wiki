@@ -15,6 +15,6 @@ Ported from [SciViews wiki](http://rwiki.sciviews.org/doku.php?id=packages:cran:
   * [datatable-help mailing list](http://r.789695.n4.nabble.com/datatable-help-f2315188.html)
 
 ![](https://static.licdn.com/scds/common/u/img/webpromo/btn_in_20x15.png) [Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)<br>
-[@MattDowle](https://twitter.com/MattDowle)
+[@MattDowle](https://twitter.com/MattDowle)<br>
 [@arun_sriniv](https://twitter.com/arun_sriniv)
 
