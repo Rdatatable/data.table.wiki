@@ -44,6 +44,11 @@ Date | Title | Author
 [2011.03](data.table: an R package everyone should use) | data.table: an R package everyone should use | Jason
 [2011.02](http://www.information-management.com/blogs/open_source_R_bygroup_processing_data_management-10019778-1.html) | By-Group Processing, the R data.table and the Power of Open Source | Steve Miller
 
+<a title="website statistics" href="http://statcounter.com/"
+target="_blank"><img
+src="http://c.statcounter.com/6237851/0/518c93ca/1/"
+alt="website statistics" style="border:none;"></a>
+
 <!-- Start of StatCounter Code -->
 <script type="text/javascript">
 var sc_project=6237851; 
