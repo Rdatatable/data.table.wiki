@@ -1,7 +1,7 @@
-[1E7](#1E7) [1E8](#1E8)
+[1E7](test#1E7) [1E8](test#1E8)
 #### 1E7
 [[bench/grouping.1E7.png]]
-[1E7](#1E7) [1E8](#1E8)
+[1E7](test#1E7) [1E8](test#1E8)
 ### 1E8
 [[bench/grouping.1E8.png]]
 
