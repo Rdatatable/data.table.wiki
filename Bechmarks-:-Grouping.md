@@ -46,7 +46,7 @@ system.time( DT[, lapply(.SD, mean), keyby=id4, .SDcols=7:9] )
 system.time( DT[, lapply(.SD, sum), keyby=id6, .SDcols=7:9] )
 system.time( DT[, lapply(.SD, sum), keyby=id6, .SDcols=7:9] )
 
-## data.table run
+## dplyr run
 $ R --vanilla
 require(dplyr)
 N=2e9; K=100
