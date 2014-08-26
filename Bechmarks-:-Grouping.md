@@ -15,7 +15,7 @@ Scroll to the bottom to find reproducible code and system info.
 [[bench/grouping.1E7.png]]
 ***
 
-Code to reproduce the timings above : 
+### Code to reproduce the timings above : 
 
 ```R
 ## data.table run
