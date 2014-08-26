@@ -18,6 +18,7 @@ Scroll to the bottom to find reproducible code and system info.
 Code to reproduce the timings above : 
 
 ```R
+## data.table run
 $ R --vanilla
 require(data.table)
 N=2e9; K=100
@@ -45,7 +46,7 @@ system.time( DT[, lapply(.SD, mean), keyby=id4, .SDcols=7:9] )
 system.time( DT[, lapply(.SD, sum), keyby=id6, .SDcols=7:9] )
 system.time( DT[, lapply(.SD, sum), keyby=id6, .SDcols=7:9] )
 
-
+## data.table run
 $ R --vanilla
 require(dplyr)
 N=2e9; K=100
