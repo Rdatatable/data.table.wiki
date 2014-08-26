@@ -1,4 +1,4 @@
-### 1. Don't subset .SD, use the columns directly or use .SDcols
+#### 1. Don't subset .SD, use the columns directly or use .SDcols
 
 NB : Timings updated with v1.8.2 (improves 3rd case dramatically)
 ```R
@@ -30,7 +30,7 @@ tables()
 NB: The motivation for `lapply` through a *subset* of `.SD` is when there are non-group column(s) in `DT` (such as `name` above). Otherwise you could just do `DT[,lapply(.SD,sum),by=grp]`.
 Subsetting `.SD` (as in `ans1`) is so much slower because a new copy of `.SD` for those columns is created for each and every group.
 
-### 2. For speed use := by group, don't transform() by group or cbind() afterwards
+#### 2. For speed use := by group, don't transform() by group or cbind() afterwards
 
 As from v1.8.2, := by group has been implemented. 
 
@@ -84,7 +84,7 @@ identical(ans1, DT)
 # [1] TRUE
 ```
 
-### 3. Method dispatch takes time.
+#### 3. Method dispatch takes time.
 
 When called repeatedly, it may be surprising to learn that `mean()` is inefficient compared to `sum()`. `mean()` is S3 generic which means it takes time to _dispatch_ to one of `methods(mean)`, usually `mean.default()`. Also, `mean.default()` contains a few lines of R before finally calling `.Internal(mean(x))`. `sum()` on the other hand is a _primitive_ function.
 
@@ -160,7 +160,7 @@ system.time(DT[,list(sum(x),sum(y)),by=list(grp1,grp2)])
 [1] TRUE
 ```
 
-### 5. Don't use colSums, use lapply on .SD
+#### 5. Don't use colSums, use lapply on .SD
 
 ```R
 > n=10000
