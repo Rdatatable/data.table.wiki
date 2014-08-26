@@ -17,9 +17,9 @@ Use the sidebar on the right to navigate.
 [[icons/linkedin-16x16.png]]
 [ Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)
 [[icons/twitter-bird-16x16.png]]
-[ @MattDowle](https://twitter.com/MattDowle/with_replies)
+[@MattDowle](https://twitter.com/MattDowle/with_replies)
 [[icons/twitter-bird-16x16.png]]
-[ @arun_sriniv](https://twitter.com/arun_sriniv/with_replies)
+[@arun_sriniv](https://twitter.com/arun_sriniv/with_replies)
 
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
