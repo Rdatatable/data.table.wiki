@@ -15,9 +15,9 @@ These queries can be chained together just by adding another one on the end:<br>
 Use the sidebar on the right to navigate.
 
 [[icons/linkedin-16x16.png]]
-[ Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)
+[ Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)`  `
 [[icons/twitter-bird-16x16.png]]
-[@MattDowle](https://twitter.com/MattDowle/with_replies)
+[@MattDowle](https://twitter.com/MattDowle/with_replies)`  `
 [[icons/twitter-bird-16x16.png]]
 [@arun_sriniv](https://twitter.com/arun_sriniv/with_replies)
 
