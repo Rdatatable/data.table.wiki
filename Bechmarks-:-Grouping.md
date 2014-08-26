@@ -23,15 +23,15 @@ require(data.table)
 N=2e9; K=100
 set.seed(1)
 DT <- data.table(
-  id1 = sample(sprintf("id%03d",1:K), N, TRUE),       # large groups
-  id2 = sample(sprintf("id%03d",1:K), N, TRUE),       # large groups
-  id3 = sample(sprintf("id%010d",1:(N/K)), N, TRUE),  # small groups
-  id4 = sample(K, N, TRUE),                           # large groups
-  id5 = sample(K, N, TRUE),                           # large groups
-  id6 = sample(N/K, N, TRUE),                         # small groups
-  v1 =  sample(5, N, TRUE),                           # int in range [1,5]
-  v2 =  sample(1e6, N, TRUE),                         # int in range [1,1e6]
-  v3 =  sample(round(runif(100,max=100),4), N, TRUE)  # numeric e.g. 23.5749
+  id1 = sample(sprintf("id%03d",1:K), N, TRUE),      # large groups (char)
+  id2 = sample(sprintf("id%03d",1:K), N, TRUE),      # large groups
+  id3 = sample(sprintf("id%010d",1:(N/K)), N, TRUE), # small groups
+  id4 = sample(K, N, TRUE),                          # large groups
+  id5 = sample(K, N, TRUE),                          # large groups
+  id6 = sample(N/K, N, TRUE),                        # small groups
+  v1 =  sample(5, N, TRUE),                          # int in range [1,5]
+  v2 =  sample(1e6, N, TRUE),                        # int in range [1,1e6]
+  v3 =  sample(round(runif(100,max=100),4), N, TRUE) # numeric e.g. 23.5749
 )
 cat("GB =", round(sum(gc()[,2])/1024, 3), "\n")
 system.time( DT[, sum(v1), keyby=id1] )
