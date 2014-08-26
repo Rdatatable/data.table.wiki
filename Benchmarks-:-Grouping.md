@@ -108,7 +108,7 @@ $ R
 
 ### System info
 
-```
+```bash
 $ lsb_release -a
 # No LSB modules are available.
 # Distributor ID:    Ubuntu
