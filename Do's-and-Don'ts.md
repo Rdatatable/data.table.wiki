@@ -88,18 +88,8 @@ identical(ans1, DT)
 
 When called repeatedly, it may be surprising to learn that `mean()` is inefficient compared to `sum()`. `mean()` is S3 generic which means it takes time to _dispatch_ to one of `methods(mean)`, usually `mean.default()`. Also, `mean.default()` contains a few lines of R before finally calling `.Internal(mean(x))`. `sum()` on the other hand is a _primitive_ function.
 
-For this reason `data.table` will optimize calls to `mean()` to call `.External(Cfastmean, x, FALSE)`. 
-
-From the news
-
-     mean() is now automatically optimized, #1231. This can speed up grouping
-        by 20 times when there are a large number of groups. See wiki point 3, which
-        is no longer needed to know. Turn off optimization by setting
-        options(datatable.optimize=0).
-
-
-When comparing data.table to other packages, please be aware of this. For examples see [this answer on StackOverflow](http://stackoverflow.com/questions/4322219/whats-the-fastest-way-to-merge-join-data-frames-in-r/4483202#4483202) and [this blog post](http://zvfak.blogspot.com/2011/03/applying-functions-on-groups-sqldf-plyr.html) and [this post on r-help](http://tolstoy.newcastle.edu.au/R/e10/help/10/06/10059.html).
-
+For this reason `data.table` will optimize calls to `mean()` automatically.  
+**TO DO. Revision needed here for v1.9.2**
 ```R
 library(data.table)
 n<-100000
