@@ -12,7 +12,7 @@ However, the main benefit is its natural syntax:
 These queries can be chained together just by adding another one on the end:
    `DT[...][...]`.
 
-Use the sidebar to navigate **============>**
+Use the sidebar to navigate.
 
 [[icons/linkedin-16x16.png]]
 [ Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)<br>
