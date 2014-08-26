@@ -14,14 +14,6 @@ These queries can be chained together just by adding another one on the end:
 
 Use the sidebar to navigate **============>**
 
-  * Vignettes :
-     * [10 minute quick start guide](http://datatable.r-forge.r-project.org/datatable-intro.pdf)
-     * [Frequently asked questions](http://datatable.r-forge.r-project.org/datatable-faq.pdf)
-  * [data.table homepage](http://datatable.r-forge.r-project.org)
-  * [CRAN status](http://cran.r-project.org/package=data.table)
-  * [Stack Overflow data.table tag](http://stackoverflow.com/search?q=data.table)
-  * [datatable-help mailing list](http://r.789695.n4.nabble.com/datatable-help-f2315188.html)
-
 [[icons/linkedin-16x16.png]]
 [ Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)<br>
 [[icons/twitter-bird-16x16.png]]
