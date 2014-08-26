@@ -17,7 +17,7 @@ Scroll to the bottom to find reproducible code and system info.
 
 Code to reproduce the timings above : 
 
-```
+```R
 $ R --vanilla
 require(data.table)
 N=2e9; K=100
