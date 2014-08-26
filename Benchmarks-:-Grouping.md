@@ -109,6 +109,8 @@ $ R --vanilla
 
 ### System info
 
+[Amazon EC2 r3.8large](https://aws.amazon.com/ec2/instance-types/)
+
 ```bash
 $ lsb_release -a
 # No LSB modules are available.
