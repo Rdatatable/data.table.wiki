@@ -72,80 +72,83 @@ system.time( DF %>% group_by(id4) %>% summarise_each(funs(mean), vars=7:9) )
 system.time( DF %>% group_by(id4) %>% summarise_each(funs(mean), vars=7:9) )
 system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
 system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
+```
 
+### R info
 
-System info
-===========
-
+```R
 $ R
-R version 3.1.1 (2014-07-10) -- "Sock it to Me"
-Copyright (C) 2014 The R Foundation for Statistical Computing
-Platform: x86_64-pc-linux-gnu (64-bit)
+# R version 3.1.1 (2014-07-10) -- "Sock it to Me"
+# Copyright (C) 2014 The R Foundation for Statistical Computing
+# Platform: x86_64-pc-linux-gnu (64-bit)
 
 > sessionInfo()
-R version 3.1.1 (2014-07-10)
-Platform: x86_64-pc-linux-gnu (64-bit)
+# R version 3.1.1 (2014-07-10)
+# Platform: x86_64-pc-linux-gnu (64-bit)
+# 
+# locale:
+#  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C
+#  [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8
+#  [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8
+#  [7] LC_PAPER=en_US.UTF-8       LC_NAME=C
+#  [9] LC_ADDRESS=C               LC_TELEPHONE=C
+# [11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C
 
-locale:
- [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C
- [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8
- [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8
- [7] LC_PAPER=en_US.UTF-8       LC_NAME=C
- [9] LC_ADDRESS=C               LC_TELEPHONE=C
-[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C
+# attached base packages:
+# [1] stats     graphics  grDevices utils     datasets  methods base
 
-attached base packages:
-[1] stats     graphics  grDevices utils     datasets  methods base
+# other attached packages:
+# [1] dplyr_0.2        data.table_1.9.2
+# 
+# loaded via a namespace (and not attached):
+# [1] assertthat_0.1 parallel_3.1.1 plyr_1.8.1     Rcpp_0.11.2 reshape2_1.4
+# [6] stringr_0.6.2  tools_3.1.1
+```
 
-other attached packages:
-[1] dplyr_0.2        data.table_1.9.2
+### System info
 
-loaded via a namespace (and not attached):
-[1] assertthat_0.1 parallel_3.1.1 plyr_1.8.1     Rcpp_0.11.2 reshape2_1.4
-[6] stringr_0.6.2  tools_3.1.1
->
-
+```
 $ lsb_release -a
-No LSB modules are available.
-Distributor ID:    Ubuntu
-Description:    Ubuntu 14.04 LTS
-Release:    14.04
-Codename:    trusty
+# No LSB modules are available.
+# Distributor ID:    Ubuntu
+# Description:    Ubuntu 14.04 LTS
+# Release:    14.04
+# Codename:    trusty
 
 $ uname -a
-Linux ip-172-31-33-222 3.13.0-29-generic #53-Ubuntu SMP
-Wed Jun 4 21:00:20 UTC 2014 x86_64 x86_64 x86_64 GNU/Linux
+# Linux ip-172-31-33-222 3.13.0-29-generic #53-Ubuntu SMP
+# Wed Jun 4 21:00:20 UTC 2014 x86_64 x86_64 x86_64 GNU/Linux
 
 $ lscpu
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                32
-On-line CPU(s) list:   0-31
-Thread(s) per core:    2
-Core(s) per socket:    8
-Socket(s):             2
-NUMA node(s):          2
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 62
-Stepping:              4
-CPU MHz:               2494.090
-BogoMIPS:              5049.01
-Hypervisor vendor:     Xen
-Virtualization type:   full
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              25600K
-NUMA node0 CPU(s):     0-7,16-23
-NUMA node1 CPU(s):     8-15,24-31
+# Architecture:          x86_64
+# CPU op-mode(s):        32-bit, 64-bit
+# Byte Order:            Little Endian
+# CPU(s):                32
+# On-line CPU(s) list:   0-31
+# Thread(s) per core:    2
+# Core(s) per socket:    8
+# Socket(s):             2
+# NUMA node(s):          2
+# Vendor ID:             GenuineIntel
+# CPU family:            6
+# Model:                 62
+# Stepping:              4
+# CPU MHz:               2494.090
+# BogoMIPS:              5049.01
+# Hypervisor vendor:     Xen
+# Virtualization type:   full
+# L1d cache:             32K
+# L1i cache:             32K
+# L2 cache:              256K
+# L3 cache:              25600K
+# NUMA node0 CPU(s):     0-7,16-23
+# NUMA node1 CPU(s):     8-15,24-31
 
 $ free -h
-             total       used       free     shared    buffers cached
-Mem:          240G       2.4G       237G       364K        60M 780M
--/+ buffers/cache:       1.6G       238G
-Swap:           0B         0B         0B
+#              total       used       free     shared    buffers cached
+# Mem:          240G       2.4G       237G       364K        60M 780M
+# -/+ buffers/cache:       1.6G       238G
+# Swap:           0B         0B         0B
 ```
 
 ![ ](http://c.statcounter.com/6237851/0/518c93ca/1/)
