@@ -78,7 +78,7 @@ system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
 ### R info
 
 ```R
-$ R
+$ R --vanilla
 # R version 3.1.1 (2014-07-10) -- "Sock it to Me"
 # Copyright (C) 2014 The R Foundation for Statistical Computing
 # Platform: x86_64-pc-linux-gnu (64-bit)
