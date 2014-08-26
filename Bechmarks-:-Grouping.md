@@ -1,7 +1,7 @@
 * The input data is randomly ordered. No pre-sort, no indexes, no key.
 * 5 simple queries are run similar to what a data analyst might do in practice; i.e., various ad hoc aggregations as the data is explored and investigated.
 * Each package is tested separately in its own fresh R session.
-* Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second time is displayed.
+* Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are displayed.
 * The results are compared and checked allowing for numeric tolerance and column name differences.
 
 Scroll to the bottom to find reproducible code and system info.
