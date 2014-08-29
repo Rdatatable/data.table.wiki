@@ -2,6 +2,7 @@ All these articles are either about data.table solely or mention it in a signifi
 
 Date | Title | Author
 ---- | ----- | ------
+[2014.08](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | [20min video] Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
 [2014.08](http://blog.r-enthusiasts.com/2014/08/22/pro-grammar-and-devel-hoper/) | Pro Grammar and Devel Hoper | Romain Francois
 [2014.07](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) | Dependencies of popular R packages | Andrie de Vries
 [2014.07](http://kbroman.wordpress.com/2014/07/02/2014-user-conference-days-1-2/) | 2014 useR! conference, days 1-2 | Karl Broman
