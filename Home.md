@@ -16,7 +16,7 @@ Use the sidebar on the right to navigate.
 NB : We recently moved from R-Forge to GitHub. Some content is still being ironed out.
 
 [[icons/linkedin-16x16.png]]
-[ Matt Dowle](http://uk.linkedin.com/pub/matthew-dowle/8/435/512)`  `
+[ Matt Dowle](http://uk.linkedin.com/pub/matt-dowle/8/435/512)`  `
 [[icons/twitter-bird-16x16.png]]
 [@MattDowle](https://twitter.com/MattDowle/with_replies)`  `
 [[icons/twitter-bird-16x16.png]]
