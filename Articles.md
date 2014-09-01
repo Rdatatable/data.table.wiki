@@ -1,46 +1,47 @@
-All these articles are either about data.table solely or mention it in a significant way, ordered by date. If you know of an article about data.table that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since apx 2009 on <http://www.r-bloggers.com/>.
+All these articles are either about data.table (**bold**) or mention it, ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since apx 2009 on <http://www.r-bloggers.com/>.
 
 Date | Title | Author
 ---- | ----- | ------
-[2014.08](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | [20min video] Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
+[2014.08](http://www.joyofdata.de/blog/mongodb-state-of-the-r-rmongodb/) | MongoDB – State of the R | Raffael Vogler
+[**2014.08**](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | [20min video] Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
 [2014.08](http://blog.r-enthusiasts.com/2014/08/22/pro-grammar-and-devel-hoper/) | Pro Grammar and Devel Hoper | Romain Francois
 [2014.07](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) | Dependencies of popular R packages | Andrie de Vries
 [2014.07](http://kbroman.wordpress.com/2014/07/02/2014-user-conference-days-1-2/) | 2014 useR! conference, days 1-2 | Karl Broman
-[2014.06](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesmann
+[**2014.06**](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesmann
 [2014.06](http://www.exegetic.biz/blog/2014/06/concatenating-a-list-of-data-frames/?utm_source=rss&utm_medium=rss&utm_campaign=concatenating-a-list-of-data-frames) | Concatenating a list of data frames | Andrew
 [2014.05](http://www.information-management.com/blogs/r-finance-2014-10025690-1.html) | R/Finance 2014 | Steve Miller
-[2014.05](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - data.table and dcast | Kamil Bartocha
+[**2014.05**](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - data.table and dcast | Kamil Bartocha
 [2014.05](http://fabiomarroni.wordpress.com/2014/05/02/reading-larga-data-tables-in-r/) | Reading large data tables in R | Fabio Marroni
-[2014.04](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
+[**2014.04**](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
 [2014.02](http://www.information-management.com/blogs/dueling-r-and-python-followup-10025293-1.html) | Dueling R and Python Followup | Steve Miller
 [2014.02](http://statcompute.wordpress.com/2014/02/11/efficiency-of-importing-large-csv-files-in-r/) | Efficiency of Importing Large CSV Files in R | statcompute
-[2014.01](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
-[2014.01](http://educate-r.org//2014/01/24/usePlyr/) | When I use plyr/dplyr/data.table | Educate-R
+[**2014.01**](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
+[**2014.01**](http://educate-r.org//2014/01/24/usePlyr/) | When I use plyr/dplyr/data.table | Educate-R
 [2013.12](http://lamages.blogspot.com/2013/12/review-kolner-r-meeting-13-december-2013.html) | Review: Kölner R Meeting 13 December 2013 | Markus Gesmann
-[2013.09](http://www.r-statistics.com/2013/09/a-speed-test-comparison-of-plyr-data-table-and-dplyr/) | A speed comparison of plyr, data.table and dplyr | Jake Russ
+[**2013.09**](http://www.r-statistics.com/2013/09/a-speed-test-comparison-of-plyr-data-table-and-dplyr/) | A speed comparison of plyr, data.table and dplyr | Jake Russ
 [2013.08](http://news.mrdwab.com/2013/08/28/an-r-function-like-order-from-stata/) | An R function like “order” from Stata | Ananda Mahto
 [2013.07](http://www.information-management.com/blogs/a-bottom-up-start-on-big-data-analytics-10024602-1.html) | A Bottom-up Start on Big Data Analytics | Steve Miller
 [2013.06](http://allthingsr.blogspot.co.uk/2013/06/simulating-map-reduce-in-r-for-big-data.html) | Simulating Map-Reduce in R for Big Data Analysis Using Flights Data | Jitender Aswani
 [2013.06](http://statcompute.wordpress.com/2013/06/09/improve-the-efficiency-in-joining-data-with-index/) |  Improve The Efficiency in Joining Data with Index | statcompute
 [2013.04](http://www.noamross.net/blog/2013/4/25/faster-talk.html) | FasteR! HigheR! StrongeR! – A Guide to Speeding Up R Code for Busy People | Noam Ross
-[2013.04](http://procomun.wordpress.com/2013/04/22/using-data-table-for-binning/) | Using data.table for binning | Oscar Perpiñán Lamigueiro
-[2013.03](http://xrgb.blogspot.co.uk/2013/03/rmark-datatable-merge-vs-core-merge.html) | RMark: data.table merge vs core merge | Xachriel
-[2013.02](http://www.dataparadigms.com/posts/2013/02/data-dot-frame-or-data-dot-table/) | data.table or data.frame? | DataParadigms
+[**2013.04**](http://procomun.wordpress.com/2013/04/22/using-data-table-for-binning/) | Using data.table for binning | Oscar Perpiñán Lamigueiro
+[**2013.03**](http://xrgb.blogspot.co.uk/2013/03/rmark-datatable-merge-vs-core-merge.html) | RMark: data.table merge vs core merge | Xachriel
+[**2013.02**](http://www.dataparadigms.com/posts/2013/02/data-dot-frame-or-data-dot-table/) | data.table or data.frame? | DataParadigms
 [2013.01](http://statcompute.wordpress.com/2013/01/29/another-benchmark-for-joining-two-data-frames/) | Another Benchmark for Joining Two Data Frames | statcompute
 [2013.01](http://statcompute.wordpress.com/2013/01/01/efficiecy-of-extracting-rows-from-a-data-frame-in-r/) | Efficiecy of Extracting Rows from A Data Frame in R | statcompute
 [2013.01](http://statcompute.wordpress.com/2013/01/29/efficiency-in-joining-two-data-frames/) | Efficiency in Joining Two Data Frames | statcompute
-[2012.12](http://statcompute.wordpress.com/2012/12/29/surprising-performance-of-data-table-in-data-aggregation/) | Surprising Performance of data.table in Data Aggregation | Wensui Liu
-[2012.11](http://lamages.blogspot.com/2012/11/datatable-rocks-data-manipulation-fast.html) | Data.table rocks! Data manipulation the fast way in R | Markus Gesmann
-[2012.10](http://freigeist.devmag.net/r/650-r-function-generate-a-panel-data-table-or-data-frame-to-fill-with-data.html) | Generate a panel data.table or data.frame to fill with data | Thiemo Fetzer
-[2012.06](http://lamages.blogspot.com/2012/06/transforming-subsets-of-data-in-r-with.html) | Transforming subsets of data in R with by, ddply and data.table | Markus Gesmann
-[2012.06](http://www.milanor.net/blog/?p=286) | Access data quickly and easily: data.table package | Anna Longari
-[2012.05](http://www.r-statistics.com/2012/05/data-table-version-1-8-1-now-allowed-numeric-columns-and-big-number-via-bit64-in-keys/) | data.table 1.8.1 - Now allows numeric columns and big-number (via bit64) in keys!  | Branson Owen
+[**2012.12**](http://statcompute.wordpress.com/2012/12/29/surprising-performance-of-data-table-in-data-aggregation/) | Surprising Performance of data.table in Data Aggregation | Wensui Liu
+[**2012.11**](http://lamages.blogspot.com/2012/11/datatable-rocks-data-manipulation-fast.html) | Data.table rocks! Data manipulation the fast way in R | Markus Gesmann
+[**2012.10**](http://freigeist.devmag.net/r/650-r-function-generate-a-panel-data-table-or-data-frame-to-fill-with-data.html) | Generate a panel data.table or data.frame to fill with data | Thiemo Fetzer
+[**2012.06**](http://lamages.blogspot.com/2012/06/transforming-subsets-of-data-in-r-with.html) | Transforming subsets of data in R with by, ddply and data.table | Markus Gesmann
+[**2012.06**](http://www.milanor.net/blog/?p=286) | Access data quickly and easily: data.table package | Anna Longari
+[**2012.05**](http://www.r-statistics.com/2012/05/data-table-version-1-8-1-now-allowed-numeric-columns-and-big-number-via-bit64-in-keys/) | data.table 1.8.1 - Now allows numeric columns and big-number (via bit64) in keys!  | Branson Owen
 [2012.03](http://feeds.cybaea.net/~r/CybaeaData/~3/xXf6MBgxJM8/R-code-for-Chapter-2-of-Non_Life-Insurance-Pricing-with-GLM.html) | R code for Chapter 2 of Non-Life Insurance Pricing with GLM | Allan Engelhardt
-[2012.02](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html) | Elegant & fast data manipulation with data.table | Carl Boettiger
+[**2012.02**](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html) | Elegant & fast data manipulation with data.table | Carl Boettiger
 [2012.01](http://lamages.blogspot.co.uk/2012/01/say-it-in-r-with-by-apply-and-friends.html) | Say it in R with "by", "apply" and friends | Markus Gesmann
-[2011.08](http://www.r-statistics.com/2011/08/comparison-of-ave-ddply-and-data-table/) | Comparison of ave, ddply and data.table | Paul Hiemstra
-[2011.04](http://www.psychwire.co.uk/2011/04/data-aggregation-in-r-plyr-sqldf-and-data-table/) | Data Aggregation in R: plyr, sqldf and data.table | Hayward Godwin
-[2011.03](http://zvfak.blogspot.co.uk/2011/03/applying-functions-on-groups-sqldf-plyr.html) | Applying functions on groups: sqldf, plyr, doBy, aggregate or data.table ? | altuna
-[2011.03](http://zvfak.blogspot.com/2011/03/fastish-extraction-of-exon-locations.html) | Fast(ish) extraction of exon locations from a BED12 file using data.table | altuna
-[2011.03](data.table: an R package everyone should use) | data.table: an R package everyone should use | Jason
-[2011.02](http://www.information-management.com/blogs/open_source_R_bygroup_processing_data_management-10019778-1.html) | By-Group Processing, the R data.table and the Power of Open Source | Steve Miller
+[**2011.08**](http://www.r-statistics.com/2011/08/comparison-of-ave-ddply-and-data-table/) | Comparison of ave, ddply and data.table | Paul Hiemstra
+[**2011.04**](http://www.psychwire.co.uk/2011/04/data-aggregation-in-r-plyr-sqldf-and-data-table/) | Data Aggregation in R: plyr, sqldf and data.table | Hayward Godwin
+[**2011.03**](http://zvfak.blogspot.co.uk/2011/03/applying-functions-on-groups-sqldf-plyr.html) | Applying functions on groups: sqldf, plyr, doBy, aggregate or data.table ? | altuna
+[**2011.03**](http://zvfak.blogspot.com/2011/03/fastish-extraction-of-exon-locations.html) | Fast(ish) extraction of exon locations from a BED12 file using data.table | altuna
+[**2011.03**](data.table: an R package everyone should use) | data.table: an R package everyone should use | Jason
+[**2011.02**](http://www.information-management.com/blogs/open_source_R_bygroup_processing_data_management-10019778-1.html) | By-Group Processing, the R data.table and the Power of Open Source | Steve Miller
