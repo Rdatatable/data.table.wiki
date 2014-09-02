@@ -2,6 +2,7 @@ All these articles are either about data.table (**bold**) or mention it, ordered
 
 Date | Title | Author
 ---- | ----- | ------
+[**2014.08**](http://www.wisdomandwonder.com/link/9024/data-table-for-r) | data.table for R | Grant Rettke
 [2014.08](http://www.joyofdata.de/blog/mongodb-state-of-the-r-rmongodb/) | MongoDB – State of the R | Raffael Vogler
 [**2014.08**](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | [20min video] Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
 [2014.08](http://blog.r-enthusiasts.com/2014/08/22/pro-grammar-and-devel-hoper/) | Pro Grammar and Devel Hoper | Romain Francois
