@@ -4,7 +4,7 @@
 * Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are plotted. The total runtime is also displayed.
 * The results are compared and checked allowing for numeric tolerance and column name differences.
 
-Scroll to the bottom to find reproducible code, system info and FAQ.
+Scroll down to find reproducible code, system info and FAQ.
 
 [[bench/grouping.2E9.png]]
 ***
