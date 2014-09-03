@@ -193,7 +193,7 @@ We are testing it, results soon.
 #### Why do the data.table commands use `keyby=` rather than `by=`?
 To match `dplyr`. `by=` in `data.table` returns the groups in the order they first appear in the dataset. (Apparently, Stata also has this feature.) It can be important when the data is grouped in blocks and the order those blocks appear has some meaning. But as far as we know `dplyr` has no equivalent; it always sorts the returned groups. `keyby=` is a `by=` followed by a `setkey` on the group columns in the result.
 
-#### Why did you run this benchmarks?
+#### Why did you run these benchmarks?
 To know what the facts are and to demonstrate what we think a decent benchmark for large data is. Also to gain feedback and ideas for improvement.
 
 #### Is 2 billion the limit?
