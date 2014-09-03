@@ -207,3 +207,8 @@ Yes probably, but we had to start somewhere. `sum` and `mean` benefit from advan
 
 #### Is it elapsed time that's measured?
 Strictly speaking, it's `user+sys`. Other unrelated tasks on the machine can affect `elapsed`, we believe. However, this server had so many CPUs and so much memory that `elapsed==user+sys` in all cases.
+
+#### What about if the groups aren't randomly shuffled but there's some clustering?
+Good question. All packages should be faster due to better cache efficiency. Some may benefit more than others and it'd be great to do that. Any volunteers?
+
+
