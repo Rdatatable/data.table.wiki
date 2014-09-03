@@ -211,3 +211,7 @@ Strictly speaking, it's `user+sys`. Other unrelated tasks on the machine can aff
 #### What if the groups aren't randomly shuffled but there's some clustering?
 Good question. All packages should be faster due to better cache efficiency. Some may benefit more than others and it'd be great to do that. Any volunteers? However, a feature of this benchmark is that it's a sum of 5 different queries. In real life, if groups are clustered then it can only be on one dimension (e.g. `(id,time)` or `(time,id)`, but not both). We're trying to capture that with this benchmark.
 
+#### How about `-flto` and similar extra flags?
+If there's evidence that it's worth the testing time we're happy to do so. Is there any downside to the extra flag? Why haven't the compiler developers included it in `-O3` already? It's a complicated topic; e.g. [What are your compiler flags?](http://blog.httrack.com/blog/2014/03/09/what-are-your-gcc-flags/).
+
+
