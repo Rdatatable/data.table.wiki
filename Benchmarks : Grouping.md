@@ -214,4 +214,6 @@ Good question. All packages should be faster due to better cache efficiency. Som
 #### How about `-flto` and similar extra flags?
 If there's evidence that it's worth the testing time we're happy to do so. Is there any downside to the extra flag? Why haven't the compiler developers included it in `-O3` already? It's a complicated topic; e.g. [What are your compiler flags?](http://blog.httrack.com/blog/2014/03/09/what-are-your-gcc-flags/).
 
+#### Base R's `mean` accumulates in `long double` precision where the machine supports it (and most do) and then does a second pass through the entire vector to adjust `mean(x)` by typically a very small amount to ensure that `sum(x-mean(x))` is minimized. What do these packages do?
+Both `data.table` and `dplyr` currently do a single pass `sum(x)/length(x)` where the `sum` is done in `long double` precision. They match base in terms of `long double` but don't do the second pass, currently. Feedback welcome.
 
