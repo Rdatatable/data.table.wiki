@@ -6,14 +6,11 @@
 
 Scroll to the bottom to find reproducible code and system info.
 
-[[bench/grouping.2E9.png]]
+[[bench/grouping.2E9.png|width=300px|height=300px]]
+[[bench/grouping.1E9.png|width=300px|height=300px]]
 ***
-[[bench/grouping.1E9.png]]
-***
-[[bench/grouping.1E8.png]]
-***
-[[bench/grouping.1E7.png]]
-***
+[[bench/grouping.1E8.png|width=300px|height=300px]]
+[[bench/grouping.1E7.png|width=300px|height=300px]]
 
 ### Code to reproduce the timings above : 
 
