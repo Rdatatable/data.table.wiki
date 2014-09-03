@@ -159,6 +159,6 @@ R by default compiles packages with `-g -O2`. So we place the following in `~/.R
 CFLAGS=-O3 -mtune=native
 CXXFLAGS=-O3 -mtune=native
 ```
-This can speed up by up to 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size.<br>
+This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. [We realise a single chart showing the percentage change would be better, but not a priority. We'll just go ahead with -O3.]<br>
 [[bench/grouping.1E9.O2.png|width=200px|height=200px]]
 [[bench/grouping.1E9.O3.png|width=200px|height=200px]]
