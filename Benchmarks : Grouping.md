@@ -4,7 +4,7 @@
 * Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are plotted. The total runtime is also displayed.
 * The results are compared and checked allowing for numeric tolerance and column name differences.
 
-Scroll to the bottom to find reproducible code and system info.
+Scroll to the bottom to find reproducible code, system info and FAQ.
 
 [[bench/grouping.2E9.png]]
 ***
@@ -192,4 +192,13 @@ We are testing it, results soon.
 
 #### Why do the data.table commands use `keyby=` rather than `by=`?
 To match `dplyr`. `by=` in `data.table` returns the groups in the order they first appear in the dataset. (Apparently, Stata also has this feature.) It can be important when the data is grouped in blocks and the order those blocks appear has some meaning. But as far as we know `dplyr` has no equivalent; it always sorts the returned groups. `keyby=` is a `by=` followed by a `setkey` on the group columns in the result.
+
+#### Why did you run this benchmarks?
+To know what the facts are and to demonstrate what we think a decent benchmark for large data is. Also to gain feedback and ideas for improvement.
+
+#### Is 2 billion the limit?
+Yes. `data.table` and we believe `data.frame` are both currently limited to 2^31 rows. To increase this limit we need to start using long vectors internally which were new in R 3.0.
+
+#### Why just grouping?
+Because we had to start somewhere. Joins and updates will follow.
 
