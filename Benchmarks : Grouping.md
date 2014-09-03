@@ -206,4 +206,4 @@ Because we had to start somewhere. Joins and updates will follow.
 Yes probably, but we had to start somewhere. `sum` and `mean` benefit from advanced optimizations in both packages. Adding, say, `median` is expected to give different results. As might `sum()+1` and other expressions that may be more difficult to optimize.
 
 #### Is it elapsed time that's measured?
-Strictly speaking, it's `user + sys`. Other unrelated tasks on the machine can affect `elapsed`, we believe. However, this server had so many CPUs and so much memory that `elapsed==user+sys` in all cases.
+Strictly speaking, it's `user+sys`. Other unrelated tasks on the machine can affect `elapsed`, we believe. However, this server had so many CPUs and so much memory that `elapsed==user+sys` in all cases.
