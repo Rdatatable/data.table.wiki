@@ -202,3 +202,6 @@ Yes. `data.table` and we believe `data.frame` are both currently limited to 2^31
 #### Why just grouping?
 Because we had to start somewhere. Joins and updates will follow.
 
+#### Is just testing `sum` and `mean` too simple?
+Yes probably, but we had to start somewhere. `sum` and `mean` benefit from advanced optimizations in both packages. Adding, say, `median` is expected to give different results. As might `sum()+1` and other expressions that may be more difficult to optimize.
+
