@@ -28,7 +28,7 @@ DT <- data.table(
   id5 = sample(K, N, TRUE),                          # large groups (int)
   id6 = sample(N/K, N, TRUE),                        # small groups (int)
   v1 =  sample(5, N, TRUE),                          # int in range [1,5]
-  v2 =  sample(1e6, N, TRUE),                        # int in range [1,1e6]
+  v2 =  sample(5, N, TRUE),                          # int in range [1,5]
   v3 =  sample(round(runif(100,max=100),4), N, TRUE) # numeric e.g. 23.5749
 )
 cat("GB =", round(sum(gc()[,2])/1024, 3), "\n")
@@ -151,14 +151,45 @@ $ free -h
 # Swap:           0B         0B         0B
 ```
 
-## FAQ
+### FAQ
 
-### What about compiler flags?
+#### What about compiler flags?
 R by default compiles packages with `-g -O2`. So we place the following in `~/.R/Makevars` : 
 ```
 CFLAGS=-O3 -mtune=native
 CXXFLAGS=-O3 -mtune=native
 ```
-This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. [We realise a single chart showing the percentage change would be better, but not a priority. We'll just go ahead with -O3.]<br>
+This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. [We realise a single chart showing the percentage change would be better, but not a priority. We'll just go ahead with -O3.]<br><br>
 [[bench/grouping.1E9.O2.png|width=200px|height=200px]]
 [[bench/grouping.1E9.O3.png|width=200px|height=200px]]
+
+#### Why not a single line chart rather than multiple bar plots for each size?
+Because we want to compare syntax too. The syntax is quite wide so a horizontal bar chart accommodates that text. The image can grow in height as more tests or packages are added whereas a line chart starts to become cluttered. The largest size is likely the most interesting; we don't expect many people to look at the smaller sizes.
+
+#### Shouldn't there be a `gc()` between each `system.time()`?
+`system.time()` already does that built-in. It has a `gcFirst` argument, by default `TRUE`. The time for that `gc` is excluded by `system.time`.
+
+#### Those costs are tiny. Are they the EC2 compute cost?
+Yes @ $0.30/hour as a spot instance. The machine specs are above. It was just to show how accessible and cheap large RAM on-demand machines can be.
+
+#### What about comparing memory usage too?
+Yes we'd like to but didn't know how to measure that via the command line. This looks perfect:  <https://github.com/gsauthof/cgmemtime>.
+
+#### Does either package have a parallel option?
+Not currently. There are 32 CPU's on this machine and only one is being used, so that's an obvious thing to address.
+
+#### How does SQL compare?
+We'll try and test. Contributed tests are more than welcome.
+
+#### Is dplyr faster with a database backend?
+Likely it depends on which database backend. Feel like testing it?
+
+#### How does Python's Pandas compare?
+We are testing it, results soon.
+
+#### Has anything else changed?
+`v2` was originally `sample(1e6, N, TRUE)` but the size of these ints caused `sum(v2)` in test 5 to overflow. R detects this and coerces to `numeric`.  To keep things simple we changed it to `sample(5, N, TRUE)` just like `v1`.
+
+#### Why do the data.table commands use `keyby=` rather than `by=`?
+To match `dplyr`. `by=` in `data.table` returns the groups in the order they first appear in the dataset. This can be important when the data is grouped in blocks and the order those blocks appears has some meaning. But as far as we know `dplyr` has no equivalent; it always sorts the returned groups. `keyby=` is a `by=` followed by a `setkey` on the group columns in the result.
+
