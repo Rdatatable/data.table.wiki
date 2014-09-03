@@ -209,5 +209,5 @@ Yes probably, but we had to start somewhere. `sum` and `mean` benefit from advan
 Strictly speaking, it's `user+sys`. Other unrelated tasks on the machine can affect `elapsed`, we believe. However, this server had so many CPUs and so much memory that `elapsed==user+sys` in all cases.
 
 #### What if the groups aren't randomly shuffled but there's some clustering?
-Good question. All packages should be faster due to better cache efficiency. Some may benefit more than others and it'd be great to do that. Any volunteers? However, a feature of this benchmark is that its a sum of 5 different queries. In real life, if groups are clustered then it can only be on one dimension (e.g. `id,time` or `time,id`, but not both). We're trying to convey that with this benchmark.
+Good question. All packages should be faster due to better cache efficiency. Some may benefit more than others and it'd be great to do that. Any volunteers? However, a feature of this benchmark is that it's a sum of 5 different queries. In real life, if groups are clustered then it can only be on one dimension (e.g. `id,time` or `time,id`, but not both). We're trying to capture that with this benchmark.
 
