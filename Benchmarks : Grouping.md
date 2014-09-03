@@ -8,9 +8,9 @@ Scroll down to find reproducible code, system info and FAQ.
 
 [[bench/grouping.2E9.png]]
 ***
-Smaller tests : [1E7](../bench/grouping.1E7.png)
-[1E8](../bench/grouping.1E8.png)
-[1E9](../bench/grouping.1E9.png)
+Smaller tests : [1E7](bench/grouping.1E7.png)
+[1E8](bench/grouping.1E8.png)
+[1E9](bench/grouping.1E9.png)
 
 ### Code to reproduce the timings above : 
 
