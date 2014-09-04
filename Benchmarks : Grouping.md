@@ -225,7 +225,7 @@ It would be great to add a comparison for 1E7 rows. We expect the scale to be ho
 * as you can see from the answer about `mean` above, they are sometimes not precisely the same as base R. This is the same reason `fread` hasn't replaced `read.csv`, because it isn't yet a drop in replacement (ability to read from connections being the main difference).
 * it isn't just speed but both packages prefer a different syntax to base R
 * a lot of new code at C level would need to be added to R itself and a large amount of testing and risk of breakage (5,000 dependent packages on CRAN). To date there hasn't been the will or the time.
-* packages are a fantastic way to allow progress without breaking base R and its dependants.
+* packages are a fantastic way to allow progress without breaking base R and its dependents.
 
 #### Why do you use `sum(gc()[,2])` rather than `object.size()`?
 `object.size()` is an estimate and is quite slow. Since each package is tested in a fresh and minimal `R --vanilla` session, `sum(gc()[,2]` is actually how much RAM that R session has consumed. It includes the increased size of R's global string cache and accounts for the efficiency of R only saving unique strings once. The size of the entire R session is the important thing for large data if you have other R sessions (or other non-R jobs) running on the same machine at the same time. This figure matches very closely to what   `htop` displays for the R process; i.e. 100GB +/- 0.5GB.
