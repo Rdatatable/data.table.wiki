@@ -228,7 +228,7 @@ It would be great to add a comparison for 1E7 rows. We expect the scale to be ho
 * packages are a fantastic way to allow progress without breaking base R and its dependants.
 
 #### Have all these questions really been asked?
-Yes they have. This is why this is a wiki page, so we could improve the benchmark and easily add to this FAQ as comments and suggestions come in.
+Yes they have. This is why this is a wiki page, so we could improve the benchmark and easily add to this FAQ as comments and suggestions come in. Even this one was asked.
 
 #### How do I contact you?
 Matt Dowle; mdowle at mdowle.plus.com
