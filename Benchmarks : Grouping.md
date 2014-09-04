@@ -217,11 +217,19 @@ If there's evidence that it's worth the testing time we're happy to do so. Is th
 #### Base R's `mean` accumulates in `long double` precision where the machine supports it (and most do) and then does a second pass through the entire vector to adjust `mean(x)` by typically a very small amount to ensure that `sum(x-mean(x))` is minimized. What do these packages do?
 Both `data.table` and `dplyr` currently do a single pass `sum(x)/length(x)` where the `sum` is done in `long double` precision. They match base in terms of `long double` but don't do the second pass, currently. Feedback welcome.
 
-#### What about base functions?
+#### What about base R grouping functions?
 It would be great to add a comparison for 1E7 rows. We expect the scale to be hours or possibly days for 2E9.
 
-#### Why is this a wiki rather than a blog?
-Because it's a work in progress and we're modifying it as comments and suggestions come in.
+#### Why haven't the faster methods been incorporated into R itself?
+* data.table and dplyr are still developing and not yet fully mature
+* as you can see from the answer about `mean` above, they are sometimes not precisely the same as base R. This is the same reason `fread` hasn't replaced `read.csv`, because it isn't yet a drop in replacement (ability to read from connections being the main difference).
+* it isn't just speed but both packages prefer a different syntax to base R
+* a lot of new code at C level would need to be added to R itself and a large amount of testing and risk of breakage (5,000 dependent packages on CRAN). To date there hasn't been the will or the time.
+* packages are a fantastic way to allow progress without breaking base R and its dependants.
+
+#### Have all these questions really been asked?
+Yes they have. This is why this is a wiki page, so we could improve the benchmark and easily add to this FAQ as comments and suggestions come in.
 
 #### How do I contact you?
 Matt Dowle; mdowle at mdowle.plus.com
+
