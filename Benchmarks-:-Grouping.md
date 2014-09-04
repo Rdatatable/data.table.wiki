@@ -56,7 +56,7 @@ DF <- data.frame(stringsAsFactors=FALSE,
   id5 = sample(K, N, TRUE),                         
   id6 = sample(N/K, N, TRUE),                       
   v1 =  sample(5, N, TRUE),                         
-  v2 =  sample(1e6, N, TRUE),                       
+  v2 =  sample(5, N, TRUE),                       
   v3 =  sample(round(runif(100,max=100),4), N, TRUE)
 )
 cat("GB =", round(sum(gc()[,2])/1024, 3), "\n")
