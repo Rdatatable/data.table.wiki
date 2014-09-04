@@ -217,3 +217,11 @@ If there's evidence that it's worth the testing time we're happy to do so. Is th
 #### Base R's `mean` accumulates in `long double` precision where the machine supports it (and most do) and then does a second pass through the entire vector to adjust `mean(x)` by typically a very small amount to ensure that `sum(x-mean(x))` is minimized. What do these packages do?
 Both `data.table` and `dplyr` currently do a single pass `sum(x)/length(x)` where the `sum` is done in `long double` precision. They match base in terms of `long double` but don't do the second pass, currently. Feedback welcome.
 
+#### What about base functions?
+It would be great to add a comparison for 1E7 rows. We expect the scale to be hours or possibly days for 2E9.
+
+#### Why is this a wiki rather than a blog?
+Because it's a work in progress and we're modifying it as comments and suggestions come in.
+
+#### How do I contact you?
+Matt Dowle; mdowle at mdowle.plus.com
