@@ -201,10 +201,10 @@ To know what the facts are and to demonstrate what we think a decent benchmark f
 Yes. `data.table` and we believe `data.frame` are both currently limited to 2^31 rows. To increase this limit we need to start using long vectors internally which were new in R 3.0.0.
 
 #### Why just grouping?
-Because we had to start somewhere. Joins and updates will follow.
+Because we had to start somewhere. Joins, updates and selecting subsets will follow.
 
 #### Is just testing `sum` and `mean` too simple?
-Yes probably, but we had to start somewhere. `sum` and `mean` benefit from advanced optimizations in both packages. Adding, say, `median` is expected to give different results. As might `sum()+1` and other expressions that may be more difficult to optimize.
+Yes. `sum` and `mean` benefit from advanced optimizations in both packages. Adding, say, `median` is expected to give different results. As might `sum()+1` and other expressions that are very commonly needed in practice but are more difficult to optimize. Doing `sum()` by group first then adding `1` afterwards can be dramatically faster for this reason.
 
 #### Is it elapsed time that's measured?
 Strictly speaking, it's `user+sys`. Other unrelated tasks on the machine can affect `elapsed`, we believe. However, this server had so many CPUs and so much memory that `elapsed==user+sys` in all cases.
