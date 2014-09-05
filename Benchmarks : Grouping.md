@@ -1,8 +1,9 @@
 * The input data is randomly ordered. No pre-sort. No indexes. No key.
-* 5 simple queries are run.  Similar to what a data analyst might do in practice; i.e., various ad hoc aggregations as the data is explored and investigated.
+* 5 simple queries are run.  Similar to what a data analyst might do in practice; i.e., various ad hoc aggregations as the data is explored and investigated. Large groups and small groups in different columns of different types.
 * Each package is tested separately in its own fresh R session.
 * Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are plotted. The total runtime is also displayed.
 * The results are compared and checked allowing for numeric tolerance and column name differences.
+* It is the toughest test we can think of but happens to be realistic and very common.
 
 Scroll down to find reproducible code, system info and FAQ.
 
@@ -178,11 +179,11 @@ Yes we'd like to but didn't know how to measure that via the command line. This 
 #### Does either package have a parallel option?
 Not currently. There are 32 CPU's on this machine and only one is being used, so that's an obvious thing to address.
 
-#### How does SQL compare?
-We'll try and test. Contributed tests are more than welcome.
+#### What if the groups aren't randomly shuffled but there's some clustering?
+All packages should be faster due to better L2/L3 cache efficiency. Some may benefit more than others and it'd be great to test that. Any volunteers? However, a feature of this benchmark is that it's a sum of 5 different queries. In real life, if groups are clustered then it can only be on one dimension (e.g. `(id,time)` or `(time,id)`, but not both). We're trying to capture that with this benchmark.
 
-#### Is dplyr faster with a database backend?
-Likely it depends on which database backend. Feel like testing it?
+#### How does SQL compare, what about indexes and is `dplyr` faster with a database backend?
+This would be great to investigate. Any volunteers? The time and space to create indexes vs the subsequent faster grouping times should be reported separately. `data.table`'s `setkey` is like a primary clustered key in SQL. The key is the physical row order in RAM and is very L2/L3 cache efficient when grouping those columns. `dplyr` would also be faster on a `data.frame` if the groups are contiguous in RAM for the same reason. But recall that the benchmark's 5 queries are designed to test grouping in several different columns. So just one ordering or one index would be insufficient. This is why we're working on secondary keys (`set2key`) analogous to CREATE INDEX in SQL. Two types of SQL database should be tested: [row-store](http://en.wikipedia.org/wiki/Relational_database_management_system) and [column-store](http://en.wikipedia.org/wiki/List_of_column-oriented_DBMSes). If they have in-memory options those should be selected since disk will always be slower than RAM. Both `data.table` and `data.frame` are in-memory column stores limited by RAM. 240GB is the biggest EC2 machine available currently which we used for these results. On the other hand, a database can of course can store and query many TB and the data can persist on disk.<br>
 
 #### How does Python's Pandas compare?
 We are testing it, results soon.
@@ -207,9 +208,6 @@ Yes probably, but we had to start somewhere. `sum` and `mean` benefit from advan
 
 #### Is it elapsed time that's measured?
 Strictly speaking, it's `user+sys`. Other unrelated tasks on the machine can affect `elapsed`, we believe. However, this server had so many CPUs and so much memory that `elapsed==user+sys` in all cases.
-
-#### What if the groups aren't randomly shuffled but there's some clustering?
-Good question. All packages should be faster due to better cache efficiency. Some may benefit more than others and it'd be great to do that. Any volunteers? However, a feature of this benchmark is that it's a sum of 5 different queries. In real life, if groups are clustered then it can only be on one dimension (e.g. `(id,time)` or `(time,id)`, but not both). We're trying to capture that with this benchmark.
 
 #### How about `-flto` and similar extra flags?
 If there's evidence that it's worth the testing time we're happy to do so. Is there any downside to the extra flag? Why haven't the compiler developers included it in `-O3` already? It's a complicated topic; e.g. [What are your compiler flags?](http://blog.httrack.com/blog/2014/03/09/what-are-your-gcc-flags/).
