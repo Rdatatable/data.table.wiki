@@ -226,7 +226,7 @@ It would be great to add a comparison for 1E7 rows. We expect the scale to be ho
 * packages are a fantastic way to allow progress without breaking base R and its dependants.
 
 #### Why do you use `sum(gc()[,2])` rather than `object.size()`?
-`object.size()` is an estimate and is quite slow. Since each package is tested in a fresh and minimal `R --vanilla` session, `sum(gc()[,2]` is actually how much RAM that R session has consumed. It includes the increased size of R's global string cache and accounts for the efficiency of R only saving unique strings once. The size of the entire R session is the important thing for large data if you have other R sessions (or other non-R jobs) running on the same machine at the same time. This figure matches very closely to what   `htop` displays for the R process; i.e. 100GB +/- 0.5GB.
+`object.size()` is an estimate and quite slow (`pryr::object_size()` is better) but also since each package is tested in a fresh and minimal `R --vanilla` session, `sum(gc()[,2]` is actually how much RAM that R session has consumed. It includes the increased size of R's global string cache and accounts for the efficiency of R only saving unique strings once. The size of the entire R session is the important thing for large data if you have other R sessions (or other non-R jobs) running on the same machine at the same time. This figure matches very closely to what   `htop` displays for the R process; i.e. 100GB +/- 0.5GB.
 
 #### Have all these questions really been asked?
 Yes they have. Even this question was asked. This is why this is a wiki page, so we could improve the benchmark and easily add to this FAQ as comments and suggestions come in.
