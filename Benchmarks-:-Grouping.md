@@ -192,13 +192,13 @@ We are testing it, results soon.
 `v2` was originally `sample(1e6, N, TRUE)` but the size of these ints caused `sum(v2)` in test 5 to overflow. R detects this and coerces to `numeric`.  To keep things simple we changed it to `sample(5, N, TRUE)` just like `v1`.
 
 #### Why do the data.table commands use `keyby=` rather than `by=`?
-To match `dplyr`. `by=` in `data.table` returns the groups in the order they first appear in the dataset. (Apparently, Stata also has this feature.) It can be important when the data is grouped in blocks and the order those blocks appear has some meaning. But as far as we know `dplyr` has no equivalent; it always sorts the returned groups. `keyby=` is a `by=` followed by a `setkey` on the group columns in the result.
+To match `dplyr`. `by=` in `data.table` returns the groups in the order they first appear in the dataset. This can be handy when the data is grouped in blocks and the order those blocks appear has some meaning to be preserved. As far as we know `dplyr` has no equivalent; it always sorts the returned groups. `keyby=` is a `by=` followed by a `setkey` on the group columns in the result.
 
 #### Why did you run these benchmarks?
 To know what the facts are and to demonstrate what we think a decent benchmark for large data is. Also to gain feedback and ideas for improvement.
 
 #### Is 2 billion the limit?
-Yes. `data.table` and we believe `data.frame` are both currently limited to 2^31 rows. To increase this limit we need to start using long vectors internally which were new in R 3.0.
+Yes. `data.table` and we believe `data.frame` are both currently limited to 2^31 rows. To increase this limit we need to start using long vectors internally which were new in R 3.0.0.
 
 #### Why just grouping?
 Because we had to start somewhere. Joins and updates will follow.
