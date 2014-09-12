@@ -7,11 +7,11 @@
 
 Scroll down to find reproducible code, system info and FAQ.
 
-[[bench/grouping.2E9.png]]
+[[bench/grouping.1E9.png]]
 ***
-Smaller tests : [1E7](bench/grouping.1E7.png)
+Smaller sizes : [1E7](bench/grouping.1E7.png)
 [1E8](bench/grouping.1E8.png)
-[1E9](bench/grouping.1E9.png)
+and larger : [2E9](bench/grouping.2E9.png) (pandas MemoryError; data.table and dplyr ok)
 
 ### Code to reproduce the timings above : 
 
