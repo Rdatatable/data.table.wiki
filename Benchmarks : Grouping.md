@@ -73,6 +73,49 @@ system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
 system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
 ```
 
+```python
+$ python3
+import pandas as pd
+import numpy as np
+import timeit
+
+def randChar(f, numGrp, N) :
+   things = [f%x for x in range(numGrp)]
+   return [things[x] for x in np.random.choice(numGrp, N)]
+
+def randFloat(numGrp, N) :
+   things = [round(100*np.random.random(),4) for x in range(numGrp)]
+   return [things[x] for x in np.random.choice(numGrp, N)]
+
+N=int(1e9)
+K=100
+DF = pd.DataFrame({
+  'id1' : randChar("id%03d", K, N),       # large groups (char)
+  'id2' : randChar("id%03d", K, N),       # large groups (char)
+  'id3' : randChar("id%010d", N//K, N),   # small groups (char)
+  'id4' : np.random.choice(K, N),         # large groups (int)
+  'id5' : np.random.choice(K, N),         # large groups (int)
+  'id6' : np.random.choice(N//K, N),      # small groups (int)
+  'v1' :  np.random.choice(5, N),         # int in range [1,5]
+  'v2' :  np.random.choice(5, N),         # int in range [1,5]
+  'v3' :  randFloat(100,N)                # numeric e.g. 23.5749
+})
+timeit.Timer("DF.groupby(['id1']).agg({'v1':'sum'})"                            ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id1']).agg({'v1':'sum'})"                            ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id1','id2']).agg({'v1':'sum'})"                      ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id1','id2']).agg({'v1':'sum'})"                      ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id3']).agg({'v1':'sum', 'v3':'mean'})"               ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id3']).agg({'v1':'sum', 'v3':'mean'})"               ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id4']).agg({'v1':'mean', 'v2':'mean', 'v3':'mean'})" ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id4']).agg({'v1':'mean', 'v2':'mean', 'v3':'mean'})" ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id6']).agg({'v1':'sum', 'v2':'sum', 'v3':'sum'})"    ,"from __main__ import DF").timeit(1)
+timeit.Timer("DF.groupby(['id6']).agg({'v1':'sum', 'v2':'sum', 'v3':'sum'})"    ,"from __main__ import DF").timeit(1)
+```
+[Pandas MemoryError with 2E9 rows issue raised](https://github.com/pydata/pandas/issues/8252)<br>
+[Correct pandas usage checked](http://stackoverflow.com/questions/25631076/is-this-the-fastest-way-to-group-in-pandas)<br>
+[MemoryError in mtrand.RandomState.choice worked around](http://stackoverflow.com/questions/25627161/how-to-solve-memory-error-in-mtrand-randomstate-choice)
+
+
 ### R info
 
 ```R
@@ -184,9 +227,6 @@ All packages should be faster due to better L2/L3 cache efficiency. Some may ben
 
 #### How does SQL compare, what about indexes and is `dplyr` faster with a database backend?
 This would be great to investigate. Any volunteers? The time and space to create indexes vs the subsequent faster grouping times should be reported separately. `data.table`'s `setkey` is like a clustered index in SQL. The key is the physical row order in RAM and is very L2/L3 cache efficient when grouping those columns. `dplyr` would also be faster on a `data.frame` if the groups are contiguous in RAM for the same reason. But recall that the benchmark's 5 queries are designed to test grouping in several different columns. So just one ordering or one index would be insufficient. This is why we're working on secondary keys (`set2key`) analogous to CREATE INDEX in SQL. Two types of SQL database should be tested: [row-store](http://en.wikipedia.org/wiki/Relational_database_management_system) and [column-store](http://en.wikipedia.org/wiki/List_of_column-oriented_DBMSes). If they have in-memory options those should be selected since disk will always be slower than RAM. Both `data.table` and `data.frame` are in-memory column stores limited by RAM. 240GB is the biggest EC2 machine available currently which we used for these results. On the other hand, a database can of course can store and query many TB and the data can persist on disk.<br>
-
-#### How does Python's Pandas compare?
-We are testing it, results soon.
 
 #### Has anything else changed?
 `v2` was originally `sample(1e6, N, TRUE)` but the size of these ints caused `sum(v2)` in test 5 to overflow. R detects this and coerces to `numeric`.  To keep things simple we changed it to `sample(5, N, TRUE)` just like `v1`.
