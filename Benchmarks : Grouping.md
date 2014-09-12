@@ -10,8 +10,8 @@ Scroll down to find reproducible code, system info and FAQ.
 [[bench/grouping.1E9.png]]
 ***
 Smaller sizes : [1E7](bench/grouping.1E7.png)
-[1E8](bench/grouping.1E8.png)
-and larger : [2E9](bench/grouping.2E9.png) (pandas MemoryError; data.table and dplyr ok)
+[1E8](bench/grouping.1E8.png)<br>
+Larger size : [2E9](bench/grouping.2E9.png) (data.table and dplyr ok but [pandas MemoryError](https://github.com/pydata/pandas/issues/8252))
 
 ### Code to reproduce the timings above : 
 
@@ -79,6 +79,8 @@ import pandas as pd
 import numpy as np
 import timeit
 
+# randChar is workaround for MemoryError in mtrand.RandomState.choice
+# http://stackoverflow.com/questions/25627161/how-to-solve-memory-error-in-mtrand-randomstate-choice
 def randChar(f, numGrp, N) :
    things = [f%x for x in range(numGrp)]
    return [things[x] for x in np.random.choice(numGrp, N)]
@@ -111,9 +113,7 @@ timeit.Timer("DF.groupby(['id4']).agg({'v1':'mean', 'v2':'mean', 'v3':'mean'})" 
 timeit.Timer("DF.groupby(['id6']).agg({'v1':'sum', 'v2':'sum', 'v3':'sum'})"    ,"from __main__ import DF").timeit(1)
 timeit.Timer("DF.groupby(['id6']).agg({'v1':'sum', 'v2':'sum', 'v3':'sum'})"    ,"from __main__ import DF").timeit(1)
 ```
-[Pandas MemoryError with 2E9 rows issue raised](https://github.com/pydata/pandas/issues/8252)<br>
-[Correct pandas usage checked](http://stackoverflow.com/questions/25631076/is-this-the-fastest-way-to-group-in-pandas)<br>
-[MemoryError in mtrand.RandomState.choice worked around](http://stackoverflow.com/questions/25627161/how-to-solve-memory-error-in-mtrand-randomstate-choice)
+[Correct pandas usage checked](http://stackoverflow.com/questions/25631076/is-this-the-fastest-way-to-group-in-pandas)
 
 
 ### R info
