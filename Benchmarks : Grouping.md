@@ -203,9 +203,9 @@ We placed the following in `~/.R/Makevars` before installing the packages :
 CFLAGS=-O3 -mtune=native
 CXXFLAGS=-O3 -mtune=native
 ```
-Otherwise, R by default compiles packages with `-g -O2`. There are some known problems with `-O3` with some packages in some circumstances so that choice of default is not an oversight. On the other hand we don't fully understand which packages are affected and to what degree. So we used `-O3` to isolate that concern.
+Otherwise, R by default compiles packages with `-g -O2`. The R core team know of some problems with `-O3` with some other CRAN packages in some circumstances so that choice of R's default is not an oversight. On the other hand we don't know which CRAN packages are affected and to what degree. So we used `-O3` for these benchmarks to isolate that concern, since we're not aware of any problem with `-O3`.
 
-This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. We realise a single chart showing the percentage change would be better, but not a priority.<br><br>
+`-O3` can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. We realise a single chart showing the percentage change would be better, but not a priority.<br><br>
 [[bench/grouping.1E9.O2.png|width=200px|height=200px]]
 [[bench/grouping.1E9.O3.png|width=200px|height=200px]]
 
