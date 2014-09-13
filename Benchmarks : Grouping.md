@@ -209,12 +209,16 @@ Otherwise, R by default compiles packages with `-g -O2`. The R core team know of
 [[bench/grouping.1E9.O2.png|width=200px|height=200px]]
 [[bench/grouping.1E9.O3.png|width=200px|height=200px]]
 
-For pandas 0.14-1 we installed as follows. If this hasn't been compiled with the best flags, please let us know.
+For pandas 0.14-1 we installed as follows. Conveniently, it appears to use `-O3` by default but if there are better options, please let us know.
 ```bash
 wget -O- http://neuro.debian.net/lists/trusty.us-ca.libre | sudo tee /etc/apt/sources.list.d/neurodebian.sources.list
 sudo apt-key adv --recv-keys --keyserver hkp://pgp.mit.edu:80 2649A5A9
 sudo apt-get update
-sudo apt-get install python3-pandas
+sudo apt-get install python3-pandas python3-dev
+python3-config --cflags
+-I/usr/include/python3.4m -I/usr/include/python3.4m  -Wno-unused-result -Werror=declaration-after-statement
+-g -fstack-protector --param=ssp-buffer-size=4 -Wformat -Werror=format-security  -DNDEBUG -g -fwrapv
+-O3 -Wall -Wstrict-prototypes
 ```
 
 #### Why not a single line chart rather than multiple bar plots for each size?
