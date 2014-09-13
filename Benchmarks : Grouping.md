@@ -207,6 +207,14 @@ This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after pl
 [[bench/grouping.1E9.O2.png|width=200px|height=200px]]
 [[bench/grouping.1E9.O3.png|width=200px|height=200px]]
 
+For pandas 0.14-1 we installed as follows. If this hasn't been compiled with the best flags, please let us know.
+```bash
+wget -O- http://neuro.debian.net/lists/trusty.us-ca.libre | sudo tee /etc/apt/sources.list.d/neurodebian.sources.list
+sudo apt-key adv --recv-keys --keyserver hkp://pgp.mit.edu:80 2649A5A9
+sudo apt-get update
+sudo apt-get install python3-pandas
+```
+
 #### Why not a single line chart rather than multiple bar plots for each size?
 Because we want to compare syntax too. The syntax is quite wide so a horizontal bar chart accommodates that text. The image can grow in height as more tests or packages are added whereas a line chart starts to become cluttered. The largest size is likely the most interesting; we don't expect many people to look at the smaller sizes.
 
