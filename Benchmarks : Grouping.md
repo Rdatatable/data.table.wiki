@@ -198,12 +198,14 @@ $ free -h
 ### FAQ
 
 #### What about compiler flags?
-R by default compiles packages with `-g -O2`. There are some known problems with `-O3` with some packages in some circumstances so that decision is not an oversight. On the other hand we don't fully understand which packages are affected and to what degree. So for these benchmarks, we do install with the following in `~/.R/Makevars` : 
+We placed the following in `~/.R/Makevars` before installing the packages : 
 ```
 CFLAGS=-O3 -mtune=native
 CXXFLAGS=-O3 -mtune=native
 ```
-This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. [We realise a single chart showing the percentage change would be better, but not a priority. We'll just go ahead with `-O3` to isolate that concern.]<br><br>
+Otherwise, R by default compiles packages with `-g -O2`. There are some known problems with `-O3` with some packages in some circumstances so that choice of default is not an oversight. On the other hand we don't fully understand which packages are affected and to what degree. So we used `-O3` to isolate that concern.
+
+This can speed up by _up to_ 30%; e.g., see tests 3 and 5 in before and after plots below. Right click and 'open image in a new tab' to see these images full size. We realise a single chart showing the percentage change would be better, but not a priority.<br><br>
 [[bench/grouping.1E9.O2.png|width=200px|height=200px]]
 [[bench/grouping.1E9.O3.png|width=200px|height=200px]]
 
