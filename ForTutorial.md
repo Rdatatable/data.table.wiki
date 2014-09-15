@@ -15,6 +15,6 @@ Windows: [data.table_1.9.3.zip](ForTutorial/data.table_1.9.3.zip)
 
 [sp500hist.csv](ForTutorial/sp500hist.csv) `  `  [sp500master.csv](ForTutorial/sp500master.csv)
 
-Link to data for Genomics part: http://bit.ly/1AQ7epR
-The questions are available in the folder html/workshop.html in the above link (just unzip them).
+Link to data for Genomics part: http://bit.ly/1AQ7epR  
+The questions are available in the folder html/workshop.html in the above link (just unzip them).  
 And here's the link to the solutions: http://bit.ly/1uOUcXP
