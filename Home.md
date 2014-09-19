@@ -1,5 +1,3 @@
-*Welcome to the data.table wiki. Feel free to add and edit at will!*  
-
 The R `data.table` package provides an enhanced version of `data.frame` including:
 * fast aggregation of large data (e.g. 100GB in RAM, see benchmarks)
 * fast ordered joins
@@ -12,7 +10,6 @@ However, the main benefit is its natural syntax:<br>
 These queries can be chained together just by adding another one on the end:<br>
    `DT[...][...]`
 
-Use the sidebar on the right to navigate.  
 NB : We recently moved from R-Forge to GitHub. Some content is still being ironed out.
 
 [[icons/linkedin-16x16.png]]
