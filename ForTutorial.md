@@ -25,4 +25,5 @@ Link to data, and exercises: http://bit.ly/1AQ7epR
 [The questions are available in the folder **html/workshop.html** in the above link (just unzip them).]  
 And here's the link to the **solutions**: http://bit.ly/1uOUcXP
 
-<a href="http://statcounter.com/"><img src="http://c.statcounter.com/6237851/0/518c93ca/1/?id=42"></a>
+<meta http-equiv="Cache-Control" content="no-store" />
+<a href="http://statcounter.com/"><img src="http://c.statcounter.com/6237851/0/518c93ca/1/?id=42" Cache-Control="no-store"></a>
