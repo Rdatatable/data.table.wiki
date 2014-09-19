@@ -12,15 +12,6 @@ These queries can be chained together just by adding another one on the end:<br>
 
 NB : We recently moved from R-Forge to GitHub. Some content is still being ironed out.
 
-[[icons/linkedin-16x16.png]]
-[ Matt Dowle](http://uk.linkedin.com/pub/matt-dowle/8/435/512)`  `
-[[icons/twitter-bird-16x16.png]]
-[@MattDowle](https://twitter.com/MattDowle/with_replies)`  `
-[[icons/linkedin-16x16.png]]
-[ Arun Srinivasan](http://de.linkedin.com/pub/arunkumar-srinivasan/85/b0/34a)`  `
-[[icons/twitter-bird-16x16.png]]
-[@arun_sriniv](https://twitter.com/arun_sriniv/with_replies)
-
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
 src="http://c.statcounter.com/6237851/0/518c93ca/1/"
