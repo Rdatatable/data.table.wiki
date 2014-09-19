@@ -6,9 +6,9 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * fast file reader: `fread()`
 
 However, the main benefit is its natural syntax:<br>
-   `DT[where, select|update, by]`<br>
+` ` `DT[where, select|update, by]`<br>
 These queries can be chained together just by adding another one on the end:<br>
-   `DT[...][...]`
+` ` `DT[...][...]`
 
 NB : We recently moved from R-Forge to GitHub. Some content is still being ironed out.
 
