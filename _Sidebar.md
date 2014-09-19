@@ -5,6 +5,5 @@
 **[[Tips and Tricks]]**<br>
 **[[Do's and Don'ts]]**<br>
 
-![icons/DataCamp.png](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
-
+<a href="https://www.datacamp.com/courses/data-analysis-the-data-table-way"><img src="/Rdatatable/data.table/wiki/icons/DataCamp.png"></a>
 
