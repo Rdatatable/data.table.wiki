@@ -1,4 +1,3 @@
-
 2014.10.30 | SQL Relay, London | Matt Dowle 
 
 2014.10.16 | SQL Relay, Cardiff | Matt Dowle
@@ -27,14 +26,14 @@
 
 [2012.06]() | LondonR | Matt Dowle | News from data.table 1.6, 1.7 and 1.8 
 
-[2012.03]() | | Jitender Aswani and Jens Doerpmund | Advanced analytics with R and SAP HANA (slides 22-24) Code snippets on their blog
+[2012.03]() | Jitender Aswani and Jens Doerpmund | Advanced analytics with R and SAP HANA (slides 22-24) Code snippets on their blog
 
 [2011.06]() | CinDayR | Jim Holtman | Data munging with R
 
-[2011.06]() | | Fernando Figueiredo | The data.table package
+[2011.06]() | Fernando Figueiredo | The data.table package
 
 [2010.07]() | LondonR | Matt Dowle | News from data.table 1.4 and 1.5
 
-[2010.01]() | | Joshua Reich | Data munging with SQL and R
+[2010.01]() | Joshua Reich | Data munging with SQL and R
 
 [2009.07]() | LondonR | Matt Dowle | Higher speed time series queries
