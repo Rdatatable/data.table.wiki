@@ -2,21 +2,17 @@
 
 2014.10.16 data.table talk, Matt Dowle, SQL Relay, Cardiff  
 
-2014.09 [New feature - Overlapping range joins for Genomics](Rdatatable/data.table/wiki/talks), Arun Srinivasan, EARL, London  
-2014.09 [data.table talk](Rdatatable/data.table/wiki/talks), Matt Dowle, EARL, London  
-2014.09 Four hour tutorial, Matt Dowle and Arun Srinivasan, [EARL Conference Agenda](http://www.earl-conference.com/Agenda.html), London  
+2014.09 [New feature - Overlapping range joins for Genomics](Rdatatable/data.table/wiki/talks) by Arun Srinivasan, [data.table talk](Rdatatable/data.table/wiki/talks) by Matt Dowle, and four hour tutorial, EARL Conference [Agenda](http://www.earl-conference.com/Agenda.html), London  
 
 2014.07 [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [Agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)  
 
-2014.07 <a href="talks/useR2014_Talk.pdf" target="_blank">data.table : fast and flexible data manipulation (talk)</a>, Matt Dowle, useR! Los Angeles [<a href="http://user2014.stat.ucla.edu/#tutorials" target="_blank">Agenda</a>]  
-2014.06 <a href="useR2014_Tutorial.pdf" target="_blank">Three hour tutorial</a>, Matt Dowle, useR! Los Angeles  
+2014.07 [data.table : fast and flexible data manipulation (talk)](talks/useR2014_Talk.pdf) and [three hour tutorial](talks/useR2014_Tutorial.pdf), Matt Dowle, useR! Los Angeles [Agenda](http://user2014.stat.ucla.edu/#tutorials)  
 
 2014.05 <a href="RFinance2014_Tutorial.pdf" target="_blank">One hour tutorial</a>, Matt Dowle, R/Finance Chicago [<a href="http://www.rinfinance.com/agenda/" target="_blank">Agenda</a>]  
 
 2013.12 <a href="CologneR_2013.pdf" target="_blank">Introduction and news from 1.8.11</a>, Matt Dowle and Arun Srinivasan, Köln R User Group  
 
-2013.05 <a href="RFinance2013_Lightning.pdf" target="_blank">Lightning introduction</a>, Matt Dowle, R/Finance Chicago  
-2013.05 <a href="RFinance2013_Tutorial.pdf" target="_blank">One hour advanced tutorial</a>, Matt Dowle, R/Finance Chicago  
+2013.05 [Lightning introduction](talks/RFinance2013_Lightning.pdf) and [tutorial](talks/RFinance2013_Tutorial.pdf), Matt Dowle, R/Finance Chicago  
 
 2013.02 <a href="GeneLeynes.pdf" target="_blank">Data Tables: An introduction (and pitch)</a>, Gene Leynes, ChicagoR. <a href="http://chicagodatascience.com/public/Example_2_-_26th_and_Calif.html" target="_blank">Online examples</a>  
 
