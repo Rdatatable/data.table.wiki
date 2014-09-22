@@ -2,7 +2,7 @@
 
 *2014.10.16* data.table talk, Matt Dowle, [SQL Relay, Cardiff](http://www.sqlrelay.co.uk/sqlrelay-2014/cardiff-16-10-14.html)
 
-*2014.09* [New feature - Overlapping range joins for Genomics](talks/toUpload.pdf) by Arun Srinivasan, [data.table talk](talks/toUpload.pdf) by Matt Dowle, and four hour tutorial, EARL Conference London [[agenda](http://www.earl-conference.com/Agenda.html)]
+*2014.09* [New feature - Overlapping range joins for Genomics](talks/EARL2014_OverlapRangeJoin_Arun.pdf) by Arun Srinivasan, [data.table talk](talks/toUpload.pdf) by Matt Dowle, and four hour tutorial, EARL Conference London [[agenda](http://www.earl-conference.com/Agenda.html)]
 
 *2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
 
