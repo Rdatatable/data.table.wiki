@@ -1,6 +1,6 @@
 Date | Where | Presenter | Title
 :--- | :---- | :-------- | :----
-<sub>2014.10.30 | SQL Relay, London | Matt Dowle 
+2014.10.30 | SQL Relay, London | Matt Dowle 
 2014.10.16 | SQL Relay, Cardiff | Matt Dowle
 [2014.09](Rdatatable/data.table/wiki/talks) | EARL, London | Arun Srinivasan | Overlap joins
 [2014.09](Rdatatable/data.table/wiki/talks) | EARL, London | Matt Dowle
