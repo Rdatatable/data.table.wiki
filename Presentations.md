@@ -1,14 +1,14 @@
-*2014.10.30* data.table talk, Matt Dowle, SQL Relay, London  
+*2014.10.30* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
 
-*2014.10.16* data.table talk, Matt Dowle, SQL Relay, Cardiff  
+*2014.10.16* data.table talk, Matt Dowle, [SQL Relay, Cardiff](http://www.sqlrelay.co.uk/sqlrelay-2014/cardiff-16-10-14.html)
 
-*2014.09* [New feature - Overlapping range joins for Genomics](talks/toUpload.pdf) by Arun Srinivasan, [data.table talk](talks/toUpload.pdf) by Matt Dowle, and four hour tutorial, EARL Conference [Agenda](http://www.earl-conference.com/Agenda.html), London  
+*2014.09* [New feature - Overlapping range joins for Genomics](talks/toUpload.pdf) by Arun Srinivasan, [data.table talk](talks/toUpload.pdf) by Matt Dowle, and four hour tutorial, EARL Conference London [[agenda](http://www.earl-conference.com/Agenda.html)]
 
-*2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [Agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)  
+*2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
 
-*2014.06* data.table : fast and flexible data manipulation [[slides](talks/useR2014_Talk.pdf)] [[video](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)] and three hour tutorial [[slides](talks/useR2014_Tutorial.pdf)], Matt Dowle, useR! Los Angeles [Agenda](http://user2014.stat.ucla.edu/#tutorials)  
+*2014.06* data.table : fast and flexible data manipulation [[slides](talks/useR2014_Talk.pdf)] [[video](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)] and three hour tutorial [[slides](talks/useR2014_Tutorial.pdf)], Matt Dowle, useR! Los Angeles [[agenda](http://user2014.stat.ucla.edu/#tutorials)]
 
-*2014.05* [One hour tutorial](talks/RFinance2014_Tutorial.pdf), Matt Dowle, R/Finance Chicago [Agenda](http://www.rinfinance.com/agenda/)  
+*2014.05* [One hour tutorial](talks/RFinance2014_Tutorial.pdf), Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
 *2013.12* [Introduction and news from 1.8.11](talks/CologneR_2013.pdf), Matt Dowle and Arun Srinivasan, Köln R User Group  
 
