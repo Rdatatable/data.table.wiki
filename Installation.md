@@ -1,7 +1,7 @@
 **Last version released to CRAN**
 ```R
 install.packages("data.table")            # install it
-require(data.table)                       # load it
+library(data.table)                       # load it
 example(data.table)                       # run some examples
 ?data.table                               # read
 update.packages()                         # keep up to date
