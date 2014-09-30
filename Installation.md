@@ -9,7 +9,7 @@ update.packages()                     # keep up to date
 **Latest development version from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
 NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).  
 ```R
-require(devtools)
+library(devtools)
 install_github("Rdatatable/data.table",  build_vignettes = FALSE)
 
 remove.packages("data.table")         # revert back to CRAN
