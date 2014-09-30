@@ -6,7 +6,7 @@ example(data.table)                   # run some examples
 ?data.table                           # read
 update.packages()                     # keep up to date
 ```
-**Latest development version from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table)<br>
+**Latest development version from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table) (click and scroll down)<br>
 NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).  
 ```R
 require(devtools)
