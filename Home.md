@@ -11,7 +11,7 @@ It has a **natural syntax**:<br>
 These queries can be **chained** together just by adding another one on the end:<br>
 ` ` `DT[...][...]`
 
-NB : We recently moved from R-Forge to GitHub. Some content is still being ironed out.
+NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.
 
 <a title="web analytics" href="http://statcounter.com/"
 target="_blank"><img
