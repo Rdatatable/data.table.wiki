@@ -1,4 +1,4 @@
-**Last version released to CRAN**
+**Last version released to CRAN** ` `[check status](http://cran.r-project.org/web/checks/check_results_data.table.html)
 ```R
 install.packages("data.table")            # install it
 library(data.table)                       # load it
