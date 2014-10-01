@@ -13,6 +13,7 @@ Date | Title | Author
 [2014.05](http://www.information-management.com/blogs/r-finance-2014-10025690-1.html) | R/Finance 2014 | Steve Miller
 [**2014.05**](http://www.marketingdistillery.com/2014/05/05/working-with-large-data-sets-in-r-the-data-table-module/) | Working with large data sets in R - data.table and dcast | Kamil Bartocha
 [2014.05](http://fabiomarroni.wordpress.com/2014/05/02/reading-larga-data-tables-in-r/) | Reading large data tables in R | Fabio Marroni
+[2014.04](http://vikparuchuri.com/blog/exploring-us-healthcare-data/) | Exploring US healthcare data | Vik Paruchuri
 [**2014.04**](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
 [2014.02](http://www.information-management.com/blogs/dueling-r-and-python-followup-10025293-1.html) | Dueling R and Python Followup | Steve Miller
 [2014.02](http://statcompute.wordpress.com/2014/02/11/efficiency-of-importing-large-csv-files-in-r/) | Efficiency of Importing Large CSV Files in R | statcompute
