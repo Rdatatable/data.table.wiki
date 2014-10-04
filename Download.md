@@ -1,4 +1,4 @@
-**v1.9.4 on CRAN 2 Oct 2014** ` `[Check status](http://cran.r-project.org/web/checks/check_results_data.table.html)
+**v1.9.4 on CRAN 2 Oct 2014** ` `[Check status](http://cran.r-project.org/web/packages/data.table/index.html)
 ```R
 install.packages("data.table")        # install it
 library(data.table)                   # load it
