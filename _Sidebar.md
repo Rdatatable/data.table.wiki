@@ -1,5 +1,5 @@
 **[[Home]]**<br>
-**[[Installation]]**<br>
+**[[Download]]**<br>
 **[[Articles]]**<br>
 **[[Presentations]]**<br>
 **[[Benchmarks : Grouping]]**<br>
