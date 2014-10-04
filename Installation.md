@@ -1,4 +1,4 @@
-**Last version released to CRAN** ` `[Check status](http://cran.r-project.org/web/checks/check_results_data.table.html)
+**v1.9.4 on CRAN 2 Oct 2014** ` `[Check status](http://cran.r-project.org/web/checks/check_results_data.table.html)
 ```R
 install.packages("data.table")        # install it
 library(data.table)                   # load it
@@ -6,7 +6,7 @@ example(data.table)                   # run some examples
 ?data.table                           # read
 update.packages()                     # keep up to date
 ```
-**Latest development version from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
+**v1.9.5 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
 NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).  
 ```R
 library(devtools)
