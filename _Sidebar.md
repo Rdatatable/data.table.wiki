@@ -3,6 +3,8 @@
 **[[Articles]]**<br>
 **[[Presentations]]**<br>
 **[[Benchmarks : Grouping]]**<br>
+**[Stack Overflow tag](http://stackoverflow.com/questions/tagged/data.table)**<br>
+**[User reviews](http://crantastic.org/packages/data-table)**<br>
 **[[Tips and Tricks]]**<br>
 **[[Do's and Don'ts]]**<br>
 **[Contacts](https://github.com/Rdatatable/data.table/graphs/contributors)**
