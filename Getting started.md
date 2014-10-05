@@ -1,5 +1,5 @@
 **Vignettes:** i) [Quick start guide](vignettes/datatable-intro.pdf) ii) [Frequently asked questions](vignettes/datatable-faq.pdf)<br>
-**Documentation and examples:** [?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table)<br>
+**Documentation and examples:** [?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)<br>
 **Support:** [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table) (Please read: [how to ask](http://stackoverflow.com/help/how-to-ask) and [how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example))<br>
 **Notices/discussion:** [Nabble](http://r.789695.n4.nabble.com/datatable-help-f2315188.html);  [Gmane](http://dir.gmane.org/gmane.comp.lang.r.datatable); 
 [HTML Archive](http://lists.r-forge.r-project.org/pipermail/datatable-help); 
