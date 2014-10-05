@@ -4,7 +4,7 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; e.g. GenomicRanges
 * fast add/modify/delete of columns **by reference** by group using no copies at all
 * cells may themselves be vectors/objects/functions; i.e. **list columns**
-* **fast friendly file reader**: `fread()`
+* **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread)
 
 It has a **natural syntax**:<br>
 ` ` `DT[where, select|update, by]`<br>
