@@ -1,7 +1,7 @@
 The R `data.table` package provides an enhanced version of `data.frame` including:
 * fast **aggregation** of large data; e.g. 100GB in RAM (see benchmarks on two billion rows)
 * fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
-* fast **overlapping range joins**; e.g. GenomicRanges
+* fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; e.g. GenomicRanges
 * fast add/modify/delete of columns **by reference** by group using no copies at all
 * cells may themselves be vectors/objects/functions; i.e. **list columns**
 * **fast friendly file reader**: `fread()`
