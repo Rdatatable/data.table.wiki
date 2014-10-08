@@ -1,5 +1,5 @@
 **[[Home]]**<br>
-**[[Download]]**<br>
+**[[Installation]]**<br>
 **[[Getting started]]**<br>
 **[?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)**<br>
 **[[Articles]]**<br>
