@@ -1,4 +1,4 @@
-All these articles are either about data.table (**bold**) or mention/use it, ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since apx 2009 on <http://www.r-bloggers.com/>.
+All these articles are either about data.table (**bold**) or mention/use it, ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
 
 Date | Title | Author
 ---- | ----- | ------
