@@ -2,6 +2,7 @@ All these articles are either about data.table (**bold**) or mention/use it, ord
 
 Date | Title | Author
 ---- | ----- | ------
+[**2014.10**](http://www.information-management.com/blogs/data-table-university-10026160-1.html) | data.table university | Steve Miller
 [2014.10](http://www.magesblog.com/2014/10/visualising-seasonality-of-atlantic.html) | Visualising the seasonality of Atlantic windstorms | Markus Gesmann
 [**2014.08**](http://www.wisdomandwonder.com/link/9024/data-table-for-r) | data.table for R | Grant Rettke
 [2014.08](http://www.joyofdata.de/blog/mongodb-state-of-the-r-rmongodb/) | MongoDB – State of the R | Raffael Vogler
@@ -19,6 +20,7 @@ Date | Title | Author
 [**2014.04**](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
 [2014.02](http://www.information-management.com/blogs/dueling-r-and-python-followup-10025293-1.html) | Dueling R and Python Followup | Steve Miller
 [2014.02](http://statcompute.wordpress.com/2014/02/11/efficiency-of-importing-large-csv-files-in-r/) | Efficiency of Importing Large CSV Files in R | statcompute
+[2014.01](http://blog.datascienceretreat.com/post/69789735503/r-the-good-parts) | R: the good parts | Jose Quesada
 [**2014.01**](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
 [**2014.01**](http://educate-r.org//2014/01/24/usePlyr/) | When I use plyr/dplyr/data.table | Educate-R
 [2013.12](http://lamages.blogspot.com/2013/12/review-kolner-r-meeting-13-december-2013.html) | Review: Kölner R Meeting 13 December 2013 | Markus Gesmann
