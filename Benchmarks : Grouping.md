@@ -1,7 +1,7 @@
 * The input data is randomly ordered. No pre-sort. No indexes. No key.
 * 5 simple queries are run.  Similar to what a data analyst might do in practice; i.e., various ad hoc aggregations as the data is explored and investigated. Large groups and small groups in different columns of different types.
-* Each package is tested separately in its own fresh R session.
-* Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are plotted. The total runtime is also displayed.
+* Each package is tested separately in its own fresh session.
+* Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are plotted. The total runtime of all 5 tests is also displayed.
 * The results are compared and checked allowing for numeric tolerance and column name differences.
 * It is the toughest test we can think of but happens to be realistic and very common.
 
