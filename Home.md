@@ -13,8 +13,3 @@ These queries can be **chained** together just by adding another one on the end:
 
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.
 
-<a title="web analytics" href="http://statcounter.com/"
-target="_blank"><img
-src="http://c.statcounter.com/6237851/0/518c93ca/1/"
-alt="web analytics" style="border:none;"></a>
-
