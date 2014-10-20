@@ -6,4 +6,4 @@
 [RSS](http://rss.gmane.org/gmane.comp.lang.r.datatable);
 [Subscribe to post](http://lists.r-forge.r-project.org/cgi-bin/mailman/listinfo/datatable-help)<br>
 **User reviews:** [Crantastic](http://crantastic.org/packages/data-table)<br>
-**Learn by doing:** [data.table course on DataCamp](https://www.datacamp.com/courses/data-analysis-the-data-table-way)  
+**Learn by doing:** [data.table course on DataCamp](https://www.datacamp.com/courses/data-analysis-the-data-table-way?referrer=GitHubWiki)
