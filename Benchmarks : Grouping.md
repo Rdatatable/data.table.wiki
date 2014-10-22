@@ -67,10 +67,10 @@ system.time( DF %>% group_by(id1,id2) %>% summarise(sum(v1)) )
 system.time( DF %>% group_by(id1,id2) %>% summarise(sum(v1)) )
 system.time( DF %>% group_by(id3) %>% summarise(sum(v1),mean(v3)) )
 system.time( DF %>% group_by(id3) %>% summarise(sum(v1),mean(v3)) )
-system.time( DF %>% group_by(id4) %>% summarise_each(funs(mean), vars=7:9) )
-system.time( DF %>% group_by(id4) %>% summarise_each(funs(mean), vars=7:9) )
-system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
-system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), vars=7:9) )
+system.time( DF %>% group_by(id4) %>% summarise_each(funs(mean), 7:9) )
+system.time( DF %>% group_by(id4) %>% summarise_each(funs(mean), 7:9) )
+system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), 7:9) )
+system.time( DF %>% group_by(id6) %>% summarise_each(funs(sum), 7:9) )
 ```
 
 ```python
