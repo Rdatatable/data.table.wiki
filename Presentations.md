@@ -1,6 +1,10 @@
-*26 Nov 2014* data.table talk, Matt Dowle [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/)
+*26 Nov 2014* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/)
 
-*26 Nov 2014* data.table talk, Matt Dowle [Budapest BI Forum](http://2014.budapestbiforum.com/program/)
+*26 Nov 2014* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/)
+
+*18-19 Nov 2014* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco
+
+*17 Nov 2014* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
 
 ---
 
