@@ -1,6 +1,12 @@
-*2014.10.30* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
+*26 Nov 2014* data.table talk, Matt Dowle [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/)
 
-*2014.10.16* data.table talk, Matt Dowle, [SQL Relay, Cardiff](http://www.sqlrelay.co.uk/sqlrelay-2014/cardiff-16-10-14.html)
+*26 Nov 2014* data.table talk, Matt Dowle [Budapest BI Forum](http://2014.budapestbiforum.com/program/)
+
+---
+
+*2014.10* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
+
+*2014.10* data.table talk, Matt Dowle, [SQL Relay, Cardiff](http://www.sqlrelay.co.uk/sqlrelay-2014/cardiff-16-10-14.html)
 
 *2014.09* [New feature - Overlapping range joins for Genomics](talks/EARL2014_OverlapRangeJoin_Arun.pdf) by Arun Srinivasan, [history and benchmarks](talks/EARL2014_Talk_Matt.pdf) by Matt Dowle and [four hour tutorial](https://www.datacamp.com/courses/data-analysis-the-data-table-way), EARL Conference London [[agenda](http://www.earl-conference.com/Agenda.html)]
 
