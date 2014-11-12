@@ -15,8 +15,9 @@ Please make sure that your bug reports provide answers to these questions for su
 2. A **minimal reproducible** example of the issue must be provided -- should be possible in *most cases*.
 3. Please **do not** add `>` in your code -- makes it difficult to copy/paste your code.
 4. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable - use "#" to comment the output parts so that we can copy/paste the code without any issues. 
-5. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and it's version as well. And if the package has a non-straightforward installation procedure, please list it as well.
-6. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
+5. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
+6. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and it's version as well. And if the package has a non-straightforward installation procedure, please list it as well.
+7. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
 
 Thank you very much!
 
