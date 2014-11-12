@@ -1,6 +1,6 @@
 If you encounter an issue with `data.table`, please [submit a bug report](https://github.com/Rdatatable/data.table/issues/new). But before that, please take a few moments of your time to go through these instructions carefully and follow them while filing your bug report. Thank you :-).
 
-## Check list <before> filing an issue:
+## Check list before filing an issue:
 
 1. Have a look at the **[data.table FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf)**. The issue you are running into is likely to be documented there, if it was indeed freuently asked.
 2. Look at **[README.md](https://github.com/Rdatatable/data.table/blob/master/README.md). Probably we came to know of the issue or some one else reported it and we have already fixed the issue in the current development version.
