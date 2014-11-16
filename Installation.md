@@ -10,11 +10,13 @@ update.packages()                     # keep up to date
 **v1.9.5 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
 NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).  
 ```R
+# To install development version
 library(devtools)
-install_github("Rdatatable/data.table",  build_vignettes = FALSE)
+install_github("data.table",  "Rdatatable", build_vignettes = FALSE)
 
-remove.packages("data.table")         # revert back to CRAN
-install.packages("data.table")
+# If you would like to revert back to CRAN version
+remove.packages("data.table")         # First remove the current version
+install.packages("data.table")        # Then install the CRAN version
 ```
 Problem with `install_github` on Windows? [Solutions](http://stackoverflow.com/search?q=%5Br%5D+install_github+windows+Command+failed)
 
