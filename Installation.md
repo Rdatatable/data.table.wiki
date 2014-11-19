@@ -12,7 +12,7 @@ NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/wi
 ```R
 # To install development version
 library(devtools)
-install_github("data.table",  "Rdatatable", build_vignettes = FALSE)
+install_github("Rdatatable/data.table", build_vignettes = FALSE)
 
 # If you would like to revert back to CRAN version
 remove.packages("data.table")         # First remove the current version
