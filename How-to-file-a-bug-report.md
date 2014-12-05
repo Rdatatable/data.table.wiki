@@ -3,7 +3,7 @@ If you encounter an issue with `data.table`, please [submit a bug report](https:
 ## Check list before filing an issue:
 
 1. Have a look at the **[data.table FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf)**. The issue you are running into is likely to be documented there, if it was indeed frequently asked.
-2. Make sure to test your code against the current dev version on github as well to ensure the issue still exists. Look at the **[README.md](https://github.com/Rdatatable/data.table/blob/master/README.md)** file. Probably we were aware of the issue or someone else reported it and we have already fixed it.
+2. Make sure to test your code against the current dev version on github as well to ensure the issue still exists. Or look at the **[README.md](https://github.com/Rdatatable/data.table/blob/master/README.md)** file. Probably we were aware of the issue or someone else reported it and we have already fixed it.
 3. Even if your issue is not listed in the README.md file, please test your code on the **latest version from Github** to ensure that the problem still exists. Installation instructions can be found **[here](https://github.com/Rdatatable/data.table/wiki/Installation)**.
 4. The problem still exists? We'd really appreciate if you could **look through** the [existing tickets](https://github.com/Rdatatable/data.table/issues?state=open) (use the [search](https://github.com/Rdatatable/data.table/search?q=&ref=cmdform&type=Issues)) to check if the issue has already been reported. It's much easier for you to look for duplicates on that one issue, rather than us having to check for all reported issues!
 
