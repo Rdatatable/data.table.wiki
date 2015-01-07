@@ -3,7 +3,7 @@ This explains in a minimal way how to start and use a spot instance on Amazon EC
 r3-xlarge: 30GB RAM, 4 cores, $0.03/hour  
 r3-8xlarge: 244GB RAM, 32 cores, $0.25/hour
 
-Spot instances are cheap because, should you be outbid by someone else or spare capacity be reallocated, they can be killed at any moment by Amazon with no notice. However, in my experience so far, that rarely happens. A spot instance is ideal for large data benchmarking and research jobs; i.e. tasks that can simply be restarted should they be killed.
+Spot instances are cheap because, should you be outbid by someone else or spare capacity be reallocated, they can be killed at any moment by Amazon with no notice. However, in my experience (so far) that rarely happens. A spot instance is ideal for large data benchmarking and research jobs; i.e. tasks that can simply be restarted should they be killed.
 
 What are you waiting for?
 
