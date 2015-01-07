@@ -39,7 +39,7 @@ What are you waiting for?
 
 10. Click "Request Spot Instance" blue button.
 
-Your request will now appear as a new line in the "Spot Requests" view. After at most a minute the status will change to "fullfilled" and you can change to the "Instances" view and you have a new line there as well. Your instance is now running and you are being charged per hour whether it is idle or not. Ensure you don't forget to kill any running instances when you're finished, otherwise you'll get a surprise when the monthly bill arrives in your inbox. There are no time limits or warnings about running instances you may have forgotten to terminate.
+Your request will now appear as a new line in the "Spot Requests" view. After at most a minute the status will change to "fulfilled" and you can change to the "Instances" view and you have a new line there as well. Your instance is now running and you are being charged per hour whether it is idle or not. Ensure you don't forget to kill any running instances when you're finished otherwise you'll get a surprise when the monthly bill arrives in your inbox. There are no time limits or warnings about running instances you may have forgotten to terminate.
 
 9. Select the instance (if not already selected) and click the blue Connect button at the top. This doesn't really connect, it just displays a window showing you how to connect.
 
