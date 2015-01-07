@@ -82,3 +82,5 @@ scp -i ~/mdowle.pem ubuntu@54.183.161.72:~/remoteFile.csv .
 ```
 
 Once you're used to it, you can get to this point in about 2 minutes.
+
+17. Once you're finished, ensure to terminate your spot instance in the correct way using the Management Console. Use the Instances view (the same view you clicked the Connect button), select the instance, click Actions grey button at the top, select Instant state submenu and then Terminate.
