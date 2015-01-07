@@ -1,6 +1,6 @@
-This explains in a minimal way how to start a spot instance on Amazon EC2.
+This explains in a minimal way how to start and use a spot instance on Amazon EC2. There are several good blog articles but I found they didn't cover some aspects in great detail. This is a wiki page so you can easily update and improve it as time passes (please do).
 
-r3-xlarge: 30GB RAM, 4 cores, $0.03/hour
+r3-xlarge: 30GB RAM, 4 cores, $0.03/hour  
 r3-8xlarge: 244GB RAM, 32 cores, $0.25/hour
 
 Spot instances are cheap because, should you be outbid by someone else or spare capacity be reallocated, they can be killed at any moment by Amazon with no notice. However, in my experience so far, that rarely happens. A spot instance is ideal for large data benchmarking and research jobs; i.e. tasks that can simply be restarted should they be killed.
@@ -19,17 +19,17 @@ What are you waiting for?
 
 6. Now click the blue "Request Spot Instances" button.  Note that this isn't the same as the "Launch instance" button in the Instances view (although that is where we'll view the spot instance in a moment).
 
-Step 1: (Choose an Amazon Machine Image) The Quick Start machine images are selected by default. Choose the Ubuntu one. Currently it's the 4th one down: Ubuntu Server 14.04 LTS (HVM), SSD Volume Type, 64bit. This is a brand new, blank and factory fresh Linux server. Simple. No dependencies. No software or libraries pre-installed that might be out of date.
+  Step 1: (Choose an Amazon Machine Image) The Quick Start machine images are selected by default. Choose the Ubuntu one. Currently it's the 4th one down: Ubuntu Server 14.04 LTS (HVM), SSD Volume Type, 64bit. This is a brand new, blank and factory fresh Linux server. Simple. No dependencies. No software or libraries pre-installed that might be out of date.
 
-Step 2: (Choose an Instance Type) Choose r3-8xlarge (256GB RAM and 32 cores).
+  Step 2: (Choose an Instance Type) Choose r3-8xlarge (256GB RAM and 32 cores).
 
-Step 3: (Configure Instance Details) The maximum bid price is the only one to complete. This is the maximum you're prepared to pay per hour. Start with the current spot price from point 5 above and with knowledge of the history add some margin; e.g., if the spot price is $0.25 then I tend to bid $0.50.  Should you be outbid you have no opportunity to increase your bid ... your instance will just be killed instantly.
+  Step 3: (Configure Instance Details) The maximum bid price is the only one to complete. This is the maximum you're prepared to pay per hour. Start with the current spot price from point 5 above and with knowledge of the history add some margin; e.g., if the spot price is $0.25 then I tend to bid $0.50.  Should you be outbid you have no opportunity to increase your bid ... your instance will just be killed instantly.
 
-Step 4: (Add Storage) Next
+  Step 4: (Add Storage) Next
 
-Step 5: (Tag Instance) Next
+  Step 5: (Tag Instance) Next
 
-Step 6: (Configure Security Group)  SSH (port 22) is already open by default.  It's important to add HTTP (80) and HTTPS (443) so that R can download packages.  Optional: In the security group name field, change "launch-wizard-1" to "R Server", then next time you can just choose "Existing security group" instead. If you don't add these ports, things will just hang later.
+  Step 6: (Configure Security Group)  SSH (port 22) is already open by default.  It's important to add HTTP (80) and HTTPS (443) otherwise R can't download packages.  Optional: In the security group name field, change "launch-wizard-1" to "R Server", then next time you can just choose "Existing security group" instead.
 
 7. Click Review and launch
 
@@ -82,4 +82,3 @@ scp -i ~/mdowle.pem localFile.csv ubuntu@54.183.161.72:
 # To copy from EC2 (final space then dot is needed):
 scp -i ~/mdowle.pem ubuntu@54.183.161.72:~/remoteFile.csv .
 ```
-
