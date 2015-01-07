@@ -1,4 +1,4 @@
-This explains in a minimal way how to start and use a spot instance on Amazon EC2. There are several good blog articles but I found they didn't cover some aspects in great detail. This is a wiki page so you can easily update and improve it as time passes (please do by pressing Edit in the top right).
+This explains in a minimal way how to start and use a spot instance on Amazon EC2. There are several good blog articles but I found they didn't cover some aspects in great detail. There are so many services and options provided by Amazon that I found it quite daunting at first when all I wanted was a large memory machine for a few hours every now and again. This is a wiki page so you can easily update and improve it as time passes - press Edit in the top right.
 
 r3-xlarge: 30GB RAM, 4 cores, $0.03/hour  
 r3-8xlarge: 244GB RAM, 32 cores, $0.25/hour
