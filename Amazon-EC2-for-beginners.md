@@ -21,7 +21,7 @@ What are you waiting for?
 
   Step 1: (Choose an Amazon Machine Image) The Quick Start machine images are selected by default. Choose the Ubuntu one. Currently it's the 4th one down: Ubuntu Server 14.04 LTS (HVM), SSD Volume Type, 64bit. This is a brand new, blank and factory fresh Linux server. Simple. No dependencies. No software or libraries pre-installed that might be out of date.
 
-  Step 2: (Choose an Instance Type) Choose r3-8xlarge (256GB RAM and 32 cores).
+  Step 2: (Choose an Instance Type) Choose r3-8xlarge (244GB RAM and 32 cores).
 
   Step 3: (Configure Instance Details) The maximum bid price is the only one to complete. This is the maximum you're prepared to pay per hour. Start with the current spot price from point 5 above and with knowledge of the history add some margin; e.g., if the spot price is $0.25 then I tend to bid $0.50.  Should you be outbid you have no opportunity to increase your bid ... your instance will just be killed instantly.
 
@@ -47,10 +47,11 @@ What are you waiting for?
   ```bash
 ssh -i mdowle.pem ubuntu@54.67.82.235
 ```
+NB: The .pem filename and the IP address will be different for you.
 
-11. Paste this into a shell (I paste it into my editor's shell). Either do this in the directory where you saved the .pem to or include the path to the .pem file. That's why I put the .pem files in ~ to make this easy since the shell opens in the home directory. Obviously the IP address will be different for you. Enter "yes" to accept authentication.
+11. Paste this into a shell (I paste it into my editor's shell). Either do this in the directory where you saved the .pem to or include the path to the .pem file. That's why I put the .pem files in ~ to make this easy since the shell opens in the home directory. Enter "yes" to accept authentication.
 
-12. You now have a prompt to a factory fresh large-memory machine.  Type `free -h`. Type `lscpu`. :-)
+12. You now have a prompt to a factory fresh large-memory machine. Type `free -h`. Type `lscpu`. Smile.
 
 13. I have the following startup script in my editor which I run by pressing F5.
   ```bash
@@ -69,7 +70,7 @@ require(devtools)
 
 14. Start another shell, paste in the same `ssh` to connect and type `htop`. Leave this running to monitor RAM and CPU usage on the remote instance.
 
-15. Type `df -h` and observe disk size is not large. However you have 256GB of RAM. Use ram risk by writing and reading to `/dev/shm`, plus that'll be very fast disk access. Even if you use 100GB of ram disk, you'll still have 140GB of RAM. Any results you want to keep, transfer them from the server to your local machine.
+15. Type `df -h` and observe disk size is not large. However you have 244GB of RAM. Use ram risk by writing and reading to `/dev/shm`, plus that'll be very fast disk access. Even if you use 100GB of ram disk, you'll still have 140GB of RAM. Any results you want to keep, transfer them from the server to your local machine.
 
 16. To transfer files to and from the server : 
   ```bash
