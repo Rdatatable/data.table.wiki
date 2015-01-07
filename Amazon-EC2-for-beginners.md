@@ -11,7 +11,7 @@ What are you waiting for?
 
 2. Get to the EC2 Management Console and bookmark it in your browser.
 
-3. Click Spot Requests in the left hand menu. Your screen should now look like this : 
+3. Click Spot Requests in the left hand menu. Your screen should now look like this : TO ADD
 
 4. Resist temptation to click the blue "Request Spot Instances" button but click the Pricing History grey button at the top instead.
 
