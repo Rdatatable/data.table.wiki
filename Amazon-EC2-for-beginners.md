@@ -37,19 +37,19 @@ What are you waiting for?
 
 9. (Select an existing key pair or create a new key pair)  Select "Create a new key pair". The "Key Pair name" field is just the name of the file that will be created on your local machine. A different file is needed for each Amazon region it seems. So I have "~/mdowle.pem" for N.California, "~/mdowleOregon.pem" etc.  Enter the file name (without the .pem extension) into the field and click the "Download Key Pair" button and save it somewhere within easy reach (I save them in my home directory ~). Next time you can just "choose an existing key pair" and it will find the appropriate .pem file for that Amazon region.
 
-10. Click "Request Spot Instance" blue button.
+10. Check the tick box and click "Request Spot Instance" blue button.
 
-  Your request will now appear as a new line in the "Spot Requests" view. After at most a minute the status will change to "fulfilled" and you can change to the "Instances" view and you have a new line there as well. Your instance is now running and you are being charged per hour whether it is idle or not. Ensure you don't forget to kill any running instances when you're finished otherwise you'll get a surprise when the monthly bill arrives in your inbox. There are no time limits or warnings about running instances you may have forgotten to terminate.
+  Your request will now appear as a new line in the "Spot Requests" view. After at most a minute the status will change from yellow to a green state "active" and status "fulfilled". However, the view does not refresh automatically so you need to click the refresh button in the top right every 10 seconds or so. You can now change to the "Instances" view (INSTANCES=>Instances on the left menu) and you have a new line there as well. Your instance is now running and you are being charged per hour whether it is idle or not. Ensure you don't forget to kill any running instances when you're finished otherwise you'll get a surprise when the monthly bill arrives in your inbox. There are no time limits or warnings about running instances you may have forgotten to terminate.
 
-9. Select the instance (if not already selected) and click the blue Connect button at the top. This doesn't really connect, it just displays a window showing you how to connect.
+9. Select the instance (if not already selected) by ensuring the blue check box is filled in so that the grey Connect button at the top is active and click it. This doesn't really connect, it just displays a window showing you how to connect.
 
-10. You only need to copy one line from this window, for example : 
+10. Copy the example line from this window, for example : 
   ```bash
 ssh -i mdowle.pem ubuntu@54.67.82.235
 ```
 NB: The .pem filename and the IP address will be different for you.
 
-11. Paste this into a shell (I paste it into my editor's shell). Either do this in the directory where you saved the .pem to or include the path to the .pem file. That's why I put the .pem files in ~ to make this easy since the shell opens in the home directory. Enter "yes" to accept authentication.
+11. Paste this into a shell (I paste it into my editor's shell). Either do this in the directory where you saved the .pem to or include the path to the .pem file. That's why I put the .pem files in ~ to make this easy since the shell opens in the home directory. Enter "yes" to "Are you sure you want to continue connecting (yes/no)?"
 
 12. You now have a prompt to a factory fresh large-memory machine. Type `free -h`. Type `lscpu`. Smile.
 
@@ -68,7 +68,7 @@ require(devtools)
 # Use R as normal ...
 ```
 
-  Once you're used to it, you can get to this point in about 2 minutes.
+  Once you're used to it, you can get to this point in under 5 minutes.
 
 14. Start another shell, paste in the same `ssh` to connect and type `htop`. Leave this running to monitor RAM and CPU usage on the remote instance.
 
