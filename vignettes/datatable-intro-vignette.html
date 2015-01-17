@@ -85,7 +85,8 @@ code > span.er { color: #ff0000; font-weight: bold; }
 <h2>Data</h2>
 <p>In this vignette, we will use <a href="https://github.com/arunsrinivasan/flights/wiki/NYC-Flights-2014-data">NYC-flights14</a> data. It contains On-Time flights data from the <a href="http://www.transtats.bts.gov/DL_SelectFields.asp?Table_ID=236">Bureau of Transporation Statistics</a> for all the flights that departed from New York City airports in 2014 (inspired by <a href="https://github.com/hadley/nycflights13">nycflights13</a>). The data is available only for Jan-Oct’14.</p>
 <p>We can use <em>data.table’s</em> fast file reader <code>fread</code> to load <em>flights</em> directly as follows:</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights &lt;-<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;</span>)
+<pre class="sourceCode r"><code class="sourceCode r"><span class="co"># flights &lt;- fread(&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;)</span>
+flights =<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;/Users/dragonfly/Dropbox/Public/github/flights.wiki/NYCflights14/flights14.csv&quot;</span>)
 flights
 <span class="co">#         year month day dep_time dep_delay arr_time arr_delay cancelled carrier tailnum flight</span>
 <span class="co">#      1: 2014     1   1      914        14     1238        13         0      AA  N338AA      1</span>
@@ -273,7 +274,7 @@ ans
 <span class="co"># 6:         0         4</span>
 
 ## alternatively
-<span class="co"># flights[, list(arr_delay, dep_delay)]</span></code></pre>
+<span class="co"># ans &lt;- flights[, list(arr_delay, dep_delay)]</span></code></pre>
 </div>
 <div id="section-6" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
@@ -285,7 +286,8 @@ ans
 <h3>e) Compute or <em>do</em> in <code>j</code></h3>
 <div id="how-many-trips-have-had-total-delay-0" class="section level4">
 <h4>– How many trips have had total delay &lt; 0?</h4>
-<pre class="sourceCode r"><code class="sourceCode r">flights[, <span class="kw">sum</span>((arr_delay +<span class="st"> </span>dep_delay) &lt;<span class="st"> </span><span class="dv">0</span>)]
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[, <span class="kw">sum</span>((arr_delay +<span class="st"> </span>dep_delay) &lt;<span class="st"> </span><span class="dv">0</span>)]
+ans
 <span class="co"># [1] 141814</span></code></pre>
 </div>
 <div id="whats-happening-here" class="section level4 bs-callout bs-callout-info">
@@ -315,7 +317,8 @@ ans
 </div>
 <div id="how-many-trips-have-been-made-in-2014-from-jfk-airport-in-the-month-of-june" class="section level4">
 <h4>– How many trips have been made in 2014 from “JFK” airport in the month of June?</h4>
-<pre class="sourceCode r"><code class="sourceCode r">flights[origin ==<span class="st"> &quot;JFK&quot;</span> &amp;<span class="st"> </span>month ==<span class="st"> </span>6L, <span class="kw">length</span>(dest)]
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[origin ==<span class="st"> &quot;JFK&quot;</span> &amp;<span class="st"> </span>month ==<span class="st"> </span>6L, <span class="kw">length</span>(dest)]
+ans
 <span class="co"># [1] 8422</span></code></pre>
 <p>The function <code>length()</code> requires an input argument. We just needed to compute the number of rows in the subset. We could have used any other column as input argument to <code>length()</code> really.</p>
 <p>This type of operation occurs quite frequently, especially while grouping as we will see in the next section, that <em>data.table</em> provides a <em>special symbol</em> <code>.N</code> for it.</p>
@@ -329,7 +332,8 @@ ans
 <div id="section-8" class="section level1">
 <h1></h1>
 <p>So we can now accomplish the same task by using <code>.N</code> as follows:</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights[origin ==<span class="st"> &quot;JFK&quot;</span> &amp;<span class="st"> </span>month ==<span class="st"> </span>6L, .N]
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[origin ==<span class="st"> &quot;JFK&quot;</span> &amp;<span class="st"> </span>month ==<span class="st"> </span>6L, .N]
+ans
 <span class="co"># [1] 8422</span></code></pre>
 <div id="section-9" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
@@ -391,23 +395,26 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 <h3>a) Grouping using <code>by</code></h3>
 <div id="how-can-we-get-the-number-of-trips-corresponding-to-each-origin-airport" class="section level4">
 <h4>– How can we get the number of trips corresponding to each origin airport?</h4>
-<pre class="sourceCode r"><code class="sourceCode r">flights[, .(.N), by=.(origin)]
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[, .(.N), by=.(origin)]
+ans
 <span class="co">#    origin     N</span>
 <span class="co"># 1:    JFK 81483</span>
 <span class="co"># 2:    LGA 84433</span>
 <span class="co"># 3:    EWR 87400</span>
 
-## or equivalently as a character vector
-<span class="co"># flights[, .(.N), by=&quot;origin&quot;] # useful in programming</span></code></pre>
+## or equivalently using a character vector in 'by'
+<span class="co"># ans &lt;- flights[, .(.N), by=&quot;origin&quot;]</span></code></pre>
 </div>
 <div id="section-11" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
-<li><p>We know <code>.N</code> <a href="#special-N">is a special variable</a> that holds the number of rows in the current group. Grouping by <code>origin</code> evaluates <code>.N</code> for each group and therefore returns the desired result.</p></li>
+<li><p>We know <code>.N</code> <a href="#special-N">is a special variable</a> that holds the number of rows in the current group. Grouping by <code>origin</code> obtains the number of rows, <code>.N</code>, for each group.</p></li>
 <li><p>By doing <code>head(flights)</code> you can see that the origin airports occur in the order <em>“JFK”</em>, <em>“LGA”</em> and <em>“EWR”</em>. The original order of grouping variables is preserved in the result.</p></li>
 <li><p>Since we did not provide a name for the column returned in <code>j</code>, it was named <code>N</code>automatically by recognising the special symbol <code>.N</code>.</p></li>
+<li><p><code>by</code> also accepts character vector of column names. It is particularly useful to program with, for e.g., designing a function with the columns to be group by as a function argument.</p></li>
 <li><p>When there’s only one column or expression to refer to in <code>j</code> and <code>by</code>, we can drop the <code>.()</code> notation. This is purely for convenience. We could instead do:</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights[, .N, by=origin]
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[, .N, by=origin]
+ans
 <span class="co">#    origin     N</span>
 <span class="co"># 1:    JFK 81483</span>
 <span class="co"># 2:    LGA 84433</span>
@@ -420,65 +427,62 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 </div>
 <div id="section-12" class="section level1">
 <h1></h1>
-<p><strong>But wait</strong>. This does not take into account the trips that were cancelled.</p>
 <div id="origin-.N" class="section level4">
-<h4>– Now how can we calculate the number of non-cancelled trips for each origin airport?</h4>
-<p>We already have a binary column <code>cancelled</code>, which when <code>1</code> indicates that the trip was cancelled.</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights[cancelled ==<span class="st"> </span>0L, .N, by=origin]
+<h4>– How can we calculate the number of trips for each origin airport for carrier code <em>“AA”</em>?</h4>
+<p>The unique carrier code <em>“AA”</em> corresponds to <em>American Airlines Inc.</em></p>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, .N, by=origin]
+ans
 <span class="co">#    origin     N</span>
-<span class="co"># 1:    JFK 81483</span>
-<span class="co"># 2:    LGA 84433</span>
-<span class="co"># 3:    EWR 87400</span></code></pre>
+<span class="co"># 1:    JFK 11923</span>
+<span class="co"># 2:    LGA 11730</span>
+<span class="co"># 3:    EWR  2649</span></code></pre>
 </div>
 <div id="section-13" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
-<li><p>We first obtain the row indices for those flights that were <em>not</em> cancelled in <code>i</code>.</p></li>
-<li><p><em>On that subset</em>, we compute the number of observations, but grouped by <code>origin</code>. Once again no columns are actually materialised here, because the <code>j-expression</code> does not require any columns to be actually subsetted and is therefore fast and memory efficient.</p></li>
+<li><p>We first obtain the row indices for the expression <code>carrier == &quot;AA&quot;</code> from <code>i</code>.</p></li>
+<li><p>Using those <em>row indices</em>, we obtain the number of rows while grouped by <code>origin</code>. Once again no columns are actually materialised here, because the <code>j-expression</code> does not require any columns to be actually subsetted and is therefore fast and memory efficient.</p></li>
 </ul>
 </div>
 <div id="origin-dest-.N" class="section level4">
-<h4>– How can we get the total number of non-cancelled trips for each <code>origin, dest</code> pair?</h4>
-<pre class="sourceCode r"><code class="sourceCode r">flights[cancelled ==<span class="st"> </span>0L, .N, by=.(origin,dest)]
-<span class="co">#      origin dest     N</span>
-<span class="co">#   1:    JFK  LAX 10208</span>
-<span class="co">#   2:    LGA  PBI  2307</span>
-<span class="co">#   3:    EWR  LAX  4226</span>
-<span class="co">#   4:    JFK  MIA  2750</span>
-<span class="co">#   5:    JFK  SEA  1815</span>
-<span class="co">#  ---                  </span>
-<span class="co"># 217:    LGA  AVL     2</span>
-<span class="co"># 218:    LGA  GSP     3</span>
-<span class="co"># 219:    LGA  SBN     2</span>
-<span class="co"># 220:    EWR  SBN     6</span>
-<span class="co"># 221:    LGA  DAL    15</span>
+<h4>– How can we get the total number of trips for each <code>origin, dest</code> pair for carrier code <em>“AA”</em>?</h4>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, .N, by=.(origin,dest)]
+<span class="kw">head</span>(ans)
+<span class="co">#    origin dest    N</span>
+<span class="co"># 1:    JFK  LAX 3387</span>
+<span class="co"># 2:    LGA  PBI  245</span>
+<span class="co"># 3:    EWR  LAX   62</span>
+<span class="co"># 4:    JFK  MIA 1876</span>
+<span class="co"># 5:    JFK  SEA  298</span>
+<span class="co"># 6:    EWR  MIA  848</span>
 
-## or equivalently as a character vector
-<span class="co"># flights[cancelled == 0, .N, by=c(&quot;origin&quot;, &quot;dest&quot;)] # useful in programming</span></code></pre>
+## or equivalently using a character vector in 'by'
+<span class="co"># ans &lt;- flights[carrier == &quot;AA&quot;, .N, by=c(&quot;origin&quot;, &quot;dest&quot;)]</span></code></pre>
 </div>
 <div id="section-14" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
-<li><code>by</code> can take multiple columns. We just provide all the columns by which to group by.</li>
+<li><code>by</code> accepts multiple columns. We just provide all the columns by which to group by.</li>
 </ul>
 </div>
 <div id="origin-dest-month" class="section level4">
-<h4>– How can we get the average arrival and departure delay for all non-cancelled flights for each <code>orig,dest</code> pair for each month?</h4>
-<pre class="sourceCode r"><code class="sourceCode r">flights[cancelled ==<span class="st"> </span>0L, 
+<h4>– How can we get the average arrival and departure delay for each <code>orig,dest</code> pair for each month for carrier code <em>“AA”</em>?</h4>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, 
         .(<span class="kw">mean</span>(arr_delay), <span class="kw">mean</span>(dep_delay)), 
         by=.(origin, dest, month)]
-<span class="co">#       origin dest month         V1        V2</span>
-<span class="co">#    1:    JFK  LAX     1  11.342956 20.521940</span>
-<span class="co">#    2:    LGA  PBI     1  23.000000 21.382143</span>
-<span class="co">#    3:    EWR  LAX     1   7.906494 18.745455</span>
-<span class="co">#    4:    JFK  MIA     1  20.454902 22.505882</span>
-<span class="co">#    5:    JFK  SEA     1  15.101449 27.253623</span>
-<span class="co">#   ---                                       </span>
-<span class="co"># 1913:    EWR  SAT    10 -15.500000  9.333333</span>
-<span class="co"># 1914:    EWR  BTV    10  -2.000000 -3.800000</span>
-<span class="co"># 1915:    EWR  ORF    10   6.833333 12.000000</span>
-<span class="co"># 1916:    LGA  DAL    10 -16.000000 -6.266667</span>
-<span class="co"># 1917:    LGA  CVG    10 -11.333333 -5.666667</span></code></pre>
+ans
+<span class="co">#      origin dest month         V1         V2</span>
+<span class="co">#   1:    JFK  LAX     1   6.590361 14.2289157</span>
+<span class="co">#   2:    LGA  PBI     1  -7.758621  0.3103448</span>
+<span class="co">#   3:    EWR  LAX     1   1.366667  7.5000000</span>
+<span class="co">#   4:    JFK  MIA     1  15.720670 18.7430168</span>
+<span class="co">#   5:    JFK  SEA     1  14.357143 30.7500000</span>
+<span class="co">#  ---                                        </span>
+<span class="co"># 196:    LGA  MIA    10  -6.251799 -1.4208633</span>
+<span class="co"># 197:    JFK  MIA    10  -1.880184  6.6774194</span>
+<span class="co"># 198:    EWR  PHX    10  -3.032258 -4.2903226</span>
+<span class="co"># 199:    JFK  MCO    10 -10.048387 -1.6129032</span>
+<span class="co"># 200:    JFK  DCA    10  16.483871 15.5161290</span></code></pre>
 </div>
 <div id="section-15" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
@@ -496,21 +500,22 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 <p><em>data.table</em> retaining the original order of groups is intentional and by design. There are cases when preserving the original order is essential. But at times we would like to automatically sort by the variables we grouped by.</p>
 <div id="so-how-can-we-directly-order-by-all-the-grouping-variables" class="section level4">
 <h4>– So how can we directly order by all the grouping variables?</h4>
-<pre class="sourceCode r"><code class="sourceCode r">flights[cancelled ==<span class="st"> </span>0L, 
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, 
         .(<span class="kw">mean</span>(arr_delay), <span class="kw">mean</span>(dep_delay)), 
         keyby=.(origin, dest, month)]
-<span class="co">#       origin dest month          V1         V2</span>
-<span class="co">#    1:    EWR  ALB     1  35.4047619 42.5000000</span>
-<span class="co">#    2:    EWR  ALB     2   1.7333333  9.3333333</span>
-<span class="co">#    3:    EWR  ALB     3   1.4266667  9.0266667</span>
-<span class="co">#    4:    EWR  ALB     4  46.1666667 48.6666667</span>
-<span class="co">#    5:    EWR  ALB     5 -10.1875000  4.0000000</span>
-<span class="co">#   ---                                         </span>
-<span class="co"># 1913:    LGA  XNA     6  -2.7391304  2.3695652</span>
-<span class="co"># 1914:    LGA  XNA     7   4.8666667  4.7555556</span>
-<span class="co"># 1915:    LGA  XNA     8   0.9772727 -0.8181818</span>
-<span class="co"># 1916:    LGA  XNA     9  -7.1250000  2.8333333</span>
-<span class="co"># 1917:    LGA  XNA    10  11.7291667 11.6666667</span></code></pre>
+ans
+<span class="co">#      origin dest month         V1         V2</span>
+<span class="co">#   1:    EWR  DFW     1   6.427673 10.0125786</span>
+<span class="co">#   2:    EWR  DFW     2  10.536765 11.3455882</span>
+<span class="co">#   3:    EWR  DFW     3  12.865031  8.0797546</span>
+<span class="co">#   4:    EWR  DFW     4  17.792683 12.9207317</span>
+<span class="co">#   5:    EWR  DFW     5  18.487805 18.6829268</span>
+<span class="co">#  ---                                        </span>
+<span class="co"># 196:    LGA  PBI     1  -7.758621  0.3103448</span>
+<span class="co"># 197:    LGA  PBI     2  -7.865385  2.4038462</span>
+<span class="co"># 198:    LGA  PBI     3  -5.754098  3.0327869</span>
+<span class="co"># 199:    LGA  PBI     4 -13.966667 -4.7333333</span>
+<span class="co"># 200:    LGA  PBI     5 -10.357143 -6.8571429</span></code></pre>
 </div>
 <div id="section-17" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
@@ -523,20 +528,20 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 </div>
 <div id="c-chaining" class="section level3">
 <h3>c) Chaining</h3>
-<p>Let’s reconsider the task of <a href="#origin-dest-.N">getting the total number of non-cancelled trips for each <code>origin, dest</code> pair</a>.</p>
-<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[cancelled ==<span class="st"> </span>0L, .N, by =<span class="st"> </span>.(origin, dest)]</code></pre>
+<p>Let’s reconsider the task of <a href="#origin-dest-.N">getting the total number of trips for each <code>origin, dest</code> pair for carrier <em>“AA”</em></a>.</p>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, .N, by =<span class="st"> </span>.(origin, dest)]</code></pre>
 <div id="how-can-we-order-ans-using-the-columns-origin-in-ascending-order-and-dest-in-descending-order" class="section level4">
 <h4>– How can we order <code>ans</code> using the columns <code>origin</code> in ascending order, and <code>dest</code> in descending order?</h4>
 <p>We can store the intermediate result in a variable, and then use <code>order(origin, -dest)</code> on that variable. It seems fairly straightforward.</p>
 <pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>ans[<span class="kw">order</span>(origin, -dest)]
 <span class="kw">head</span>(ans)
 <span class="co">#    origin dest    N</span>
-<span class="co"># 1:    EWR  XNA  195</span>
-<span class="co"># 2:    EWR  TYS  238</span>
-<span class="co"># 3:    EWR  TVC   20</span>
-<span class="co"># 4:    EWR  TUL  201</span>
-<span class="co"># 5:    EWR  TPA 1833</span>
-<span class="co"># 6:    EWR  SYR   86</span></code></pre>
+<span class="co"># 1:    EWR  PHX  121</span>
+<span class="co"># 2:    EWR  MIA  848</span>
+<span class="co"># 3:    EWR  LAX   62</span>
+<span class="co"># 4:    EWR  DFW 1618</span>
+<span class="co"># 5:    JFK  STT  229</span>
+<span class="co"># 6:    JFK  SJU  690</span></code></pre>
 </div>
 <div id="section-18" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
@@ -550,20 +555,19 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 <div id="section-19" class="section level1">
 <h1></h1>
 <p>But this requires having to assign the intermediate result and then overwriting that result. We can do one better and avoid this intermediate assignment on to a variable altogther by <code>chaining</code> expressions.</p>
-<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[cancelled ==<span class="st"> </span>0L, .N, by=.(origin, dest)][<span class="kw">order</span>(origin, -dest)]
-ans
-<span class="co">#      origin dest    N</span>
-<span class="co">#   1:    EWR  XNA  195</span>
-<span class="co">#   2:    EWR  TYS  238</span>
-<span class="co">#   3:    EWR  TVC   20</span>
-<span class="co">#   4:    EWR  TUL  201</span>
-<span class="co">#   5:    EWR  TPA 1833</span>
-<span class="co">#  ---                 </span>
-<span class="co"># 217:    LGA  BHM  124</span>
-<span class="co"># 218:    LGA  BGR  274</span>
-<span class="co"># 219:    LGA  AVL    2</span>
-<span class="co"># 220:    LGA  ATL 6925</span>
-<span class="co"># 221:    LGA  AGS    3</span></code></pre>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, .N, by=.(origin, dest)][<span class="kw">order</span>(origin, -dest)]
+<span class="kw">head</span>(ans, <span class="dv">10</span>)
+<span class="co">#     origin dest    N</span>
+<span class="co">#  1:    EWR  PHX  121</span>
+<span class="co">#  2:    EWR  MIA  848</span>
+<span class="co">#  3:    EWR  LAX   62</span>
+<span class="co">#  4:    EWR  DFW 1618</span>
+<span class="co">#  5:    JFK  STT  229</span>
+<span class="co">#  6:    JFK  SJU  690</span>
+<span class="co">#  7:    JFK  SFO 1312</span>
+<span class="co">#  8:    JFK  SEA  298</span>
+<span class="co">#  9:    JFK  SAN  299</span>
+<span class="co"># 10:    JFK  ORD  432</span></code></pre>
 <div id="section-20" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
@@ -580,7 +584,8 @@ ans
 <div id="can-by-accept-expressions-as-well-or-just-take-columns" class="section level4">
 <h4>– Can <code>by</code> accept <em>expressions</em> as well or just take columns?</h4>
 <p>Yes it does. As an example, if we would like to find out how many flights started late but arrived early (or on time), started and arrived late etc…</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights[, .N, .(dep_delay&gt;<span class="dv">0</span>, arr_delay&gt;<span class="dv">0</span>)]
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[, .N, .(dep_delay&gt;<span class="dv">0</span>, arr_delay&gt;<span class="dv">0</span>)]
+ans
 <span class="co">#    dep_delay arr_delay      N</span>
 <span class="co"># 1:      TRUE      TRUE  72836</span>
 <span class="co"># 2:     FALSE      TRUE  34583</span>
@@ -673,22 +678,22 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <div id="section-27" class="section level1">
 <h1></h1>
 <p>Now let us try to use <code>.SD</code> along with <code>.SDcols</code> to get the <code>mean()</code> of <code>arr_delay</code> and <code>dep_delay</code> columns grouped by <code>origin</code>, <code>dest</code> and <code>month</code>.</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights[cancelled ==<span class="st"> </span>0L,                     ## On all non-cancelled flights
+<pre class="sourceCode r"><code class="sourceCode r">flights[carrier ==<span class="st"> &quot;AA&quot;</span>,                     ## Only on trips with carrier &quot;AA&quot;
         <span class="kw">lapply</span>(.SD, mean),                   ## compute the mean
         by=.(origin, dest, month),           ## for every 'origin,dest,month'
         .SDcols=<span class="kw">c</span>(<span class="st">&quot;arr_delay&quot;</span>, <span class="st">&quot;dep_delay&quot;</span>)] ## for just those specified in .SDcols
-<span class="co">#       origin dest month  arr_delay dep_delay</span>
-<span class="co">#    1:    JFK  LAX     1  11.342956 20.521940</span>
-<span class="co">#    2:    LGA  PBI     1  23.000000 21.382143</span>
-<span class="co">#    3:    EWR  LAX     1   7.906494 18.745455</span>
-<span class="co">#    4:    JFK  MIA     1  20.454902 22.505882</span>
-<span class="co">#    5:    JFK  SEA     1  15.101449 27.253623</span>
-<span class="co">#   ---                                       </span>
-<span class="co"># 1913:    EWR  SAT    10 -15.500000  9.333333</span>
-<span class="co"># 1914:    EWR  BTV    10  -2.000000 -3.800000</span>
-<span class="co"># 1915:    EWR  ORF    10   6.833333 12.000000</span>
-<span class="co"># 1916:    LGA  DAL    10 -16.000000 -6.266667</span>
-<span class="co"># 1917:    LGA  CVG    10 -11.333333 -5.666667</span></code></pre>
+<span class="co">#      origin dest month  arr_delay  dep_delay</span>
+<span class="co">#   1:    JFK  LAX     1   6.590361 14.2289157</span>
+<span class="co">#   2:    LGA  PBI     1  -7.758621  0.3103448</span>
+<span class="co">#   3:    EWR  LAX     1   1.366667  7.5000000</span>
+<span class="co">#   4:    JFK  MIA     1  15.720670 18.7430168</span>
+<span class="co">#   5:    JFK  SEA     1  14.357143 30.7500000</span>
+<span class="co">#  ---                                        </span>
+<span class="co"># 196:    LGA  MIA    10  -6.251799 -1.4208633</span>
+<span class="co"># 197:    JFK  MIA    10  -1.880184  6.6774194</span>
+<span class="co"># 198:    EWR  PHX    10  -3.032258 -4.2903226</span>
+<span class="co"># 199:    JFK  MCO    10 -10.048387 -1.6129032</span>
+<span class="co"># 200:    JFK  DCA    10  16.483871 15.5161290</span></code></pre>
 <div id="f-subset-.sd-for-each-group" class="section level3">
 <h3>f) Subset <code>.SD</code> for each group:</h3>
 <div id="how-can-we-return-the-first-two-rows-for-each-month" class="section level4">
@@ -717,6 +722,25 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <li><p>For each group, <code>head(.SD, 2)</code> returns the first two rows as a <em>data.table</em> which is also a list. So we do not have to wrap it with <code>.()</code>.</p></li>
 </ul>
 </div>
+<div id="get-the-top-five-hours-where-maximum-number-of-trips-were-made-along-with-the-number-of-trips." class="section level4">
+<h4>– Get the top five hours where maximum number of trips were made, along with the number of trips.</h4>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[, .N, by=hour][<span class="kw">order</span>(-N), <span class="kw">head</span>(.SD, <span class="dv">5</span>)]
+ans
+<span class="co">#    hour     N</span>
+<span class="co"># 1:    8 20814</span>
+<span class="co"># 2:   17 17566</span>
+<span class="co"># 3:    6 17499</span>
+<span class="co"># 4:   16 17216</span>
+<span class="co"># 5:    7 16950</span></code></pre>
+</div>
+<div id="section-29" class="section level4 bs-callout bs-callout-info">
+<h4></h4>
+<ul>
+<li><p>First we calculate the total number of trips for each hour. Note that we did not name the column in <code>j</code> and therefore it will be automatically named <code>N</code>.</p></li>
+<li><p>We then <em>chain</em> that result ogether to order by the number of trips in <em>descending</em> order in <code>i</code>. The first five <em>row indices</em> would now correspond to the top five trips. Then we simply pick the columns corresponding to those row indices using <code>.SD</code> and base R function <code>head()</code>.</p></li>
+<li><p>Now, how would you do the same, but for top five minimum trips?</p></li>
+</ul>
+</div>
 </div>
 <div id="g-why-keep-j-so-flexible" class="section level3">
 <h3>g) Why keep <code>j</code> so flexible?</h3>
@@ -738,7 +762,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co"># 11:  c   6</span>
 <span class="co"># 12:  c  12</span></code></pre>
 </div>
-<div id="section-29" class="section level4 bs-callout bs-callout-info">
+<div id="section-30" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li>That’s it. There is no special syntax required. All we need to know is the base function <code>c()</code> which concatenates vectors and <a href="#tip-1">the tip from before</a>.</li>
@@ -752,7 +776,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co"># 2:  a  4, 5,10,11</span>
 <span class="co"># 3:  c        6,12</span></code></pre>
 </div>
-<div id="section-30" class="section level4 bs-callout bs-callout-info">
+<div id="section-31" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Here, we first concatenate the values with <code>c(a,b)</code> for each group, and wrap that with <code>list()</code>. So for each group, we return a list of all concatenated values.</p></li>
@@ -761,7 +785,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 </div>
 </div>
 </div>
-<div id="section-31" class="section level1">
+<div id="section-32" class="section level1">
 <h1></h1>
 <p>Once you start internalising usage in <code>j</code>, you will realise how powerful the syntax can be. A very useful way to understand it is by playing around, with the help of <code>print()</code>.</p>
 <p>For example:</p>
@@ -807,7 +831,7 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </div>
 </div>
 </div>
-<div id="section-32" class="section level1">
+<div id="section-33" class="section level1">
 <h1></h1>
 <div id="using-by" class="section level4 bs-callout bs-callout-info">
 <h4>Using <code>by</code>:</h4>
@@ -824,14 +848,14 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </ul>
 </div>
 </div>
-<div id="section-33" class="section level1">
+<div id="section-34" class="section level1">
 <h1></h1>
 <div id="and-remember-the-tip" class="section level4 bs-callout bs-callout-warning">
 <h4>And remember the tip:</h4>
 <p>As long as <code>j</code> returns a <em>list</em>, each element of the list will become a column in the resulting <em>data.table</em>.</p>
 </div>
 </div>
-<div id="section-34" class="section level1">
+<div id="section-35" class="section level1">
 <h1></h1>
 <p>We will see how to <em>add/update/delete</em> columns <em>by reference</em> and how to combine them with <code>i</code> and <code>by</code> in the next vignette.</p>
 <hr />
