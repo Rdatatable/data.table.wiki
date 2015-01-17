@@ -157,8 +157,8 @@ DT
 <p>In contrast to a <em>data.frame</em>, you can do <em>a lot more</em> than just subsetting rows and selecting columns within the frame of a <em>data.table</em>, i.e., within <code>[ ... ]</code>. To understand it we will have to first look at the <em>general form</em> of <em>data.table</em> syntax, as shown below:</p>
 <pre class="sourceCode r"><code class="sourceCode r">DT[i, j, by]
 
-<span class="co">#   R:      i                 j        by</span>
-<span class="co"># SQL:  where   select | update  group by</span></code></pre>
+##   R:      i                 j        by
+## SQL:  where   select | update  group by</code></pre>
 <p>Users who have a SQL background might perhaps immediately relate to this syntax.</p>
 <div id="the-way-to-read-it-out-loud-is" class="section level4 bs-callout bs-callout-info">
 <h4>The way to read it (out loud) is:</h4>
@@ -272,7 +272,7 @@ ans
 <span class="co"># 5:         1         2</span>
 <span class="co"># 6:         0         4</span>
 
-<span class="co"># alternatively</span>
+## alternatively
 <span class="co"># flights[, list(arr_delay, dep_delay)]</span></code></pre>
 </div>
 <div id="section-6" class="section level4 bs-callout bs-callout-info">
@@ -397,7 +397,7 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 <span class="co"># 2:    LGA 84433</span>
 <span class="co"># 3:    EWR 87400</span>
 
-<span class="co"># or equivalently as a character vector</span>
+## or equivalently as a character vector
 <span class="co"># flights[, .(.N), by=&quot;origin&quot;] # useful in programming</span></code></pre>
 </div>
 <div id="section-11" class="section level4 bs-callout bs-callout-info">
@@ -453,7 +453,7 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 <span class="co"># 220:    EWR  SBN     6</span>
 <span class="co"># 221:    LGA  DAL    15</span>
 
-<span class="co"># or equivalently as a character vector</span>
+## or equivalently as a character vector
 <span class="co"># flights[cancelled == 0, .N, by=c(&quot;origin&quot;, &quot;dest&quot;)] # useful in programming</span></code></pre>
 </div>
 <div id="section-14" class="section level4 bs-callout bs-callout-info">
@@ -604,16 +604,25 @@ ans
 <p>How can we do this efficiently? To get there, refresh on <a href="#tip-1">this tip</a> - <em>“As long as j-expression returns a list, each element of the list will be converted to a column in the resulting data.table”</em>. Suppose we can refer to the <em>data subset for each group</em> as a variable <em>while grouping</em>, then we can loop through all the columns of that variable using the already familiar base function <code>lapply()</code>. We don’t have to learn any new function.</p>
 </div>
 <div id="special-SD" class="section level4 bs-callout bs-callout-warning">
-<h4>Special variable <code>.SD</code>:</h4>
-<p><em>data.table</em> provides a <em>special</em> variable, called <code>.SD</code>. It stands for <strong>S</strong>ubset of <strong>D</strong>ata. It by itself is a <em>data.table</em> that holds the data for <em>that group</em>.</p>
+<h4>Special symbol <code>.SD</code>:</h4>
+<p><em>data.table</em> provides a <em>special</em> symbol, called <code>.SD</code>. It stands for <strong>S</strong>ubset of <strong>D</strong>ata. It by itself is a <em>data.table</em> that holds the data for <em>that group</em>.</p>
 <p>Recall that a <em>data.table</em> is internally a list as well with all it’s columns of equal length.</p>
 </div>
 </div>
 </div>
 <div id="section-22" class="section level1">
 <h1></h1>
-<p>Let’s use the <em>data.table</em> <code>DT</code> from the very beginning to get a glimpse of what <code>.SD</code> looks like.</p>
-<pre class="sourceCode r"><code class="sourceCode r">DT[, <span class="kw">print</span>(.SD), by=ID]
+<p>Let’s use the <a href="#what-is-datatable-1a"><em>data.table</em> <code>DT</code> from before</a> to get a glimpse of what <code>.SD</code> looks like.</p>
+<pre class="sourceCode r"><code class="sourceCode r">DT
+<span class="co">#    ID a  b  c</span>
+<span class="co"># 1:  b 1  7 13</span>
+<span class="co"># 2:  b 2  8 14</span>
+<span class="co"># 3:  b 3  9 15</span>
+<span class="co"># 4:  a 4 10 16</span>
+<span class="co"># 5:  a 5 11 17</span>
+<span class="co"># 6:  c 6 12 18</span>
+
+DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co">#    a b  c</span>
 <span class="co"># 1: 1 7 13</span>
 <span class="co"># 2: 2 8 14</span>
@@ -643,9 +652,9 @@ ans
 <div id="section-25" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
-<li><p><code>.SD</code> has columns <em>a</em>, <em>b</em> and <em>c</em> for each group. We compute the <code>mean()</code> on each of these columns using the already familiar base function <code>lapply()</code>.</p></li>
+<li><p><code>.SD</code> holds the rows corresponding to columns <em>a</em>, <em>b</em> and <em>c</em> for that group. We compute the <code>mean()</code> on each of these columns using the already familiar base function <code>lapply()</code>.</p></li>
 <li><p>Each group returns a list of three elements containing the mean value which will become the columns of the resulting <code>data.table</code>.</p></li>
-<li><p>Since <code>lapply()</code> returns a <em>list</em> (if necessary, refer to <a href="#tip-1">this tip</a>), there is no need to wrap it with an additional <code>.()</code>.</p></li>
+<li><p>Since <code>lapply()</code> returns a <em>list</em>, there is no need to wrap it with an additional <code>.()</code> (if necessary, refer to <a href="#tip-1">this tip</a>).</p></li>
 </ul>
 </div>
 </div>
@@ -658,13 +667,10 @@ ans
 <div id="sdcols" class="section level4 bs-callout bs-callout-warning">
 <h4>.SDcols</h4>
 <p>Using the argument <code>.SDcols</code>. It accepts either column names or column indices. For example, <code>.SDcols = c(&quot;arr_delay&quot;, &quot;dep_delay&quot;)</code> ensures that <code>.SD</code> contains only these two columns for each group.</p>
+<p>You can also provide the columns to remove instead of columns to keep using <code>-</code> sign.</p>
 </div>
 </div>
 <div id="section-27" class="section level1">
-<h1></h1>
-<p>You can also provide the columns to remove instead of columns to keep using <code>-</code> sign.</p>
-</div>
-<div id="section-28" class="section level1">
 <h1></h1>
 <p>Now let us try to use <code>.SD</code> along with <code>.SDcols</code> to get the <code>mean()</code> of <code>arr_delay</code> and <code>dep_delay</code> columns grouped by <code>origin</code>, <code>dest</code> and <code>month</code>.</p>
 <pre class="sourceCode r"><code class="sourceCode r">flights[cancelled ==<span class="st"> </span>0L,                     ## On all non-cancelled flights
@@ -704,7 +710,7 @@ ans
 <span class="co"># 5:  LAX      375     2475    8  49</span>
 <span class="co"># 6:  LAX      368     2475   11  57</span></code></pre>
 </div>
-<div id="section-29" class="section level4 bs-callout bs-callout-info">
+<div id="section-28" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p><code>.SD</code> is a <em>data.table</em> that holds all the rows for <em>that group</em>. We simply subset the first two rows as we have seen <a href="#subset-rows-integer">here</a> already.</p></li>
@@ -732,7 +738,7 @@ ans
 <span class="co"># 11:  c   6</span>
 <span class="co"># 12:  c  12</span></code></pre>
 </div>
-<div id="section-30" class="section level4 bs-callout bs-callout-info">
+<div id="section-29" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li>That’s it. There is no special syntax required. All we need to know is the base function <code>c()</code> which concatenates vectors and <a href="#tip-1">the tip from before</a>.</li>
@@ -746,7 +752,7 @@ ans
 <span class="co"># 2:  a  4, 5,10,11</span>
 <span class="co"># 3:  c        6,12</span></code></pre>
 </div>
-<div id="section-31" class="section level4 bs-callout bs-callout-info">
+<div id="section-30" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Here, we first concatenate the values with <code>c(a,b)</code> for each group, and wrap that with <code>list()</code>. So for each group, we return a list of all concatenated values.</p></li>
@@ -755,18 +761,18 @@ ans
 </div>
 </div>
 </div>
-<div id="section-32" class="section level1">
+<div id="section-31" class="section level1">
 <h1></h1>
 <p>Once you start internalising usage in <code>j</code>, you will realise how powerful the syntax can be. A very useful way to understand it is by playing around, with the help of <code>print()</code>.</p>
 <p>For example:</p>
-<pre class="sourceCode r"><code class="sourceCode r"><span class="co"># (1) look at the difference between</span>
+<pre class="sourceCode r"><code class="sourceCode r">## (1) look at the difference between
 DT[, <span class="kw">print</span>(<span class="kw">c</span>(a,b)), by=ID]
 <span class="co"># [1] 1 2 3 7 8 9</span>
 <span class="co"># [1]  4  5 10 11</span>
 <span class="co"># [1]  6 12</span>
 <span class="co"># Empty data.table (0 rows) of 1 col: ID</span>
 
-<span class="co"># (2) and</span>
+## (2) and
 DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw">c</span>(a,b))), by=ID]
 <span class="co"># [[1]]</span>
 <span class="co"># [1] 1 2 3 7 8 9</span>
@@ -801,7 +807,7 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </div>
 </div>
 </div>
-<div id="section-33" class="section level1">
+<div id="section-32" class="section level1">
 <h1></h1>
 <div id="using-by" class="section level4 bs-callout bs-callout-info">
 <h4>Using <code>by</code>:</h4>
@@ -818,14 +824,14 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </ul>
 </div>
 </div>
-<div id="section-34" class="section level1">
+<div id="section-33" class="section level1">
 <h1></h1>
 <div id="and-remember-the-tip" class="section level4 bs-callout bs-callout-warning">
 <h4>And remember the tip:</h4>
 <p>As long as <code>j</code> returns a <em>list</em>, each element of the list will become a column in the resulting <em>data.table</em>.</p>
 </div>
 </div>
-<div id="section-35" class="section level1">
+<div id="section-34" class="section level1">
 <h1></h1>
 <p>We will see how to <em>add/update/delete</em> columns <em>by reference</em> and how to combine them with <code>i</code> and <code>by</code> in the next vignette.</p>
 <hr />
