@@ -85,8 +85,7 @@ code > span.er { color: #ff0000; font-weight: bold; }
 <h2>Data</h2>
 <p>In this vignette, we will use <a href="https://github.com/arunsrinivasan/flights/wiki/NYC-Flights-2014-data">NYC-flights14</a> data. It contains On-Time flights data from the <a href="http://www.transtats.bts.gov/DL_SelectFields.asp?Table_ID=236">Bureau of Transporation Statistics</a> for all the flights that departed from New York City airports in 2014 (inspired by <a href="https://github.com/hadley/nycflights13">nycflights13</a>). The data is available only for Jan-Oct’14.</p>
 <p>We can use <em>data.table’s</em> fast file reader <code>fread</code> to load <em>flights</em> directly as follows:</p>
-<pre class="sourceCode r"><code class="sourceCode r"><span class="co"># flights &lt;- fread(&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;)</span>
-flights =<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;/Users/dragonfly/Dropbox/Public/github/flights.wiki/NYCflights14/flights14.csv&quot;</span>)
+<pre class="sourceCode r"><code class="sourceCode r">flights &lt;-<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;</span>)
 flights
 <span class="co">#         year month day dep_time dep_delay arr_time arr_delay cancelled carrier tailnum flight</span>
 <span class="co">#      1: 2014     1   1      914        14     1238        13         0      AA  N338AA      1</span>
@@ -722,25 +721,6 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <li><p>For each group, <code>head(.SD, 2)</code> returns the first two rows as a <em>data.table</em> which is also a list. So we do not have to wrap it with <code>.()</code>.</p></li>
 </ul>
 </div>
-<div id="get-the-top-five-hours-where-maximum-number-of-trips-were-made-along-with-the-number-of-trips." class="section level4">
-<h4>– Get the top five hours where maximum number of trips were made, along with the number of trips.</h4>
-<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[, .N, by=hour][<span class="kw">order</span>(-N), <span class="kw">head</span>(.SD, <span class="dv">5</span>)]
-ans
-<span class="co">#    hour     N</span>
-<span class="co"># 1:    8 20814</span>
-<span class="co"># 2:   17 17566</span>
-<span class="co"># 3:    6 17499</span>
-<span class="co"># 4:   16 17216</span>
-<span class="co"># 5:    7 16950</span></code></pre>
-</div>
-<div id="section-29" class="section level4 bs-callout bs-callout-info">
-<h4></h4>
-<ul>
-<li><p>First we calculate the total number of trips for each hour. Note that we did not name the column in <code>j</code> and therefore it will be automatically named <code>N</code>.</p></li>
-<li><p>We then <em>chain</em> that result ogether to order by the number of trips in <em>descending</em> order in <code>i</code>. The first five <em>row indices</em> would now correspond to the top five trips. Then we simply pick the columns corresponding to those row indices using <code>.SD</code> and base R function <code>head()</code>.</p></li>
-<li><p>Now, how would you do the same, but for top five minimum trips?</p></li>
-</ul>
-</div>
 </div>
 <div id="g-why-keep-j-so-flexible" class="section level3">
 <h3>g) Why keep <code>j</code> so flexible?</h3>
@@ -762,7 +742,7 @@ ans
 <span class="co"># 11:  c   6</span>
 <span class="co"># 12:  c  12</span></code></pre>
 </div>
-<div id="section-30" class="section level4 bs-callout bs-callout-info">
+<div id="section-29" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li>That’s it. There is no special syntax required. All we need to know is the base function <code>c()</code> which concatenates vectors and <a href="#tip-1">the tip from before</a>.</li>
@@ -776,7 +756,7 @@ ans
 <span class="co"># 2:  a  4, 5,10,11</span>
 <span class="co"># 3:  c        6,12</span></code></pre>
 </div>
-<div id="section-31" class="section level4 bs-callout bs-callout-info">
+<div id="section-30" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Here, we first concatenate the values with <code>c(a,b)</code> for each group, and wrap that with <code>list()</code>. So for each group, we return a list of all concatenated values.</p></li>
@@ -785,7 +765,7 @@ ans
 </div>
 </div>
 </div>
-<div id="section-32" class="section level1">
+<div id="section-31" class="section level1">
 <h1></h1>
 <p>Once you start internalising usage in <code>j</code>, you will realise how powerful the syntax can be. A very useful way to understand it is by playing around, with the help of <code>print()</code>.</p>
 <p>For example:</p>
@@ -831,7 +811,7 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </div>
 </div>
 </div>
-<div id="section-33" class="section level1">
+<div id="section-32" class="section level1">
 <h1></h1>
 <div id="using-by" class="section level4 bs-callout bs-callout-info">
 <h4>Using <code>by</code>:</h4>
@@ -848,14 +828,14 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </ul>
 </div>
 </div>
-<div id="section-34" class="section level1">
+<div id="section-33" class="section level1">
 <h1></h1>
 <div id="and-remember-the-tip" class="section level4 bs-callout bs-callout-warning">
 <h4>And remember the tip:</h4>
 <p>As long as <code>j</code> returns a <em>list</em>, each element of the list will become a column in the resulting <em>data.table</em>.</p>
 </div>
 </div>
-<div id="section-35" class="section level1">
+<div id="section-34" class="section level1">
 <h1></h1>
 <p>We will see how to <em>add/update/delete</em> columns <em>by reference</em> and how to combine them with <code>i</code> and <code>by</code> in the next vignette.</p>
 <hr />
