@@ -9,7 +9,7 @@
 <meta name="generator" content="pandoc" />
 
 
-<meta name="date" content="2015-01-16" />
+<meta name="date" content="2015-01-17" />
 
 <title>Introduction to data.table</title>
 
@@ -65,16 +65,8 @@ code > span.er { color: #ff0000; font-weight: bold; }
 
 <div id="header">
 <h1 class="title">Introduction to data.table</h1>
-<h4 class="date"><em>2015-01-16</em></h4>
+<h4 class="date"><em>2015-01-17</em></h4>
 </div>
-
-
-<!--     keep_md : TRUE
-    pandoc_args: [
-      "--number-sections",
-      "--number-offset", "1"
-    ]
- -->
 
 
 <p>This vignette introduces the <em>data.table</em> syntax, its general form, how to <em>subset</em> rows, <em>select and compute</em> on columns and perform aggregations <em>by group</em>. Familiarity with <em>data.frame</em> data structure from base R is useful, but not essential to follow this vignette.</p>
@@ -93,8 +85,7 @@ code > span.er { color: #ff0000; font-weight: bold; }
 <h2>Data</h2>
 <p>In this vignette, we will use <a href="https://github.com/arunsrinivasan/flights/wiki/NYC-Flights-2014-data">NYC-flights14</a> data. It contains On-Time flights data from the <a href="http://www.transtats.bts.gov/DL_SelectFields.asp?Table_ID=236">Bureau of Transporation Statistics</a> for all the flights that departed from New York City airports in 2014 (inspired by <a href="https://github.com/hadley/nycflights13">nycflights13</a>). The data is available only for Jan-Oct’14.</p>
 <p>We can use <em>data.table’s</em> fast file reader <code>fread</code> to load <em>flights</em> directly as follows:</p>
-<pre class="sourceCode r"><code class="sourceCode r"><span class="co"># flights &lt;- fread(&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;)</span>
-flights &lt;-<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;~/Dropbox/Public/github/flights.wiki/NYCflights14/flights14.csv&quot;</span>)
+<pre class="sourceCode r"><code class="sourceCode r">flights &lt;-<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;</span>)
 flights
 <span class="co">#         year month day dep_time dep_delay arr_time arr_delay cancelled carrier tailnum flight</span>
 <span class="co">#      1: 2014     1   1      914        14     1238        13         0      AA  N338AA      1</span>
@@ -122,6 +113,7 @@ flights
 <span class="co"># 253316:    LGA  SDF      110      659    8  24</span>
 <span class="kw">dim</span>(flights)
 <span class="co"># [1] 253316     17</span></code></pre>
+<p>Since we will be using this dataset in all the other vignettes as well, it might be better to download the file once and then load it from disk.</p>
 </div>
 <div id="introduction" class="section level2">
 <h2>Introduction</h2>
