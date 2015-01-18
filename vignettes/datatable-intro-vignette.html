@@ -9,7 +9,7 @@
 <meta name="generator" content="pandoc" />
 
 
-<meta name="date" content="2015-01-17" />
+<meta name="date" content="2015-01-18" />
 
 <title>Introduction to data.table</title>
 
@@ -65,7 +65,7 @@ code > span.er { color: #ff0000; font-weight: bold; }
 
 <div id="header">
 <h1 class="title">Introduction to data.table</h1>
-<h4 class="date"><em>2015-01-17</em></h4>
+<h4 class="date"><em>2015-01-18</em></h4>
 </div>
 
 
@@ -85,7 +85,8 @@ code > span.er { color: #ff0000; font-weight: bold; }
 <h2>Data</h2>
 <p>In this vignette, we will use <a href="https://github.com/arunsrinivasan/flights/wiki/NYC-Flights-2014-data">NYC-flights14</a> data. It contains On-Time flights data from the <a href="http://www.transtats.bts.gov/DL_SelectFields.asp?Table_ID=236">Bureau of Transporation Statistics</a> for all the flights that departed from New York City airports in 2014 (inspired by <a href="https://github.com/hadley/nycflights13">nycflights13</a>). The data is available only for Jan-Oct’14.</p>
 <p>We can use <em>data.table’s</em> fast file reader <code>fread</code> to load <em>flights</em> directly as follows:</p>
-<pre class="sourceCode r"><code class="sourceCode r">flights &lt;-<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;</span>)
+<pre class="sourceCode r"><code class="sourceCode r"><span class="co"># flights &lt;- fread(&quot;https://raw.githubusercontent.com/wiki/arunsrinivasan/flights/NYCflights14/flights14.csv&quot;)</span>
+flights &lt;-<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;/Users/dragonfly/Dropbox/Public/github/flights.wiki/NYCflights14/flights14.csv&quot;</span>)
 flights
 <span class="co">#         year month day dep_time dep_delay arr_time arr_delay cancelled carrier tailnum flight</span>
 <span class="co">#      1: 2014     1   1      914        14     1238        13         0      AA  N338AA      1</span>
@@ -215,7 +216,50 @@ ans
 <li>In this case, there is no condition. The row indices are already provided in <code>i</code>. We therefore return a <em>data.table</em> with all columns from <code>flight</code> for those <em>row indices</em>.</li>
 </ul>
 </div>
+<div id="sort-flights-first-by-column-origin-in-ascending-order-and-then-by-dest-in-descending-order" class="section level4">
+<h4>– Sort <code>flights</code> first by column <code>origin</code> in <em>ascending</em> order, and then by <code>dest</code> in <em>descending</em> order:</h4>
+<p>We can use the base R function <code>order()</code> to accomplish this.</p>
+<pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[<span class="kw">order</span>(origin, -dest)]
+<span class="kw">head</span>(ans)
+<span class="co">#    year month day dep_time dep_delay arr_time arr_delay cancelled carrier tailnum flight origin</span>
+<span class="co"># 1: 2014     1   5      836         6     1151        49         0      EV  N12175   4419    EWR</span>
+<span class="co"># 2: 2014     1   6      833         7     1111        13         0      EV  N24128   4419    EWR</span>
+<span class="co"># 3: 2014     1   7      811        -6     1035       -13         0      EV  N12142   4419    EWR</span>
+<span class="co"># 4: 2014     1   8      810        -7     1036       -12         0      EV  N11193   4419    EWR</span>
+<span class="co"># 5: 2014     1   9      833        16     1055         7         0      EV  N14198   4419    EWR</span>
+<span class="co"># 6: 2014     1  13      923        66     1154        66         0      EV  N12157   4419    EWR</span>
+<span class="co">#    dest air_time distance hour min</span>
+<span class="co"># 1:  XNA      195     1131    8  36</span>
+<span class="co"># 2:  XNA      190     1131    8  33</span>
+<span class="co"># 3:  XNA      179     1131    8  11</span>
+<span class="co"># 4:  XNA      184     1131    8  10</span>
+<span class="co"># 5:  XNA      181     1131    8  33</span>
+<span class="co"># 6:  XNA      188     1131    9  23</span></code></pre>
 </div>
+<div id="order-is-internally-optimised" class="section level4 bs-callout bs-callout-info">
+<h4><code>order()</code> is internally optimised</h4>
+<ul>
+<li><p>We can use “-” on a <em>character</em> columns within the frame of a <em>data.table</em> to sort in decreasing order.</p></li>
+<li><p>In addition, <code>order(...)</code> within the frame of a <em>data.table</em> uses <em>data.table</em>’s internal fast radix order <code>forder()</code>, which is much faster than <code>base::order</code>. Here’s a small example to highlight the difference.</p>
+<pre class="sourceCode r"><code class="sourceCode r">odt =<span class="st"> </span><span class="kw">data.table</span>(<span class="dt">col=</span><span class="kw">sample</span>(<span class="fl">1e7</span>))
+(t1 &lt;-<span class="st"> </span><span class="kw">system.time</span>(ans1 &lt;-<span class="st"> </span>odt[base::<span class="kw">order</span>(col)]))  ## uses order from base R
+<span class="co">#    user  system elapsed </span>
+<span class="co">#  14.988   0.121  15.979</span>
+(t2 &lt;-<span class="st"> </span><span class="kw">system.time</span>(ans2 &lt;-<span class="st"> </span>odt[<span class="kw">order</span>(col)]))        ## uses data.table's forder
+<span class="co">#    user  system elapsed </span>
+<span class="co">#   1.129   0.049   1.322</span>
+(<span class="kw">identical</span>(ans1, ans2))
+<span class="co"># [1] TRUE</span></code></pre></li>
+</ul>
+<p>The speedup here is <strong>~12x</strong>. We will discuss <em>data.table</em>’s fast order in more detail in the <em>data.table internals</em> vignette.</p>
+<ul>
+<li>This is so that you can improve performance tremendously while using already familiar functions.</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="section-3" class="section level1">
+<h1></h1>
 <div id="d-select-columns-in-j" class="section level3">
 <h3>d) Select column(s) in <code id="select-j-1d">j</code></h3>
 <div id="select-arr_delay-column-but-return-it-as-a-vector." class="section level4">
@@ -224,7 +268,7 @@ ans
 <span class="kw">head</span>(ans)
 <span class="co"># [1]  13  13   9 -26   1   0</span></code></pre>
 </div>
-<div id="section-3" class="section level4 bs-callout bs-callout-info">
+<div id="section-4" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Since columns can be referred to as if they are variables within the frame of data.tables, we directly refer to the <em>variable</em> we want to subset. Since we want <em>all the rows</em>, we simply skip <code>i</code>.</p></li>
@@ -243,7 +287,7 @@ ans
 <span class="co"># 5:         1</span>
 <span class="co"># 6:         0</span></code></pre>
 </div>
-<div id="section-4" class="section level4 bs-callout bs-callout-info">
+<div id="section-5" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>We wrap the <em>variables</em> (column names) within <code>list()</code>, which ensures that a <em>data.table</em> is returned. In case of a single column name, not wrapping with <code>list()</code> returns a vector instead, as seen in the <a href="#select-j-1d">previous example</a>.</p></li>
@@ -253,7 +297,7 @@ ans
 </div>
 </div>
 </div>
-<div id="section-5" class="section level1">
+<div id="section-6" class="section level1">
 <h1></h1>
 <p><em>data.tables</em> (and <em>data.frames</em>) are internally <em>lists</em> as well, but with all its columns of equal length and with a <em>class</em> attribute. Allowing <code>j</code> to return a <em>list</em> enables converting and returning a <em>data.table</em> very efficiently.</p>
 <div id="tip-1" class="section level4 bs-callout bs-callout-warning">
@@ -275,7 +319,7 @@ ans
 ## alternatively
 <span class="co"># ans &lt;- flights[, list(arr_delay, dep_delay)]</span></code></pre>
 </div>
-<div id="section-6" class="section level4 bs-callout bs-callout-info">
+<div id="section-7" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li>Wrap both columns within <code>.()</code>, or <code>list()</code>. That’s it.</li>
@@ -306,7 +350,7 @@ ans
 <span class="co">#       m_arr    m_dep</span>
 <span class="co"># 1: 5.839349 9.807884</span></code></pre>
 </div>
-<div id="section-7" class="section level4 bs-callout bs-callout-info">
+<div id="section-8" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>We first subset in <code>i</code> to find matching <em>row indices</em> where <code>origin</code> airport equals <em>“JFK”</em>, and <code>month</code> equals <em>6</em>. At this point, we <em>do not</em> subset the entire <em>data.table</em> corresponding to those rows.</p></li>
@@ -328,13 +372,13 @@ ans
 </div>
 </div>
 </div>
-<div id="section-8" class="section level1">
+<div id="section-9" class="section level1">
 <h1></h1>
 <p>So we can now accomplish the same task by using <code>.N</code> as follows:</p>
 <pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[origin ==<span class="st"> &quot;JFK&quot;</span> &amp;<span class="st"> </span>month ==<span class="st"> </span>6L, .N]
 ans
 <span class="co"># [1] 8422</span></code></pre>
-<div id="section-9" class="section level4 bs-callout bs-callout-info">
+<div id="section-10" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Once again, we subset in <code>i</code> to get the <em>row indices</em> where <code>origin</code> airport equals <em>“JFK”</em>, and <code>month</code> equals <em>6</em>.</p></li>
@@ -378,7 +422,7 @@ DF[<span class="kw">with</span>(DF, x &gt;<span class="st"> </span><span class="
 <span class="co"># 7 3 7</span>
 <span class="co"># 8 3 8</span></code></pre>
 </div>
-<div id="section-10" class="section level4 bs-callout bs-callout-info">
+<div id="section-11" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Using <code>with()</code> in (2) allows using <code>DF</code>’s column <code>x</code> as if it were a variable.</p>
@@ -404,7 +448,7 @@ ans
 ## or equivalently using a character vector in 'by'
 <span class="co"># ans &lt;- flights[, .(.N), by=&quot;origin&quot;]</span></code></pre>
 </div>
-<div id="section-11" class="section level4 bs-callout bs-callout-info">
+<div id="section-12" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>We know <code>.N</code> <a href="#special-N">is a special variable</a> that holds the number of rows in the current group. Grouping by <code>origin</code> obtains the number of rows, <code>.N</code>, for each group.</p></li>
@@ -424,7 +468,7 @@ ans
 </div>
 </div>
 </div>
-<div id="section-12" class="section level1">
+<div id="section-13" class="section level1">
 <h1></h1>
 <div id="origin-.N" class="section level4">
 <h4>– How can we calculate the number of trips for each origin airport for carrier code <em>“AA”</em>?</h4>
@@ -436,7 +480,7 @@ ans
 <span class="co"># 2:    LGA 11730</span>
 <span class="co"># 3:    EWR  2649</span></code></pre>
 </div>
-<div id="section-13" class="section level4 bs-callout bs-callout-info">
+<div id="section-14" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>We first obtain the row indices for the expression <code>carrier == &quot;AA&quot;</code> from <code>i</code>.</p></li>
@@ -458,7 +502,7 @@ ans
 ## or equivalently using a character vector in 'by'
 <span class="co"># ans &lt;- flights[carrier == &quot;AA&quot;, .N, by=c(&quot;origin&quot;, &quot;dest&quot;)]</span></code></pre>
 </div>
-<div id="section-14" class="section level4 bs-callout bs-callout-info">
+<div id="section-15" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><code>by</code> accepts multiple columns. We just provide all the columns by which to group by.</li>
@@ -483,7 +527,7 @@ ans
 <span class="co"># 199:    JFK  MCO    10 -10.048387 -1.6129032</span>
 <span class="co"># 200:    JFK  DCA    10  16.483871 15.5161290</span></code></pre>
 </div>
-<div id="section-15" class="section level4 bs-callout bs-callout-info">
+<div id="section-16" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>We did not provide column names for expressions in <code>j</code>, they were automatically generated (<code>V1</code>, <code>V2</code>).</p></li>
@@ -491,7 +535,7 @@ ans
 </ul>
 </div>
 </div>
-<div id="section-16" class="section level1">
+<div id="section-17" class="section level1">
 <h1></h1>
 <p>Now what if we would like to order the result by those grouping columns <code>origin</code>, <code>dest</code> and <code>month</code>?</p>
 <div id="b-keyby" class="section level3">
@@ -516,7 +560,7 @@ ans
 <span class="co"># 199:    LGA  PBI     4 -13.966667 -4.7333333</span>
 <span class="co"># 200:    LGA  PBI     5 -10.357143 -6.8571429</span></code></pre>
 </div>
-<div id="section-17" class="section level4 bs-callout bs-callout-info">
+<div id="section-18" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li>All we did was to change <code>by</code> to <code>keyby</code>. This automatically orders the result by the grouping variables in increasing order.</li>
@@ -542,16 +586,16 @@ ans
 <span class="co"># 5:    JFK  STT  229</span>
 <span class="co"># 6:    JFK  SJU  690</span></code></pre>
 </div>
-<div id="section-18" class="section level4 bs-callout bs-callout-info">
+<div id="section-19" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
-<li><p>Note that we can use <code>-</code> on a <em>character</em> column in <code>order()</code> within the frame of a <em>data.table</em>. This is possible to due <em>data.table</em>’s internal query optimisation.</p></li>
-<li><p>In addition, <code>order(...)</code> with the frame of a <em>data.table</em> is <em>automatically optimised</em> to use <em>data.table</em>’s internal fast radix order <code>forder()</code> for speed. So you can keep using the already <em>familiar</em> base R functions without compromising in speed or memory efficiency that <em>data.table</em> offers. We will cover this in more detail in the <em>data.table internals</em> vignette.</p></li>
+<li><p>Recall that we can use “-” on a <em>character</em> column in <code>order()</code> within the frame of a <em>data.table</em>. This is possible to due <em>data.table</em>’s internal query optimisation.</p></li>
+<li><p>Also recall that <code>order(...)</code> with the frame of a <em>data.table</em> is <em>automatically optimised</em> to use <em>data.table</em>’s internal fast radix order <code>forder()</code> for speed. So you can keep using the already <em>familiar</em> base R functions without compromising in speed or memory efficiency that <em>data.table</em> offers. We will cover this in more detail in the <em>data.table internals</em> vignette.</p></li>
 </ul>
 </div>
 </div>
 </div>
-<div id="section-19" class="section level1">
+<div id="section-20" class="section level1">
 <h1></h1>
 <p>But this requires having to assign the intermediate result and then overwriting that result. We can do one better and avoid this intermediate assignment on to a variable altogther by <code>chaining</code> expressions.</p>
 <pre class="sourceCode r"><code class="sourceCode r">ans &lt;-<span class="st"> </span>flights[carrier ==<span class="st"> &quot;AA&quot;</span>, .N, by=.(origin, dest)][<span class="kw">order</span>(origin, -dest)]
@@ -567,7 +611,7 @@ ans
 <span class="co">#  8:    JFK  SEA  298</span>
 <span class="co">#  9:    JFK  SAN  299</span>
 <span class="co"># 10:    JFK  ORD  432</span></code></pre>
-<div id="section-20" class="section level4 bs-callout bs-callout-info">
+<div id="section-21" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>We can tack expressions one after another, <em>forming a chain</em> of operations, i.e., <code>DT[ ... ][ ... ][ ... ]</code>.</p></li>
@@ -591,7 +635,7 @@ ans
 <span class="co"># 3:     FALSE     FALSE 119304</span>
 <span class="co"># 4:      TRUE     FALSE  26593</span></code></pre>
 </div>
-<div id="section-21" class="section level4 bs-callout bs-callout-info">
+<div id="section-22" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>The last row corresponds to <code>dep_delay &gt; 0 = TRUE</code> and <code>arr_delay &gt; 0 = FALSE</code>. We can see that 26593 flights started late but arrived early (or on time).</p></li>
@@ -609,12 +653,12 @@ ans
 </div>
 <div id="special-SD" class="section level4 bs-callout bs-callout-warning">
 <h4>Special symbol <code>.SD</code>:</h4>
-<p><em>data.table</em> provides a <em>special</em> symbol, called <code>.SD</code>. It stands for <strong>S</strong>ubset of <strong>D</strong>ata. It by itself is a <em>data.table</em> that holds the data for <em>that group</em>.</p>
+<p><em>data.table</em> provides a <em>special</em> symbol, called <code>.SD</code>. It stands for <strong>S</strong>ubset of <strong>D</strong>ata. It by itself is a <em>data.table</em> that holds the data for <em>the current group</em> defined using <code>by</code>.</p>
 <p>Recall that a <em>data.table</em> is internally a list as well with all it’s columns of equal length.</p>
 </div>
 </div>
 </div>
-<div id="section-22" class="section level1">
+<div id="section-23" class="section level1">
 <h1></h1>
 <p>Let’s use the <a href="#what-is-datatable-1a"><em>data.table</em> <code>DT</code> from before</a> to get a glimpse of what <code>.SD</code> looks like.</p>
 <pre class="sourceCode r"><code class="sourceCode r">DT
@@ -637,7 +681,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co">#    a  b  c</span>
 <span class="co"># 1: 6 12 18</span>
 <span class="co"># Empty data.table (0 rows) of 1 col: ID</span></code></pre>
-<div id="section-23" class="section level4 bs-callout bs-callout-info">
+<div id="section-24" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p><code>.SD</code> contains all the columns <em>except the grouping columns</em> by default.</p></li>
@@ -645,7 +689,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 </ul>
 </div>
 </div>
-<div id="section-24" class="section level1">
+<div id="section-25" class="section level1">
 <h1></h1>
 <p>To compute on (multiple) columns, we can then simply use the base R function <code>lapply()</code>.</p>
 <pre class="sourceCode r"><code class="sourceCode r">DT[, <span class="kw">lapply</span>(.SD, mean), by=ID]
@@ -653,7 +697,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co"># 1:  b 2.0  8.0 14.0</span>
 <span class="co"># 2:  a 4.5 10.5 16.5</span>
 <span class="co"># 3:  c 6.0 12.0 18.0</span></code></pre>
-<div id="section-25" class="section level4 bs-callout bs-callout-info">
+<div id="section-26" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p><code>.SD</code> holds the rows corresponding to columns <em>a</em>, <em>b</em> and <em>c</em> for that group. We compute the <code>mean()</code> on each of these columns using the already familiar base function <code>lapply()</code>.</p></li>
@@ -662,7 +706,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 </ul>
 </div>
 </div>
-<div id="section-26" class="section level1">
+<div id="section-27" class="section level1">
 <h1></h1>
 <p>We are almost there. There is one little thing left to address. In our <code>flights</code> <em>data.table</em>, we only wanted to calculate the <code>mean()</code> of two columns <code>arr_delay</code> and <code>dep_delay</code>. But <code>.SD</code> would contain all the columns other than the grouping variables by default.</p>
 <div id="how-can-we-specify-just-the-columns-we-would-like-to-compute-the-mean-on" class="section level4">
@@ -674,7 +718,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <p>You can also provide the columns to remove instead of columns to keep using <code>-</code> sign.</p>
 </div>
 </div>
-<div id="section-27" class="section level1">
+<div id="section-28" class="section level1">
 <h1></h1>
 <p>Now let us try to use <code>.SD</code> along with <code>.SDcols</code> to get the <code>mean()</code> of <code>arr_delay</code> and <code>dep_delay</code> columns grouped by <code>origin</code>, <code>dest</code> and <code>month</code>.</p>
 <pre class="sourceCode r"><code class="sourceCode r">flights[carrier ==<span class="st"> &quot;AA&quot;</span>,                     ## Only on trips with carrier &quot;AA&quot;
@@ -714,7 +758,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co"># 5:  LAX      375     2475    8  49</span>
 <span class="co"># 6:  LAX      368     2475   11  57</span></code></pre>
 </div>
-<div id="section-28" class="section level4 bs-callout bs-callout-info">
+<div id="section-29" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p><code>.SD</code> is a <em>data.table</em> that holds all the rows for <em>that group</em>. We simply subset the first two rows as we have seen <a href="#subset-rows-integer">here</a> already.</p></li>
@@ -742,7 +786,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co"># 11:  c   6</span>
 <span class="co"># 12:  c  12</span></code></pre>
 </div>
-<div id="section-29" class="section level4 bs-callout bs-callout-info">
+<div id="section-30" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li>That’s it. There is no special syntax required. All we need to know is the base function <code>c()</code> which concatenates vectors and <a href="#tip-1">the tip from before</a>.</li>
@@ -756,7 +800,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 <span class="co"># 2:  a  4, 5,10,11</span>
 <span class="co"># 3:  c        6,12</span></code></pre>
 </div>
-<div id="section-30" class="section level4 bs-callout bs-callout-info">
+<div id="section-31" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
 <li><p>Here, we first concatenate the values with <code>c(a,b)</code> for each group, and wrap that with <code>list()</code>. So for each group, we return a list of all concatenated values.</p></li>
@@ -765,7 +809,7 @@ DT[, <span class="kw">print</span>(.SD), by=ID]
 </div>
 </div>
 </div>
-<div id="section-31" class="section level1">
+<div id="section-32" class="section level1">
 <h1></h1>
 <p>Once you start internalising usage in <code>j</code>, you will realise how powerful the syntax can be. A very useful way to understand it is by playing around, with the help of <code>print()</code>.</p>
 <p>For example:</p>
@@ -796,8 +840,10 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 <div id="using-i" class="section level4 bs-callout bs-callout-info">
 <h4>Using <code>i</code>:</h4>
 <ul>
-<li>We can subset rows similar to a <em>data.frame</em> - except you don’t have to use <code>DT$</code> repetitively since columns within the frame of a <em>data.table</em> are seen as if they are <em>variables</em>.</li>
+<li><p>We can subset rows similar to a <em>data.frame</em> - except you don’t have to use <code>DT$</code> repetitively since columns within the frame of a <em>data.table</em> are seen as if they are <em>variables</em>.</p></li>
+<li><p>We can also sort a <em>data.table</em> using <code>order()</code>, which internally uses <em>data.table</em>’s fast order for performance.</p></li>
 </ul>
+<p>We can do much more in <code>i</code> by keying a <em>data.table</em>, which allows blazing fast subsets and joins. We will see this in the <em>“Keys and fast binary search based subsets”</em> and <em>“Joins and rolling joins”</em> vignette.</p>
 </div>
 <div id="using-j" class="section level4 bs-callout bs-callout-info">
 <h4>Using <code>j</code>:</h4>
@@ -811,7 +857,7 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </div>
 </div>
 </div>
-<div id="section-32" class="section level1">
+<div id="section-33" class="section level1">
 <h1></h1>
 <div id="using-by" class="section level4 bs-callout bs-callout-info">
 <h4>Using <code>by</code>:</h4>
@@ -828,14 +874,14 @@ DT[, <span class="kw">print</span>(<span class="kw">list</span>(<span class="kw"
 </ul>
 </div>
 </div>
-<div id="section-33" class="section level1">
+<div id="section-34" class="section level1">
 <h1></h1>
 <div id="and-remember-the-tip" class="section level4 bs-callout bs-callout-warning">
 <h4>And remember the tip:</h4>
 <p>As long as <code>j</code> returns a <em>list</em>, each element of the list will become a column in the resulting <em>data.table</em>.</p>
 </div>
 </div>
-<div id="section-34" class="section level1">
+<div id="section-35" class="section level1">
 <h1></h1>
 <p>We will see how to <em>add/update/delete</em> columns <em>by reference</em> and how to combine them with <code>i</code> and <code>by</code> in the next vignette.</p>
 <hr />
