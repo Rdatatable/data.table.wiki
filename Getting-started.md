@@ -1,4 +1,4 @@
-**HTML vignettes:** i) [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html), ii) [Reference semantics]()
+**HTML vignettes:** i) [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html), ii) [Reference semantics](https://rawgit.com/Rdatatable/data.table/wiki/vignettes/datatable-reference-semantics.html)
 
 **PDF Vignettes:** i) [Quick start guide](vignettes/datatable-intro.pdf), ii) [Frequently asked questions](vignettes/datatable-faq.pdf)
 
