@@ -84,4 +84,6 @@ scp -i ~/mdowle.pem localFile.csv ubuntu@54.183.161.72:
 scp -i ~/mdowle.pem ubuntu@54.183.161.72:~/remoteFile.csv .
 ```
 
-When you're finished, ensure to terminate your spot instance in the correct way using the Management Console. Use the Instances view (the same view you clicked the Connect button), select the instance, click Actions grey button at the top, select Instant state submenu and then Terminate.
+17. **Terminate your spot instance**
+
+  When you're finished, ensure to terminate your spot instance in the correct way using the Management Console. Use the Instances view (the same view you clicked the Connect button), select the instance, click Actions grey button at the top, select Instant state submenu and then Terminate.
