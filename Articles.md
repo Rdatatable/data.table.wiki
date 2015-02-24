@@ -2,6 +2,7 @@ All these articles are either about data.table (**bold**) or mention/use it, ord
 
 Date | Title | Author
 ---- | ----- | ------
+[2015.02](http://www.magesblog.com/2015/02/minimal-examples-help.html) | Minimal example for joining data.tables | Markus Gesmann
 [2014.12](http://www.information-management.com/blogs/Tips-Data-Science-10026374-1.html) | Cheat Sheets for Data Science | Steve Miller
 [2014.11](http://blog.revolutionanalytics.com/2014/11/partying-r-style.html) | Partying R Style with Sqor Sports, R on Azure, and data.table | Joseph Rickert
 [2014.11](http://blog.datacamp.com/data-table-cheat-sheet/) | The data.table Cheat Sheet | DataCamp
