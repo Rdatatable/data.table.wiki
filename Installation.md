@@ -8,7 +8,8 @@ example(data.table)                   # run some examples
 update.packages()                     # keep up to date
 ```
 **v1.9.5 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
-NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).  
+NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).
+NB2: Mac users will need the correct version of XCode and install Command Line Tools.  
 ```R
 # To install development version
 library(devtools)
