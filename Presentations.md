@@ -1,18 +1,21 @@
-*26 Nov 2014* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/)
-
-*26 Nov 2014* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/)
-
-*18-19 Nov 2014* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco
-
-*17 Nov 2014* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
 
 ---
+
+*9 Apr 2015* Fast automatic indexing with data.table for beginners, Matt Dowle, [Sillicon Valley Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/)<br>[[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]
+
+*26 Nov 2014* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
+
+*26 Nov 2014* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]
+
+*18-19 Nov 2014* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco  [ TO DO - link to video and slides ]
+
+*17 Nov 2014* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
 
 *2014.10* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
 
 *2014.10* data.table talk, Matt Dowle, [SQL Relay, Cardiff](http://www.sqlrelay.co.uk/sqlrelay-2014/cardiff-16-10-14.html)
 
-*2014.09* [New feature - Overlapping range joins for Genomics](talks/EARL2014_OverlapRangeJoin_Arun.pdf) by Arun Srinivasan, [history and benchmarks](talks/EARL2014_Talk_Matt.pdf) by Matt Dowle and [four hour workshop](http://www.earl-conference.com/2014%20Website/Speakers/Workshop1_DataTable.html), EARL Conference London [[agenda](http://www.earl-conference.com/2014%20Website/Agenda.html)]
+*2014.09* [New feature - Overlapping range joins for Genomics](talks/EARL2014_OverlapRangeJoin_Arun.pdf) by Arun Srinivasan, [history and benchmarks](talks/EARL2014_Talk_Matt.pdf) by Matt Dowle and [four hour workshop](http://www.earl-conference.com/2014%20Website/Speakers/Workshop1_DataTable.html), EARL Conference London [[agenda](http://www.earl-conference.com/2014%20Website/Agenda.html)]  [ TO DO - link to video ]
 
 *2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
 
