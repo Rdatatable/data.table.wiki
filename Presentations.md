@@ -1,8 +1,8 @@
 
 ---
 
-*9 Apr 2015* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]
-<a href="http://livestream.com/accounts/10932136/events/3958345"><img src="/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png" width="644" height="466">
+*9 Apr 2015* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
+[![](/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png)](http://livestream.com/accounts/10932136/events/3958345)
 
 *26 Nov 2014* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
 
