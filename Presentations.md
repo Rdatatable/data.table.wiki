@@ -1,5 +1,7 @@
+### Future:
+*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
----
+### Past:
 
 *9 Apr 2015* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
 [![](/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png)](http://livestream.com/accounts/10932136/events/3958345)
