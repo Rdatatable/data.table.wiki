@@ -2,6 +2,7 @@ All these articles are either about data.table (**bold**) or mention/use it, ord
 
 Date | Title | Author
 ---- | ----- | ------
+[2015.04](http://www.information-management.com/blogs/Open-Source-Business-Intelligence-Evolution-Options-R-10026845-1.html) | Open Source Business Intelligence: Then and Now | Steve Miller
 [2015.04](https://procomun.wordpress.com/2015/04/14/mapping-flows-in-r-with-data-table-and-lattice/) | Mapping Flows in R with data.table and lattice | Oscar Perpiñán Lamigueiro
 [**2015.03**](http://www.openanalytics.eu/blog/need-processing-speed-datatable) | Need for Processing Speed: data.table | OpenAnalytics
 [**2015.02**](http://blog.datacamp.com/data-table-r-tutorial/) | A data.table R tutorial by DataCamp: intro to DT[i, j, by] | DataCamp
