@@ -4,7 +4,7 @@
 
 *30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
-*12 May 2015* Introduction to data.table, Matt Dowle, Bay Area R User Group, Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)]
+*12 May 2015* Introduction to data.table, Matt Dowle, Bay Area R User Group, H2O office in Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)]
 
 ### Past:
 
