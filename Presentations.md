@@ -1,4 +1,7 @@
 ### Future:
+
+*15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)]
+
 *30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
 *12 May 2015* Introduction to data.table, Matt Dowle, Bay Area R User Group, Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)]
