@@ -6,6 +6,7 @@
 
 ### Past:
 
+*26 May 2015* Thinking in data.table, Arun Srinivasan, RBelgium, Brussels [[agenda](http://www.meetup.com/RBelgium/events/222463726/)] [[slides](talks/RBelgium.pdf)]
 *12 May 2015* Introduction to data.table, Matt Dowle, Bay Area R User Group, H2O office in Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)] [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_05_12_BARUG_data.table_intro)] [[video](http://livestream.com/h2oai/events/4046257)]<br>
 [![](/Rdatatable/data.table/wiki/icons/BARUGMay2015_small.png)](http://livestream.com/h2oai/events/4046257)
 
