@@ -1,7 +1,8 @@
-All these articles are either about data.table (**bold**) or mention/use it, ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
+All these articles are by independent third parties, either solely about data.table (**bold**) or mention/use it (perhaps only briefly), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
 
 Date | Title | Author
 ---- | ----- | ------
+[2015.06](https://www.youtube.com/watch?v=jsK-tJWA46Q) | **VIDEO** Making R Go Faster and Bigger | Jared Lander
 [2015.06](http://www.magesblog.com/2015/06/back-from-rfinance-in-chicago.html) | Back from R/Finance in Chicago | Markus Gesmann
 [2015.05](http://blog.revolutionanalytics.com/2015/05/random-walks-and-datatable.html) | Comparing data frames, data.table and dplyr with random walks | David Smith
 [2015.05](http://freakonometrics.hypotheses.org/19645) | Working with "large" datasets, with dplyr and data.table | Arthur Charpentier
@@ -21,7 +22,7 @@ Date | Title | Author
 [2014.10](http://www.magesblog.com/2014/10/visualising-seasonality-of-atlantic.html) | Visualising the seasonality of Atlantic windstorms | Markus Gesmann
 [**2014.08**](http://www.wisdomandwonder.com/link/9024/data-table-for-r) | data.table for R | Grant Rettke
 [2014.08](http://www.joyofdata.de/blog/mongodb-state-of-the-r-rmongodb/) | MongoDB – State of the R | Raffael Vogler
-[**2014.08**](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | [20min video] Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
+[**2014.08**](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | **VIDEO** Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
 [2014.08](http://blog.r-enthusiasts.com/2014/08/22/pro-grammar-and-devel-hoper/) | Pro Grammar and Devel Hoper | Romain Francois
 [**2014.08**](http://starkingdom.co.uk/2014/08/15/faster-csv-import-with-r/) | Faster CSV Import with R | Phill Clarke
 [2014.07](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) | Dependencies of popular R packages | Andrie de Vries
