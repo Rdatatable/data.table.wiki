@@ -5,6 +5,7 @@ Date | Title | Author
 [2015.06](http://jangorecki.github.io/blog/2015-06-03/dtq.html) | Auditing data transformation | Jan Gorecki
 [2015.06](https://www.youtube.com/watch?v=jsK-tJWA46Q) | **VIDEO** Making R Go Faster and Bigger | Jared Lander
 [2015.06](http://www.magesblog.com/2015/06/back-from-rfinance-in-chicago.html) | Back from R/Finance in Chicago | Markus Gesmann
+[2015.05](http://jeffreyhorner.tumblr.com/post/120109449643/no-this-is-how-you-dplyr-and-data-table) | No THIS Is How You dplyr and data.table! | Jeffrey Horner
 [2015.05](http://blog.revolutionanalytics.com/2015/05/random-walks-and-datatable.html) | Comparing data frames, data.table and dplyr with random walks | David Smith
 [2015.05](http://freakonometrics.hypotheses.org/19645) | Working with "large" datasets, with dplyr and data.table | Arthur Charpentier
 [2015.04](http://www.information-management.com/blogs/Open-Source-Business-Intelligence-Evolution-Options-R-10026845-1.html) | Open Source Business Intelligence: Then and Now | Steve Miller
