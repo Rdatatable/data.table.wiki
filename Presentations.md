@@ -1,10 +1,18 @@
 ### Future:
 
+*2 Jul 2015* Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+
+*2 Jul 2015* Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+
+*27 Jun 2015* H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
+
 *15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)]
 
-*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
-
 ### Past:
+
+*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] [[slides](talks/RFinance2015_Lightning.pdf)] <br>
+![](/Rdatatable/data.table/wiki/pictures/RFinance2015_1.jpg)
+![](/Rdatatable/data.table/wiki/pictures/RFinance2015_2.jpg)
 
 *26 May 2015* Thinking in data.table, Arun Srinivasan, RBelgium, Brussels [[agenda](http://www.meetup.com/RBelgium/events/222463726/)] [[slides](talks/RBelgium.pdf)]
 
