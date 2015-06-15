@@ -6,9 +6,12 @@
 
 *27 Jun 2015* H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
 
-*15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)]
-
 ### Past:
+
+*15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)] <br>
+[![](/Rdatatable/data.table/wiki/icons/LondonR2015_icon.jpg)](talks/LondonR_201506.pdf)
+[![](/Rdatatable/data.table/wiki/icons/H2ODemoIcon.png)](https://www.youtube.com/watch?v=bInMSgZhDd4)
+![](/Rdatatable/data.table/wiki/pictures/LondonR2015.jpg)
 
 *30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] [[slides](talks/RFinance2015_Lightning.pdf)] <br>
 ![](/Rdatatable/data.table/wiki/pictures/RFinance2015_1.jpg)
