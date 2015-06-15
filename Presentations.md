@@ -8,7 +8,7 @@
 
 ### Past:
 
-*15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)] <br>
+*15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R [[agenda](http://www.londonr.org/)] <br>
 [![](/Rdatatable/data.table/wiki/icons/LondonR2015_icon.jpg)](talks/LondonR_201506.pdf)
 [![](/Rdatatable/data.table/wiki/icons/H2ODemoIcon.png)](https://www.youtube.com/watch?v=bInMSgZhDd4)
 ![](/Rdatatable/data.table/wiki/pictures/LondonR2015.jpg)
