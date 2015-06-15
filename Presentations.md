@@ -1,10 +1,18 @@
 ### Future:
 
+*2 Jul 2015* Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+
+*2 Jul 2015* Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+
+*27 Jun 2015* H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
+
 *15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)]
 
-*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
-
 ### Past:
+
+*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] [[slides](talks/RFinance2015_Lightning.pdf)] <br>
+![](/Rdatatable/data.table/wiki/pictures/RFinance2015_1.jpg)
+![](/Rdatatable/data.table/wiki/pictures/RFinance2015_2.jpg)
 
 *26 May 2015* Thinking in data.table, Arun Srinivasan, RBelgium, Brussels [[agenda](http://www.meetup.com/RBelgium/events/222463726/)] [[slides](talks/RBelgium.pdf)]
 
@@ -30,7 +38,9 @@
 
 *2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
 
-*2014.06* data.table : fast and flexible data manipulation [[slides](talks/useR2014_Talk.pdf)] [[video](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)] and three hour tutorial [[slides](talks/useR2014_Tutorial.pdf)], Matt Dowle, useR! Los Angeles [[agenda](http://user2014.stat.ucla.edu/#tutorials)]
+*2014.06* data.table : fast and flexible data manipulation [[slides](talks/useR2014_Talk.pdf)] [[video](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)] and three hour tutorial [[slides](talks/useR2014_Tutorial.pdf)], Matt Dowle, useR! Los Angeles [[agenda](http://user2014.stat.ucla.edu/#tutorials)] <br>
+[![](/Rdatatable/data.table/wiki/icons/useR2014_Talk.png)](http://www.youtube.com/watch?v=qLrdYhizEMg)
+
 
 *2014.05* [One hour tutorial](talks/RFinance2014_Tutorial.pdf), Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
