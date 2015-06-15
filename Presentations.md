@@ -13,7 +13,8 @@
 [![](/Rdatatable/data.table/wiki/icons/H2ODemoIcon.png)](https://www.youtube.com/watch?v=bInMSgZhDd4)
 ![](/Rdatatable/data.table/wiki/pictures/LondonR2015.jpg)
 
-*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] [[slides](talks/RFinance2015_Lightning.pdf)] <br>
+*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] <br>
+[![](/Rdatatable/data.table/wiki/icons/RFinance_2015.png)](talks/RFinance2015_Lightning.pdf)
 ![](/Rdatatable/data.table/wiki/pictures/RFinance2015_1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/RFinance2015_2.jpg)
 
