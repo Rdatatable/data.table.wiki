@@ -1,34 +1,38 @@
 ### Future:
 
-*2 Jul 2015* Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+**2 Jul:** Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
 
-*2 Jul 2015* Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+**2 Jul:** Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
 
-*27 Jun 2015* H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
-
-*15 Jun 2015* News from data.table 1.9 and H2O, Matt Dowle, London R (remote from California) [[agenda](http://www.londonr.org/)]
+**27 Jun:** H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
 
 ### Past:
 
-*30 May 2015* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] [[slides](talks/RFinance2015_Lightning.pdf)] <br>
+*2015.06* News from data.table 1.9 and H2O, Matt Dowle, London R [[agenda](http://www.londonr.org/Presentations.html)] <br>
+[![](/Rdatatable/data.table/wiki/icons/LondonR2015_icon.jpg)](talks/LondonR_201506.pdf)
+[![](/Rdatatable/data.table/wiki/icons/H2ODemoIcon.png)](https://www.youtube.com/watch?v=bInMSgZhDd4)
+![](/Rdatatable/data.table/wiki/pictures/LondonR2015.jpg)
+
+*2015.05* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] <br>
+[![](/Rdatatable/data.table/wiki/icons/RFinance_2015.png)](talks/RFinance2015_Lightning.pdf)
 ![](/Rdatatable/data.table/wiki/pictures/RFinance2015_1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/RFinance2015_2.jpg)
 
-*26 May 2015* Thinking in data.table, Arun Srinivasan, RBelgium, Brussels [[agenda](http://www.meetup.com/RBelgium/events/222463726/)] [[slides](talks/RBelgium.pdf)]
+*2015.05* Thinking in data.table, Arun Srinivasan, RBelgium, Brussels [[agenda](http://www.meetup.com/RBelgium/events/222463726/)] [[slides](talks/RBelgium.pdf)]
 
-*12 May 2015* Introduction to data.table, Matt Dowle, Bay Area R User Group, H2O office in Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)] [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_05_12_BARUG_data.table_intro)] [[video](http://livestream.com/h2oai/events/4046257)]<br>
+*2015.05* Introduction to data.table, Matt Dowle, Bay Area R User Group, H2O office in Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)] [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_05_12_BARUG_data.table_intro)] [[video](http://livestream.com/h2oai/events/4046257)]<br>
 [![](/Rdatatable/data.table/wiki/icons/BARUGMay2015_small.png)](http://livestream.com/h2oai/events/4046257)
 
-*9 Apr 2015* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
+*2015.04* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
 [![](/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png)](http://livestream.com/accounts/10932136/events/3958345)
 
-*26 Nov 2014* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
+*2014.11* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
 
-*26 Nov 2014* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]
+*2014.11* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]
 
-*18-19 Nov 2014* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco  [ TO DO - link to video and slides ]
+*2014.11* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco  [ TO DO - link to video and slides ]
 
-*17 Nov 2014* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
+*2014.11* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
 
 *2014.10* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
 
@@ -62,4 +66,6 @@
 
 *2010.01* [Data munging with SQL and R](http://files.meetup.com/1406240/Data%20munging%20with%20SQL%20and%20R.pdf), Joshua Reich  
 
-*2009.07* [Higher speed time series queries](http://www.londonr.org/LondonR-20090331/data.table.LondonR.pdf), Matt Dowle, LondonR  
+*2009.07* Higher speed time series queries, Matt Dowle, LondonR [[agenda](http://www.londonr.org/Presentations.html)]<br>
+[![](/Rdatatable/data.table/wiki/icons/LondonR2009_icon.png)](talks/LondonR_2009.pdf)
+[![](/Rdatatable/data.table/wiki/icons/ClientServer.png)](https://www.youtube.com/watch?v=rvT8XThGA8o)
