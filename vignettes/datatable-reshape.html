@@ -295,9 +295,8 @@ DT.c1
 <div id="section-6" class="section level1">
 <h1></h1>
 <p>In fact, <code>base::reshape</code> is capable of performing this operation in a very straightforward manner. It is a very useful (and often under rated and criticised) function. You should definitely give it a try!</p>
-<ol start="3" style="list-style-type: decimal">
-<li>Enhanced (new) functionality - <code>melt</code> and <code>cast</code></li>
-</ol>
+<div id="enhanced-new-functionality---melt-and-cast" class="section level2">
+<h2>3. Enhanced (new) functionality - <code>melt</code> and <code>cast</code></h2>
 <div id="a-enhanced-melt" class="section level3">
 <h3>a) Enhanced <code>melt</code></h3>
 <p>Since we’d like for <em>data.tables</em> to perform this operation efficiently, we went ahead and implemented <em>additional functionality</em> using the same interface, where we can <code>melt</code> to multiple columns <em>simultaneously</em>.</p>
@@ -388,6 +387,7 @@ DT.c2
 <li><p>Everything is taken care of internally, and efficiently. In addition to being fast, it is also very memory efficient.</p></li>
 <li><p>You can also provide <em>multiple <code>fun.aggregate</code></em> functions to <code>dcast</code> for <em>data.tables</em>. You can pass them as a list. Check the examples in <code>?dcast</code> which illustrates this functionality.</p></li>
 </ul>
+</div>
 </div>
 </div>
 </div>
