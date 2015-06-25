@@ -9,7 +9,7 @@
 <meta name="generator" content="pandoc" />
 
 
-<meta name="date" content="2015-06-24" />
+<meta name="date" content="2015-06-25" />
 
 <title>Efficient reshaping using data.tables</title>
 
@@ -74,11 +74,11 @@ img {
 
 <div id="header">
 <h1 class="title">Efficient reshaping using data.tables</h1>
-<h4 class="date"><em>2015-06-24</em></h4>
+<h4 class="date"><em>2015-06-25</em></h4>
 </div>
 
 
-<p>This vignette discusses the default usage of reshaping functions <code>melt</code> and <code>dcast</code> in <em>data.tables</em> as well as the <strong>new extended functionalities</strong> of melting and casting on <em>multiple columns</em> available from <code>v1.9.5+</code>.</p>
+<p>This vignette discusses the default usage of reshaping functions <code>melt</code> (wide to long) and <code>dcast</code> (long to wide) for <em>data.tables</em> as well as the <strong>new extended functionalities</strong> of melting and casting on <em>multiple columns</em> available from <code>v1.9.6</code>.</p>
 <hr />
 <div id="data" class="section level2">
 <h2>Data</h2>
@@ -86,17 +86,23 @@ img {
 </div>
 <div id="introduction" class="section level2">
 <h2>Introduction</h2>
+<p>The <code>melt</code> and <code>dcast</code> functions for <em>data.tables</em> are extensions of the corresponding functions from the <a href="http://cran.r-project.org/web/packages/reshape2/index.html">reshape2</a> package.</p>
 <p>In this vignette, we will</p>
 <ol style="list-style-type: decimal">
-<li><p>first briefly look at the <em>default</em> functionalities of <code>melt</code> and <code>cast</code> to convert <em>data.tables</em> from <em>wide</em> to <em>long</em> format and vice versa,</p></li>
+<li><p>first briefly look at the default <em>melting</em> and <em>casting</em> of <em>data.tables</em> to convert them from <em>wide</em> to <em>long</em> format and vice versa,</p></li>
 <li><p>then look at scenarios where the current functionalities becomes cumbersome and inefficient,</p></li>
-<li><p>and finally look at the new improvements to both <code>melt</code> and <code>cast</code> methods for <em>data.tables</em> to handle multiple columns simultaneously in an efficient and straightforward manner.</p></li>
+<li><p>and finally look at the new improvements to both <code>melt</code> and <code>dcast</code> methods for <em>data.tables</em> to handle multiple columns simultaneously.</p></li>
 </ol>
+<p>The extended functionalities are in line with <em>data.table’s</em> philosophy of performing operations efficiently and in a straightforward manner.</p>
+<div id="note" class="section level4 bs-callout bs-callout-info">
+<h4>Note:</h4>
+<p>From <code>v1.9.6</code> on, you don’t have to load <code>reshape2</code> package to use these functions for <em>data.tables</em>. You just need to load <code>data.table</code>. If you’ve to load <code>reshape2</code> for melting or casting matrices and/or data.frames, then make sure to load it <em>before</em> loading <code>data.table</code>.</p>
 </div>
-<div id="default-functionality---melt-and-cast" class="section level2">
-<h2>1. Default functionality - <code>melt</code> and <code>cast</code></h2>
-<div id="a-melting-data.tables" class="section level3">
-<h3>a) <code>melt</code>ing <em>data.tables</em></h3>
+</div>
+<div id="default-functionality" class="section level2">
+<h2>1. Default functionality</h2>
+<div id="a-melting-data.tables-wide-to-long" class="section level3">
+<h3>a) <code>melt</code>ing <em>data.tables</em> (wide to long)</h3>
 <p>Suppose we have a <code>data.table</code> (artificial data) as shown below:</p>
 <pre class="sourceCode r"><code class="sourceCode r">DT =<span class="st"> </span><span class="kw">fread</span>(<span class="st">&quot;https://raw.githubusercontent.com/wiki/Rdatatable/data.table/data/melt_default.csv&quot;</span>)
 DT 
@@ -193,8 +199,8 @@ DT.m1
 <p>In addition, a warning message is issued highlighting the columns that are automatically considered to be <code>id.vars</code>.</p></li>
 </ul>
 </div>
-<div id="b-casting-data.tables" class="section level3">
-<h3>b) <code>Cast</code>ing <em>data.tables</em></h3>
+<div id="b-casting-data.tables-long-to-wide" class="section level3">
+<h3>b) <code>Cast</code>ing <em>data.tables</em> (long to wide)</h3>
 <p>In the previous section, we saw how to get from wide form to long form. Let’s see the reverse operation in this section.</p>
 <div id="how-can-we-get-back-to-the-original-data-table-dt-from-dt.m" class="section level4">
 <h4>- How can we get back to the original data table <code>DT</code> from <code>DT.m</code>?</h4>
@@ -210,7 +216,7 @@ DT.m1
 <div id="section-4" class="section level4 bs-callout bs-callout-info">
 <h4></h4>
 <ul>
-<li><p><code>dcast</code> uses a <em>formula</em> interface. The variables on the <em>LHS</em> of formula represents the <em>id vars</em> and <em>RHS</em> the <em>measure vars</em>.</p></li>
+<li><p><code>dcast</code> uses <em>formula</em> interface. The variables on the <em>LHS</em> of formula represents the <em>id</em> vars and <em>RHS</em> the <em>measure</em> vars.</p></li>
 <li><p><code>value.var</code> denotes the column to be filled in with while casting to wide format.</p></li>
 <li><p><code>dcast</code> also tries to preserve attributes in result wherever possible.</p></li>
 </ul>
@@ -294,9 +300,9 @@ DT.c1
 </div>
 <div id="section-6" class="section level1">
 <h1></h1>
-<p>In fact, <code>base::reshape</code> is capable of performing this operation in a very straightforward manner. It is a very useful (and underrated) function. You should definitely give it a try!</p>
-<div id="enhanced-new-functionality---melt-and-cast" class="section level2">
-<h2>3. Enhanced (new) functionality - <code>melt</code> and <code>cast</code></h2>
+<p>In fact, <code>base::reshape</code> is capable of performing this operation in a very straightforward manner. It is an extremely useful and often underrated function. You should definitely give it a try!</p>
+<div id="enhanced-new-functionality" class="section level2">
+<h2>3. Enhanced (new) functionality</h2>
 <div id="a-enhanced-melt" class="section level3">
 <h3>a) Enhanced <code>melt</code></h3>
 <p>Since we’d like for <em>data.tables</em> to perform this operation straightforward and efficient using the same interface, we went ahead and implemented an <em>additional functionality</em>, where we can <code>melt</code> to multiple columns <em>simultaneously</em>.</p>
@@ -364,10 +370,10 @@ DT.m2
 </ul>
 </div>
 </div>
-<div id="b-enhanced-cast" class="section level3">
-<h3>b) Enhanced <code>cast</code></h3>
+<div id="b-enhanced-dcast" class="section level3">
+<h3>b) Enhanced <code>dcast</code></h3>
 <p>Okay great! We can now melt into multiple columns simultaneously. Now given the data set <code>DT.m2</code> as shown above, how can we get back to the same format as the original data we started with?</p>
-<p>If we use the current functionality of <code>dcast</code>, then we’d have to <code>cast</code> twice and bind the results together. But that’s once again verbose, not straightforward and is also inefficient.</p>
+<p>If we use the current functionality of <code>dcast</code>, then we’d have to cast twice and bind the results together. But that’s once again verbose, not straightforward and is also inefficient.</p>
 <div id="casting-multiple-value.vars-simultaneously" class="section level4">
 <h4>- Casting multiple <code>value.var</code>s simultaneously</h4>
 <p>We can now provide <strong>multiple <code>value.var</code> columns</strong> to <code>dcast</code> for <em>data.tables</em> directly so that the operations are taken care of internally and efficiently.</p>
@@ -386,13 +392,19 @@ DT.c2
 <ul>
 <li><p>Attributes are preserved in result wherever possible.</p></li>
 <li><p>Everything is taken care of internally, and efficiently. In addition to being fast, it is also very memory efficient.</p></li>
-<li><p>You can also provide <em>multiple <code>fun.aggregate</code></em> functions to <code>dcast</code> for <em>data.tables</em>. You can pass them as a list. Check the examples in <code>?dcast</code> which illustrates this functionality.</p></li>
 </ul>
 </div>
 </div>
 </div>
 </div>
 <div id="section-9" class="section level1">
+<h1></h1>
+<div id="multiple-functions-to-fun.aggregate" class="section level4 bs-callout bs-callout-info">
+<h4>Multiple functions to <code>fun.aggregate</code>:</h4>
+<p>You can also provide <em>multiple functions</em> to <code>fun.aggregate</code> to <code>dcast</code> for <em>data.tables</em>. Check the examples in <code>?dcast</code> which illustrates this functionality.</p>
+</div>
+</div>
+<div id="section-10" class="section level1">
 <h1></h1>
 <hr />
 </div>
