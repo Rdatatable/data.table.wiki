@@ -1,8 +1,8 @@
 ### Future:
 
-**2 Jul:** Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](talks/ArunSrinivasanUseR2015.pdf)]
+**2 Jul:** Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/93.pdf)]
 
-**2 Jul:** Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)]
+**2 Jul:** Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/234.pdf)]
 
 **27 Jun:** H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
 
