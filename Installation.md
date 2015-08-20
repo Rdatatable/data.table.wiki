@@ -11,7 +11,10 @@ update.packages()                     # keep up to date
 NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).
 NB2: Mac users will need the correct version of XCode and install Command Line Tools.  
 ```R
-# To install development version
+# If you don't have devtools installed, then do:
+install.packages("devtools")
+
+# To install development version of data.table
 library(devtools)
 install_github("Rdatatable/data.table", build_vignettes = FALSE)
 
