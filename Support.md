@@ -4,7 +4,7 @@
 1. If you encounter an error message you don't understand, go immediately to [Stack Overflow](http://stackoverflow.com/questions/). In the top right of the screen type in the search box "[data.table]" followed by the actual error message. [add screenshot] Yes, copy and paste the actual error message (or most salient parts from it) since the error message will appear in the text of good questions. If you get no results then you could try the "[r]" tag in case a question has been asked about that error message but not tagged data.table.  If so, please edit that question and add [data.table] alongside the [r] tag if and only if the _question_ (not the _answer_) was about data.table.
 
 2. If you don't know how to do something then : 
-    * Again, search the [data.table] tag on Stack Overflow using English. [add screenshot]
+    * Again, _search_ the [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table) on Stack Overflow using English. [add screenshot]
     * Type `?data.table` and look at all the arguments. Do you know them all? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not data.table) for the data.table _string_ and the argument name. <Add example>
     * Have a look at the **[data.table FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf)**. Read all the FAQs anyway, even if you don't have those questions.  The FAQ is considered documentation (i.e. required reading) just structured in a FAQ style.
 
@@ -17,10 +17,10 @@
 
 If your problem survives the above steps **AND** you are reasonably sure it is either a bug report or a feature request then [raise a new issue on the GitHub project](https://github.com/Rdatatable/data.table/issues/new). Please tag it bug or feature request appropriately. Project members and anyone subscribed to activity on the project will be notified via email, likely via an email folder (i.e. a queue). **OTHERWISE**, [ask a new question on Stack Overflow](http://stackoverflow.com/questions/ask). Be sure to tag the question both [r] and [data.table]. For example your question may be "is this a bug?" and if confirmed you may then be advised to raise an issue. If so, please include a link to the question in the new issue.
 
-Whether a Stack Overflow question or a bug report, the following steps are required.
+When asking on Stack Overflow or filing a new bug report, the following steps are required.
 
-1. Read how to ask.  
-2. A **minimal reproducible** example of the issue must be provided -- should be possible in *most cases*. How to make a great R reproducible example.
+1. Read [how to ask](http://stackoverflow.com/help/how-to-ask).
+2. A **minimal reproducible** example of the issue must be provided -- should be possible in *most cases*. Read [how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example).
 3. Please read the **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** page on formatting your code, if you are not already aware of it.
 4. Please **do not** add `>` in your code -- makes it difficult to copy/paste your code.
 5. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable - use "#" to comment the output parts so that we can copy/paste the code without any issues. 
