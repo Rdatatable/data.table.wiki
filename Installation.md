@@ -8,17 +8,16 @@ example(data.table)                   # run some examples
 update.packages()                     # keep up to date
 ```
 **v1.9.5 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
-NB: Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/).
-NB2: Mac users will need the correct version of XCode and install Command Line Tools.  
+Linux users usually have all tools already installed by default. Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). Mac users will need the correct version of XCode [which is? add link] and install Command Line Tools [add link].  
 ```R
-# If you don't have devtools installed, then do:
+# If you don't already have devtools installed
 install.packages("devtools")
 
-# To install development version of data.table
+# Install development version of data.table
 library(devtools)
 install_github("Rdatatable/data.table", build_vignettes = FALSE)
 
-# If you would like to revert back to CRAN version
+# Revert back to CRAN version
 remove.packages("data.table")         # First remove the current version
 install.packages("data.table")        # Then install the CRAN version
 ```
