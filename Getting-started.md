@@ -4,7 +4,7 @@
 
 **Documentation and examples:** i) [?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table), ii) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)  
 
-**Q&A:** [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table). Read Support before asking a new question.
+**Q&A:** [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table). Read [[Support]] before asking a new question.
 
 **Notices/discussion:** i) [Nabble](http://r.789695.n4.nabble.com/datatable-help-f2315188.html), ii) [Gmane](http://dir.gmane.org/gmane.comp.lang.r.datatable), iii) [HTML Archive](http://lists.r-forge.r-project.org/pipermail/datatable-help), iv) [RSS](http://rss.gmane.org/gmane.comp.lang.r.datatable), v) [Subscribe to post](http://lists.r-forge.r-project.org/cgi-bin/mailman/listinfo/datatable-help)  
 **User reviews:** [Crantastic](http://crantastic.org/packages/data-table)  
