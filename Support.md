@@ -15,16 +15,18 @@
 4. Look through the [existing tickets](https://github.com/Rdatatable/data.table/issues?state=open) (use the [search](https://github.com/Rdatatable/data.table/search?q=&ref=cmdform&type=Issues)) to check if the issue has already been reported. It's much easier for you to look for duplicates on that one issue, rather than us having to check for all reported issues! It's encouraged to add a comment "+1" if you have the same feature or bug report. That helps us prioritize.
 
 
-**If your problem survives the above steps then** you are ready to start preparing to [raise a new issue](https://github.com/Rdatatable/data.table/issues/new).  It may be a bug report or a feature request; please tag it appropriately.
+If your problem survives the above steps **AND** you are reasonably sure it is either a bug report or a feature request then [raise a new issue on the GitHub project](https://github.com/Rdatatable/data.table/issues/new). Please tag it bug or feature request appropriately. Project members and anyone subscribed to activity on the project will be notified via email, likely via an email folder (i.e. a queue). **OTHERWISE**, [ask a new question on Stack Overflow](http://stackoverflow.com/questions/ask). Be sure to tag the question both [r] and [data.table]. For example your question may be "is this a bug?" and if confirmed you may then be advised to raise an issue. If so, please include a link to the question in the new issue.
 
+Whether a Stack Overflow question or a bug report, the following steps are required.
 
-1. Please read the **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** page on formatting your code, if you are not already aware of it.
-2. A **minimal reproducible** example of the issue must be provided -- should be possible in *most cases*.
-3. Please **do not** add `>` in your code -- makes it difficult to copy/paste your code.
-4. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable - use "#" to comment the output parts so that we can copy/paste the code without any issues. 
-5. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
-6. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and it's version as well. And if the package has a non-straightforward installation procedure, please list it as well.
-7. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
+1. Read how to ask.  
+2. A **minimal reproducible** example of the issue must be provided -- should be possible in *most cases*. How to make a great R reproducible example.
+3. Please read the **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** page on formatting your code, if you are not already aware of it.
+4. Please **do not** add `>` in your code -- makes it difficult to copy/paste your code.
+5. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable - use "#" to comment the output parts so that we can copy/paste the code without any issues. 
+6. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
+7. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and it's version as well. And if the package has a non-straightforward installation procedure, please list it as well.
+8. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
 
 In addition to the above mandatory steps, any additional information is most definitely welcome!
 
