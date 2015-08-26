@@ -5,7 +5,7 @@
 
 2. If you don't know how to do something then : 
     * Again, _search_ the [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table) on Stack Overflow using English. [add screenshot]
-    * Type `?data.table` and look at all the arguments. Do you know them all; e.g. `with`, `which` and others? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] tag and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not [data.table]) for the data.table _string_ and the argument name. <Add example>
+    * Type `?data.table` and look at all the arguments. Do you know them all; e.g. `with`, `which` and others? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] tag and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not [data.table]) for the data.table _string_ and the argument name. [Add screenshot]
     * Have a look at the **[data.table FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf)**. Read all the FAQs anyway, even if you don't have those questions.  The FAQ is considered documentation (i.e. required reading) just structured in a FAQ style.
 
 3. Read and _search_ the **[README.md](https://github.com/Rdatatable/data.table/blob/master/README.md)**.  Is there a bug fix or a new feature related to your issue?  Probably we were aware of the issue or someone else reported it and we have already fixed the issue in the current development version.  
@@ -19,9 +19,9 @@ If your problem survives the above steps **AND** you are reasonably sure it is e
 
 When asking on Stack Overflow or filing a new bug report, the following steps are required.
 
-1. Read [how to ask](http://stackoverflow.com/help/how-to-ask).
-2. A **minimal reproducible** example of the issue must be provided -- should be possible in *most cases*. Read [how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example).
-3. Please read the **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** page on formatting your code, if you are not already aware of it.
+1. Read **[how to ask](http://stackoverflow.com/help/how-to-ask)**.
+2. Read **[how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example)**. Providing one should be possible in *almost all cases*. 
+3. Read the **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** page on formatting your code.
 4. Please **do not** add `>` in your code -- makes it difficult to copy/paste your code.
 5. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable - use "#" to comment the output parts so that we can copy/paste the code without any issues. 
 6. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
@@ -29,6 +29,10 @@ When asking on Stack Overflow or filing a new bug report, the following steps ar
 8. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
 
 In addition to the above mandatory steps, any additional information is most definitely welcome!
+
+ONLY contact a project member directly if :  
+* you have already raised a question or issue and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails.
+* you are unable to raise a public question or issue, or require enterprise support.
 
 Thank you very much!
 
