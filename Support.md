@@ -1,7 +1,7 @@
 
 #### Required steps
 
-1. If you encounter an error message you don't understand, go immediately to [Stack Overflow](http://stackoverflow.com/questions/). In the top right of the screen type in the search box "[data.table]" followed by the actual error message. [add screenshot] Yes, copy and paste the actual error message (or most salient parts from it) since the error message will appear in the text of good questions. If you get no results then you could try the "[r]" tag in case a question has been asked about that error message but not tagged data.table.  If so, please edit that question and add [data.table] alongside the [r] tag if and only if the _question_ (not the _answer_) was about data.table.
+1. If you encounter an error message you don't understand, go immediately to [Stack Overflow](http://stackoverflow.com/questions/). In the top right of the screen type in the search box "[data.table]" followed by the actual error message. [add screenshot] Yes, copy and paste the actual error message (or most salient parts from it) since the error message will appear in the text of good questions. If you get no results then you could try the "[r]" tag in case a question has been asked about that error message but not tagged data.table.  If so, please edit that question and add [data.table] alongside the [r] tag if and only if the _question_ (not the _answer_) was about data.table. See [S.O. search tips](http://stackoverflow.com/help/searching).
 
 2. If you don't know how to do something then : 
     * Again, _search_ the [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table) on Stack Overflow using English. [add screenshot]
