@@ -8,7 +8,7 @@ example(data.table)                   # run some examples
 update.packages()                     # keep up to date
 ```
 **v1.9.5 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
-Linux users usually have all tools already installed by default. Windows users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). Mac users will need the correct version of XCode [which is? add link] and install Command Line Tools [add link].  
+**Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the correct version of Xcode and 'Command Line Tools' for Xcode which depends on the OS X version ([more info](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later)) and can be usually installed from App Store. [Here](http://railsapps.github.io/xcode-command-line-tools.html) is a step-by-step guide for installing Xcode 'Command Line Tools' for Yosemite.
 ```R
 # If you don't already have devtools installed
 install.packages("devtools")
