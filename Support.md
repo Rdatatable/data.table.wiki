@@ -36,4 +36,11 @@ ONLY contact a project member directly if :
 
 Thank you very much!
 
+**Top 3 common mistakes**
+
+1. Not stating what you've tried already; e.g., what search strings did you try and where?
+2. Not providing a minimal reproducible example
+3. Not providing the full output of `sessionInfo()` including the version number of data.table
+
+
 <!-- **TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious. -->
