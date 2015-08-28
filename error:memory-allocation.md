@@ -1,11 +1,6 @@
 hello i have this error: can not allocate victor size ..please any help consedering that i have 32 go of RAM , you find below the program and the issue of error and sessioninfo() thanks in advance for your help
 # Program
 T1=Sys.time()
-#install.packages("reshape2") like require(reshape2)
-#require(data.table)
-#require(reshape2)
-#install.packages("data.table")
-#library(Rserve)
 library(data.table)
 library(reshape2)
 
