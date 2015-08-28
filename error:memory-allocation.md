@@ -8,7 +8,6 @@ table1 <- read.table("analyse/ppv-item/basecf.csv", sep=";", quote="\"",colClass
 
 
 table1=as.data.table(table1)
-#aggregation + binary matrix of table1
 table2 <- dcast.data.table(table1, id_customer ~ product_id,value.var="product_id", fun.aggregate=length)
 
 table2=as.data.frame(table2)
