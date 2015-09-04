@@ -2,6 +2,7 @@ All these articles are by independent third parties, either solely about data.ta
 
 Date | Title | Author
 ---- | ----- | ------
+[2015.19](https://www.youtube.com/watch?v=F-7in6Lzdqw) | R Stories from the Trenches [[Video](https://www.youtube.com/watch?v=F-7in6Lzdqw)] [[Slides](https://speakerdeck.com/szilard/r-stories-from-the-trenches-budapest-r-meetup-aug-2015?slide=59)] | Pafka Szilard
 [**2015.09**](http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/) | Advanced Tips and Tricks with data.table | Andrew Brooks
 [2015.06](http://jangorecki.github.io/blog/2015-06-03/dtq.html) | Auditing data transformation | Jan Gorecki
 [2015.06](https://www.youtube.com/watch?v=jsK-tJWA46Q) | **VIDEO** Making R Go Faster and Bigger | Jared Lander
