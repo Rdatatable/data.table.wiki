@@ -13,5 +13,5 @@ These queries can be **chained** together just by adding another one on the end:
 
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.
 
-As of 11 Oct 2015, data.table was the 2nd largest Stack Overflow tag about an R package: 
+As of 11 Oct 2015, data.table was the 2nd largest tag about an R package: 
 [![](/Rdatatable/data.table/wiki/pictures/DTtag.png)](http://stackoverflow.com/questions/tagged/data.table)
