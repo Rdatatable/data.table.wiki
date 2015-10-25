@@ -1,12 +1,14 @@
 ### Future:
 
-**2 Jul:** Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/93.pdf)]
-
-**2 Jul:** Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/234.pdf)]
-
-**27 Jun:** H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
-
 ### Past:
+
+**2015.09** Blazing fast data load and transform with R's data.table and Pentaho's PDI, [Serban Tanasa](https://www.linkedin.com/in/serbantanasa), Data Wranglers DC [[agenda](http://www.meetup.com/Data-Wranglers-DC/events/219100069/)] [[slides](http://www.slideshare.net/SerbanTanasa/get-up-to-speed-quick-guide-to-datatable-in-r-and-pentaho-pdi)]
+
+**2015.07** Fast, flexible and memory efficient data manipulation using data.table, Arun Srinivasan, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/93.pdf)]
+
+**2015.07** Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/234.pdf)]
+
+**2015.06** H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]
 
 *2015.06* News from data.table 1.9 and H2O, Matt Dowle, London R [[agenda](http://www.londonr.org/Presentations.html)] <br>
 [![](/Rdatatable/data.table/wiki/icons/LondonR2015_icon.jpg)](talks/LondonR_201506.pdf)
