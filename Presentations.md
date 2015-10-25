@@ -1,5 +1,7 @@
 ### Future:
 
+2015.11.09 Parallel and distributed joining and grouping, Matt Dowle, H2O World, Mountain View [[agenda](http://h2oworld.h2o.ai/)]
+
 ### Past:
 
 *2015.09* Blazing fast data load and transform with R's data.table and Pentaho's PDI, [Serban Tanasa](https://www.linkedin.com/in/serbantanasa), Data Wranglers DC [[agenda](http://www.meetup.com/Data-Wranglers-DC/events/219100069/)] [[slides](http://www.slideshare.net/SerbanTanasa/get-up-to-speed-quick-guide-to-datatable-in-r-and-pentaho-pdi)]
