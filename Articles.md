@@ -34,6 +34,7 @@ Date | Title | Author
 [**2014.08**](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | **VIDEO** Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
 [2014.08](http://blog.r-enthusiasts.com/2014/08/22/pro-grammar-and-devel-hoper/) | Pro Grammar and Devel Hoper | Romain Francois
 [**2014.08**](http://starkingdom.co.uk/2014/08/15/faster-csv-import-with-r/) | Faster CSV Import with R | Phill Clarke
+[2014.07](http://gormanalysis.com/r-data-table-rolling-joins/) | R – Data.Table Rolling Joins | Ben Gorman
 [2014.07](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) | Dependencies of popular R packages | Andrie de Vries
 [2014.07](http://kbroman.wordpress.com/2014/07/02/2014-user-conference-days-1-2/) | 2014 useR! conference, days 1-2 | Karl Broman
 [**2014.06**](http://lamages.blogspot.com/2014/06/the-joy-of-joining-datatables.html) | The joy of joining data.tables | Markus Gesmann
