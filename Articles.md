@@ -2,6 +2,7 @@ All these articles are by independent third parties, either solely about data.ta
 
 Date | Title | Author
 ---- | ----- | ------
+[2015.10](http://datascience.la/r-and-impala-its-better-to-kiss-than-using-java/) | R and Impala: it's better to KISS than using Java | Gergely Daroczi
 [**2015.10**](http://www.markhneedham.com/blog/2015/10/02/r-data-table-finding-the-maximum-row/) | R: data.table – Finding the maximum row | Mark Needham
 [2015.09](http://www.markhneedham.com/blog/2015/09/25/r-querying-a-20-million-line-csv-file-data-table-vs-data-frame/) | Querying a 20 million line CSV file – data.table vs data frame | Mark Needham
 [**2015.09**](https://rpubs.com/carbonmetrics/datatable_ihub) | Data ergonomics with data.table, iHub Nairobi, with [supporting materials](http://rpubs.com/carbonmetrics/datatable) | Henk Harmsen
