@@ -9,7 +9,7 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 It has a **natural syntax**:<br>
 `DT[where, select|update|do, by]`<br>
 These queries can be **chained** together just by adding another one on the end:<br>
-`DT[...][...]`.<br>See [data.table compared to dplyr](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly).
+`DT[...][...]`.<br>See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library).
 
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.
 
