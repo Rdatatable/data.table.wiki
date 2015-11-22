@@ -15,9 +15,9 @@ When asking on Stack Overflow, filing a new bug report/feature request or postin
 
 In addition to the above mandatory steps, any additional information is most definitely welcome!
 
-ONLY contact a project member directly if :  
+ONLY contact a project member directly if : 
 * you have already raised a question or issue and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails.
-* you are unable to raise a public question or issue, or require enterprise support.
+* you are unable to raise a public question or issue (please tell us why not), or require enterprise support.
 
 
 #### Top 3 mistakes
