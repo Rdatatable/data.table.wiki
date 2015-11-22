@@ -1,6 +1,34 @@
 
 #### Required steps
 
+When asking on Stack Overflow, filing a new bug report/feature request or posting to datatable-help, the following steps are required.
+
+1. Read **[how to ask](http://stackoverflow.com/help/how-to-ask)**.
+2. Read **[how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html)**.
+3. Read **[how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example)**. Providing one should be possible in *almost all cases*. 
+4. Read **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** on formatting your code.
+5. Please exclude the prompt `>` from the code in your question. Including it means it won't work when we copy and paste it to our prompt.
+6. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable. Use "#" to comment the output parts so that we can copy/paste the code without any issues. 
+7. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
+8. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and its version as well. And if the package has a non-straightforward installation procedure, please list that as well.
+9. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
+
+In addition to the above mandatory steps, any additional information is most definitely welcome!
+
+ONLY contact a project member directly if :  
+* you have already raised a question or issue and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails.
+* you are unable to raise a public question or issue, or require enterprise support.
+
+
+#### Top 3 mistakes
+
+1. Not stating what you've tried already; e.g., which search strings exactly did you try and where?
+2. Not providing a minimal reproducible example
+3. Not providing the full output of `sessionInfo()` including the version number of data.table
+
+
+#### Links
+
 1. If you encounter an error message you don't understand, go immediately to [Stack Overflow](http://stackoverflow.com/questions/). In the top right of the screen type in the search box "[data.table]" followed by the actual error message. [add screenshot] Yes, copy and paste the actual error message (or most salient parts from it) since the error message will appear in the text of good questions. If you get no results then you could try the "[r]" tag in case a question has been asked about that error message but not tagged data.table.  If so, please edit that question and add [data.table] alongside the [r] tag if and only if the _question_ (not the _answer_) was about data.table. See [S.O. search tips](http://stackoverflow.com/help/searching).
 
 2. If you don't know how to do something then : 
@@ -10,37 +38,12 @@
 
 3. Read and _search_ the **[README.md](https://github.com/Rdatatable/data.table/blob/master/README.md)**.  Is there a bug fix or a new feature related to your issue?  Probably we were aware of the issue or someone else reported it and we have already fixed the issue in the current development version.  
 
-3. Even if your issue is not listed in the README.md file, please test your code on the **latest version from Github** to ensure that the problem still exists. Installation instructions can be found **[here](https://github.com/Rdatatable/data.table/wiki/Installation)**. It is trivial to downgrade again back to the CRAN release and the one line commands are on that page too.
+4. Even if your issue is not listed in the README.md file, please test your code on the **latest version from Github** to ensure that the problem still exists. Installation instructions can be found **[here](https://github.com/Rdatatable/data.table/wiki/Installation)**. It is trivial to downgrade again back to the CRAN release and the one line commands are on that page too.
 
-4. Look through the [existing tickets](https://github.com/Rdatatable/data.table/issues?state=open) (use the [search](https://github.com/Rdatatable/data.table/search?q=&ref=cmdform&type=Issues)) to check if the issue has already been reported. It's much easier for you to look for duplicates on that one issue, rather than us having to check for all reported issues! It's encouraged to add a comment "+1" if you have the same feature or bug report. That helps us prioritize.
-
+5. Look through the [existing tickets](https://github.com/Rdatatable/data.table/issues?state=open) (use the [search](https://github.com/Rdatatable/data.table/search?q=&ref=cmdform&type=Issues)) to check if the issue has already been reported. It's much easier for you to look for duplicates on that one issue, rather than us having to check for all reported issues! It's encouraged to add a comment "+1" if you have the same feature or bug report. That helps us prioritize.
 
 If your problem survives the above steps **AND** you are reasonably sure it is either a bug report or a feature request then [raise a new issue on the GitHub project](https://github.com/Rdatatable/data.table/issues/new). Please tag it bug or feature request appropriately. Project members and anyone subscribed to activity on the project will be notified via email, likely via an email folder (i.e. a queue). **OTHERWISE**, [ask a new question on Stack Overflow](http://stackoverflow.com/questions/ask). Be sure to tag the question both [r] and [data.table]. For example your question may be "is this a bug?" and if confirmed you may then be advised to raise an issue. If so, please include a link to the question in the new issue.
 
-When asking on Stack Overflow or filing a new bug report, the following steps are required.
-
-1. Read **[how to ask](http://stackoverflow.com/help/how-to-ask)**.
-2. Read **[how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example)**. Providing one should be possible in *almost all cases*. 
-3. Read the **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** page on formatting your code.
-4. Please **do not** add `>` in your code -- makes it difficult to copy/paste your code.
-5. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable - use "#" to comment the output parts so that we can copy/paste the code without any issues. 
-6. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
-7. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and it's version as well. And if the package has a non-straightforward installation procedure, please list it as well.
-8. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
-
-In addition to the above mandatory steps, any additional information is most definitely welcome!
-
-ONLY contact a project member directly if :  
-* you have already raised a question or issue and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails.
-* you are unable to raise a public question or issue, or require enterprise support.
-
-Thank you very much!
-
-**Top 3 common mistakes**
-
-1. Not stating what you've tried already; e.g., what search strings did you try and where?
-2. Not providing a minimal reproducible example
-3. Not providing the full output of `sessionInfo()` including the version number of data.table
-
+**Thank you!**
 
 <!-- **TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious. -->
