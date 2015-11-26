@@ -3,7 +3,7 @@
 * Each package is tested separately in its own fresh session.
 * Each query is repeated once more, immediately. This is to isolate cache effects and confirm the first timing. The first and second times are plotted. The total runtime of all 5 tests is also displayed.
 * The results are compared and checked allowing for numeric tolerance and column name differences.
-* It is the toughest test we can think of but happens to be realistic and very common.
+* It is the toughest test we can think of but happens to be realistic and very common. Your mileage may of course vary.
 
 Scroll down to find reproducible code, system info and FAQ.
 
