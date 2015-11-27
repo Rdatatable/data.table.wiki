@@ -57,6 +57,7 @@ Date | Title | Author
 [2013.12](http://lamages.blogspot.com/2013/12/review-kolner-r-meeting-13-december-2013.html) | Review: Kölner R Meeting 13 December 2013 | Markus Gesmann
 [**2013.09**](http://www.r-statistics.com/2013/09/a-speed-test-comparison-of-plyr-data-table-and-dplyr/) | A speed comparison of plyr, data.table and dplyr | Jake Russ
 [2013.08](http://news.mrdwab.com/2013/08/28/an-r-function-like-order-from-stata/) | An R function like “order” from Stata | Ananda Mahto
+[2013.07](https://theodi.org/blog/fig-data-11-tips-how-handle-big-data-r-and-1-bad-pun) | Fig Data: 11 Tips on How to Handle Big Data in R (and 1 Bad Pun) | Ulrich Atz
 [2013.07](http://www.information-management.com/blogs/a-bottom-up-start-on-big-data-analytics-10024602-1.html) | A Bottom-up Start on Big Data Analytics | Steve Miller
 [2013.06](http://allthingsr.blogspot.co.uk/2013/06/simulating-map-reduce-in-r-for-big-data.html) | Simulating Map-Reduce in R for Big Data Analysis Using Flights Data | Jitender Aswani
 [2013.06](http://statcompute.wordpress.com/2013/06/09/improve-the-efficiency-in-joining-data-with-index/) |  Improve The Efficiency in Joining Data with Index | statcompute
