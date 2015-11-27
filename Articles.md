@@ -2,7 +2,7 @@ All these articles are by independent third parties, either solely about data.ta
 
 Date | Title | Author
 ---- | ----- | ------
-[**2015.11**](http://datascienceplus.com/efficient-aggregation-using-data-table/) Efficient aggregation (and more) using data.table | David Kun
+[**2015.11**](http://datascienceplus.com/efficient-aggregation-using-data-table/) | Efficient aggregation (and more) using data.table | David Kun
 [**2015.11**](http://jangorecki.github.io/blog/2015-11-23/data.table-index.html) | Scaling data.table with index | Jan Gorecki
 [2015.11](http://www.kdnuggets.com/2015/11/h2o-world-highlights-day2.html) | H2O World 2015 – Day 2 Highlights | Anmol Rajpurohit, KDnuggets
 [2015.11](http://blog.revolutionanalytics.com/2015/11/h2o-world-2015.html) | H2O World 2015 | Joseph Rickert
