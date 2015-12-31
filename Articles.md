@@ -2,6 +2,7 @@ All these articles are by independent third parties, either solely about data.ta
 
 Date | Title | Author
 ---- | ----- | ------
+[2015.12](http://opiateforthemass.es/articles/R-packages-in-2015/) | Our R package roundup 2015 | Christoph Safferling
 [**2015.12**](http://jangorecki.github.io/blog/2015-12-11/Solve-common-R-problems-efficiently-with-data.table.html) | Solve common R problems efficiently with data.table | Jan Gorecki
 [**2015.11**](http://datascienceplus.com/efficient-aggregation-using-data-table/) | Efficient aggregation (and more) using data.table | David Kun
 [**2015.11**](http://jangorecki.github.io/blog/2015-11-23/data.table-index.html) | Scaling data.table with index | Jan Gorecki
