@@ -1,7 +1,7 @@
 
 #### Required steps
 
-When asking on Stack Overflow, filing a new bug report/feature request or posting to datatable-help, the following steps are required. Please :
+When asking on Stack Overflow, filing a new bug report/feature request on GitHub, or posting to datatable-help, the following steps are required. Please :
 
 1. Read **[how to ask](http://stackoverflow.com/help/how-to-ask)**.
 2. Read **[how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html)**.
