@@ -1,17 +1,17 @@
 
 #### Required steps
 
-When asking on Stack Overflow, filing a new bug report/feature request or posting to datatable-help, the following steps are required.
+When asking on Stack Overflow, filing a new bug report/feature request or posting to datatable-help, the following steps are required. Please :
 
 1. Read **[how to ask](http://stackoverflow.com/help/how-to-ask)**.
 2. Read **[how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html)**.
 3. Read **[how to make a great R reproducible example](http://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example)**. Providing one should be possible in *almost all cases*. 
 4. Read **[github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/)** on formatting your code.
-5. Please exclude the prompt `>` from the code in your question. Including it means it won't work when we copy and paste it to our prompt.
-6. What is the intended behaviour? And what do you get instead? Please show the output code wherever applicable. Use "#" to comment the output parts so that we can copy/paste the code without any issues. 
+5. Exclude the prompt `>` from the code in your question. Including it means it won't work when we copy and paste it to our prompt. Use "#" to comment the output parts.
+6. What is the intended behaviour? And what do you get instead? Show the output. If you get a warning or an error message, be sure to include the full message in your question otherwise nobody can confirm they have reproduced the same error or warning that you get.
 7. If you encounter an issue with `fread`, provide the output by running with the option `verbose=TRUE`. Also, provide an external link to the **minimal reproducible file**, and use that file name in your code. It'd also be great if you don't delete the link anytime soon, as we may not be able to get to your issue immediately.
 8. If the issue happens when loading another package, or the issue is when using data.table with another package, please add the package name and its version as well. And if the package has a non-straightforward installation procedure, please list that as well.
-9. What is your R version, and data.table version? Better to post the `sessionInfo()` output. Again, please comment the output with "#", and remove the ">".
+9. What is your R version, and data.table version? Better to post the `sessionInfo()` output.
 
 In addition to the above mandatory steps, any additional information is most definitely welcome!
 
@@ -23,8 +23,8 @@ ONLY contact a project member directly if :
 #### Top 3 mistakes
 
 1. Not stating what you've tried already; e.g., which search strings exactly did you try and where?
-2. Not providing a minimal reproducible example
-3. Not providing the full output of `sessionInfo()` including the version number of data.table
+2. Not providing a minimal reproducible example. It needs to be both minimal and reproducible. See point 3 above.
+3. Not providing the full output of `sessionInfo()` including the version number of data.table.
 
 
 #### Links
