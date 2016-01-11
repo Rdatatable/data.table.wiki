@@ -1,4 +1,6 @@
 
+*2016.01* data table discussion, Gaurav Chaturedi & Nicholas Ng, Singapore R User Group [[agenda](http://www.meetup.com/R-User-Group-SG/events/227313931)] [[slides](https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015)]
+
 *2015.09* Blazing fast data load and transform with R's data.table and Pentaho's PDI, [Serban Tanasa](https://www.linkedin.com/in/serbantanasa), Data Wranglers DC [[agenda](http://www.meetup.com/Data-Wranglers-DC/events/219100069/)] [[slides](http://www.slideshare.net/SerbanTanasa/get-up-to-speed-quick-guide-to-datatable-in-r-and-pentaho-pdi)]
 
 *2015.09* The Joys of Clean Data, Matt Dowle, Silicon Valley Big Data Science Meetup [[agenda](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/224496198/)] [[slides](http://www.slideshare.net/0xdata/the-joys-of-clean-data-with-matt-dowle)]
