@@ -45,9 +45,10 @@
 
 *2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
 
-*2014.06* data.table : fast and flexible data manipulation [[slides](talks/useR2014_Talk.pdf)] [[video](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)] and three hour tutorial [[slides](talks/useR2014_Tutorial.pdf)], Matt Dowle, useR! Los Angeles [[agenda](http://user2014.stat.ucla.edu/#tutorials)] <br>
+*2014.06* data.table : fast and flexible data manipulation talk and 3hr tutorial, Matt Dowle, useR! Los Angeles [[agenda](http://user2014.stat.ucla.edu/#tutorials)] <br>
 [![](/Rdatatable/data.table/wiki/icons/useR2014_Talk.png)](http://www.youtube.com/watch?v=qLrdYhizEMg)
-
+[![](/Rdatatable/data.table/wiki/icons/useR2014_Slides.png)](talks/useR2014_Talk.pdf)
+[![](/Rdatatable/data.table/wiki/icons/useR2014_Tutorial.png)](talks/useR2014_Tutorial.pdf)
 
 *2014.05* [One hour tutorial](talks/RFinance2014_Tutorial.pdf), Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
