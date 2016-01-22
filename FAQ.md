@@ -1,6 +1,6 @@
 The [PDF FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf) may be moved to this wiki page. For easier and faster edits/additions by anyone.
 
-Here's some new items to test the look, feel and anchors.
+Here are some new items to test the look, feel and anchors.
 
 [What are primary and secondary indexes in data.table?](#indexes)<br>
 [Reading data.table from RDS or RData file](#loading-from-rds)
