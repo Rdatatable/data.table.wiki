@@ -1,6 +1,6 @@
 The [PDF FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf) may be moved to this wiki page. For easier and faster edits/additions by anyone.
 
-Here's a new item to test the look and feel.
+Here's a new item to test the look and feel; e.g. can we have links to anchors in markdown (one anchor for each FAQ)?
 
 **What are primary and secondary indexes in data.table?**
 
