@@ -5,6 +5,8 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * fast add/modify/delete of columns **by reference** by group using no copies at all
 * cells may themselves contain vectors/objects/functions; i.e. **columns of type list**
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread)
+* a fast **primary ordered index**; e.g. `setkey(DT,col1,col2)`
+* **automatic secondary indexing**; e.g. `DT[someCol==someVal,]` and `DT[someCol %in% someVals,]`
 
 It has a **natural syntax**:<br>
 `DT[where, select|update|do, by]`<br>
