@@ -2,6 +2,10 @@ The [PDF FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-
 
 Here's some new items to test the look, feel and anchors.
 
+[What are primary and secondary indexes in data.table?](#indexes)<br>
+[Reading data.table from RDS or RData file](#loading-from-rds)
+<br><br><br>
+
 <a name="indexes" />
 **[What are primary and secondary indexes in data.table?](#indexes)**
 
