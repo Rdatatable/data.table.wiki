@@ -1,6 +1,6 @@
 The [PDF FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf) may be moved to this wiki page. For easier and faster edits/additions by anyone.
 
-Here are some new items to test the look, feel and anchors.  Some answers may simply link to a Stack Overflow answer. Maybe we should have short answers here and link to S.O. for the long answer. This page could draw together the FAQ in one place. Stack Overflow is great when you know what to search for. This page is needed for those learning and don't know what to search for, yet.
+Here are some new items to test the look, feel and anchors.  Some answers may simply link to a Stack Overflow answer. Maybe we should have short answers here and link to S.O. for the long answer. This page could draw together the FAQ in one place. Stack Overflow is great when you know what to search for. This page is needed for those learning and don't know what to search for yet.
 
 [What are primary and secondary indexes in data.table?](#indexes)<br>
 [Reading data.table from RDS or RData file](#loading-from-rds)
