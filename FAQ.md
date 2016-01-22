@@ -14,4 +14,4 @@ We use the words _index_ and _key_ interchangeably.
 <a name="loading-from-rds" />
 **[Reading data.table from RDS or RData file](#loading-from-rds)**
 
-`*.RDS` and `*.RData` are file types which can store R objects to off-memory disk space in efficient way. Storing data.table into binary file loses its column overallocation. This isn't a big deal, your data.table will be copied in memory on the next *by reference* operation and throw a warning. Therefore it is recommended to call `alloc.col` function on each loaded data.table.  
+`*.RDS` and `*.RData` are file types which can store in-memory R objects on disk in an efficient way. Storing data.table into the binary file loses its column overallocation. This isn't a big deal, your data.table will be copied in memory on the next *by reference* operation and throw a warning. Therefore it is recommended to call `alloc.col()` on each loaded data.table.
