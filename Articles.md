@@ -16,7 +16,6 @@ Date | Title | Author
 [2015.09](https://www.youtube.com/watch?v=F-7in6Lzdqw) | R Stories from the Trenches [[Video](https://www.youtube.com/watch?v=F-7in6Lzdqw)] [[Slides](https://speakerdeck.com/szilard/r-stories-from-the-trenches-budapest-r-meetup-aug-2015?slide=59)] | Pafka Szilard
 [**2015.09**](http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/) | Advanced Tips and Tricks with data.table | Andrew Brooks
 [2015.06](http://jangorecki.github.io/blog/2015-06-03/dtq.html) | Auditing data transformation | Jan Gorecki
-[2015.06](https://www.youtube.com/watch?v=jsK-tJWA46Q) | **VIDEO** Making R Go Faster and Bigger | Jared Lander
 [2015.06](http://www.magesblog.com/2015/06/back-from-rfinance-in-chicago.html) | Back from R/Finance in Chicago | Markus Gesmann
 [2015.05](http://jeffreyhorner.tumblr.com/post/120109449643/no-this-is-how-you-dplyr-and-data-table) | No THIS Is How You dplyr and data.table! | Jeffrey Horner
 [2015.05](http://blog.revolutionanalytics.com/2015/05/random-walks-and-datatable.html) | Comparing data frames, data.table and dplyr with random walks | David Smith
