@@ -7,6 +7,8 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread)
 * a fast **primary ordered index**; e.g. `setkey(DT,col1,col2)`
 * **automatic secondary indexing**; e.g. `DT[col==val,]` and `DT[col %in% vals,]`
+* fast and memory efficient combined join and group by; **`by=.EACHI`**
+* **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
 
 It has a **natural syntax**:<br>
 `DT[where, select|update|do, by]`<br>
