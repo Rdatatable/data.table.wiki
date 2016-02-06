@@ -8,6 +8,7 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * a fast **primary ordered index**; e.g. `setkey(DT,col1,col2)`
 * **automatic secondary indexing**; e.g. `DT[col==val,]` and `DT[col %in% vals,]`
 * fast and memory efficient combined join and group by; **`by=.EACHI`**
+* fast reshape2 methods: **dcast** and **melt**
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
 
 It has a **natural syntax**:<br>
