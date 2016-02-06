@@ -9,7 +9,7 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * **automatic secondary indexing**; e.g. `DT[col==val,]` and `DT[col %in% vals,]`
 * fast and memory efficient combined join and group by; **`by=.EACHI`**
 * fast reshape2 methods: **dcast** and **melt**
-* automatic row numbers built in and exposed via symbol **`.I`**; no need to add a column holding row numbers
+* automatic row numbers built in and exposed via symbol **`.I`**
 * convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
 
