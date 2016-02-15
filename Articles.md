@@ -2,7 +2,7 @@ All these articles are by independent third parties, either solely about data.ta
 
 Date | Title | Author
 ---- | ----- | ------
-[2016.02](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/) | Up to code? An algorithm is helping Chicago health officials predict restaurant safety violations (featured on TV at [06:40](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/)). [[Tweet](https://twitter.com/Geneorama/status/699284871211048960)] [[Code](https://github.com/Chicago/food-inspections-evaluation)] | PBS News Hour
+[2016.02](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/) | Up to code? An algorithm is helping Chicago health officials predict restaurant safety violations (featured on TV at [06:40](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/)). [[Tweet](https://twitter.com/Geneorama/status/699284871211048960)] [[Code](https://github.com/Chicago/food-inspections-evaluation)] | PBS NewsHour
 [2016.01](http://datascienceplus.com/strategies-to-speedup-r-code/) | Strategies to Speedup R Code | Selva Prabhakaran
 [2015.12](http://opiateforthemass.es/articles/R-packages-in-2015/) | Our R package roundup 2015 | Christoph Safferling
 [**2015.12**](http://jangorecki.github.io/blog/2015-12-11/Solve-common-R-problems-efficiently-with-data.table.html) | Solve common R problems efficiently with data.table | Jan Gorecki
