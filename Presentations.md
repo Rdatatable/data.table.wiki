@@ -1,9 +1,14 @@
 
+2016.06.27 Ninja Moves with data.table 3hr tutorial, Matt Dowle & Arun Srinivasan, useR! 2016 Stanford [[agenda](http://user2016.org/#tutorials)]
+
+2016.05.16 Parallel and distributed big joins in H2O, Matt Dowle, Data by the Bay [[agenda](http://databythebay2016.sched.org/)]
+
 2016.04.08 Topic TBC, Matt Dowle, New York R Conference [[agenda](http://www.rstats.nyc/)]
 
-2016.02.09 Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]
-
 ---
+
+*2016.02* Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]
+
 *2016.01* Invited lecture by Matt Dowle at [Stat290 Paradigms for Computing with Data](http://statweb.stanford.edu/~naras/stat290/Stat290_Website/Stat_290.html), Stanford
 
 *2016.01* Invited lecture by Matt Dowle at [FNCE3490 Data Science and Business Analytics](https://www.scu.edu/business/graduates/academics/concentrations/data-science-and-business-analytics/), Santa Clara University
