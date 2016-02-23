@@ -28,6 +28,7 @@ Date | Title | Author
 [**2015.03**](http://www.openanalytics.eu/blog/need-processing-speed-datatable) | Need for Processing Speed: data.table | OpenAnalytics
 [**2015.02**](http://blog.datacamp.com/data-table-r-tutorial/) | A data.table R tutorial by DataCamp: intro to DT[i, j, by] | DataCamp
 [**2015.02**](http://www.magesblog.com/2015/02/minimal-examples-help.html) | Minimal example for joining data.tables | Markus Gesmann
+[2015.01](http://www.gettinggeneticsdone.com/2015/01/microbenchmark-package-r-compare-runtime-r-expressions.html) | Using the microbenchmark package to compare the execution time of R expressions | Stephen Turner
 [2015.01](http://randyzwitch.com/sessionizing-log-data-using-data-table-follow-2/) | Sessionizing Log Data Using data.table | Randy Zwitch
 [2015.01](http://www.r-bloggers.com/r-in-business-intelligence/) | R in Business Intelligence | Jan Gorecki
 [**2014.12**](https://rstudio-pubs-static.s3.amazonaws.com/52230_5ae0d25125b544caab32f75f0360e775.html) | JOINing data in R using data.table | Ronald Stalder
