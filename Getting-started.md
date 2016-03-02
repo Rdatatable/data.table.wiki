@@ -1,6 +1,6 @@
-**HTML vignettes (NEW):** i) [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html), ii) [Reference semantics](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reference-semantics.html), iii) [Keys and fast binary search based subsets](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-keys-fast-subset.html), iv) [Efficient reshaping using data.tables](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reshape.html)
+**HTML vignettes (NEW):** i) [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html), ii) [Reference semantics](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reference-semantics.html), iii) [Keys and fast binary search based subsets](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-keys-fast-subset.html), iv) [Efficient reshaping using data.tables](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reshape.html), v) [Frequently asked questions](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html)
 
-**PDF Vignettes:** i) [Quick start guide](vignettes/datatable-intro.pdf), ii) [Frequently asked questions](vignettes/datatable-faq.pdf)
+**PDF Vignettes:** i) [Quick start guide](vignettes/datatable-intro.pdf)
 
 **Documentation and examples:** i) [?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table), ii) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)  
 
