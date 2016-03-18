@@ -282,8 +282,11 @@ It would be great to add a comparison for 1E7 rows. We expect the scale to be ho
 #### Why do you use `sum(gc()[,2])` rather than `object.size()`?
 `object.size()` is an estimate and quite slow (`pryr::object_size()` is better) but also since each package is tested in a fresh and minimal `R --vanilla` session, `sum(gc()[,2]` is actually how much RAM that R session has consumed. It includes the increased size of R's global string cache and accounts for the efficiency of R only saving unique strings once. The size of the entire R session is the important thing for large data if you have other R sessions (or other non-R jobs) running on the same machine at the same time. This figure matches very closely to what   `htop` displays for the R process; i.e. 100GB +/- 0.5GB.
 
+### Why is the 2nd run for dplyr faster (9 minutes instead of 14 minutes) unlike the other packages where the 1st and 2nd run are the same (5 mins pandas both runs and 3 mins data.table both runs)?
+We don't know. It has been suggested that dplyr uses more working memory in this test; growing R's heap to accommodate that memory takes more time on the first run. R's heap is then already big enough for the 2nd run. But that is just a theory.
+
 #### Have all these questions really been asked?
 Yes they have. Even this question was asked. This is why this is a wiki page, so we could improve the benchmark and easily add to this FAQ as comments and suggestions come in.
 
 #### How do I contact you?
-Matt Dowle; mdowle at mdowle.plus.com
+Matt Dowle; mattjdowle at gmail dot com
