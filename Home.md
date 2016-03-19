@@ -12,7 +12,7 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * automatic row numbers built in and exposed via symbol **`.I`**
 * convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
-* does not require any dependencies, can be installed directly on base vanilla R installation and will be fully functional.
+* has no dependencies at all other than base R itself, for simpler production/maintenance
 
 It has a **natural syntax**:<br>
 `DT[where, select|update|do, by]`<br>
