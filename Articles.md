@@ -1,4 +1,4 @@
-All these articles are by independent third parties, either solely about data.table (**bold**) or mention/use it (perhaps only briefly and you may need to search the article for "data.table"), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
+These articles are either solely about data.table (**bold**) or mention/use it (perhaps only briefly and you may need to search the article for "data.table"), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
 
 Date | Title | Author
 ---- | ----- | ------
@@ -59,6 +59,7 @@ Date | Title | Author
 [**2014.04**](http://www.brodieg.com/?p=7) | data.table vs dplyr in split apply combine style analysis | Brodie G
 [2014.02](http://www.information-management.com/blogs/dueling-r-and-python-followup-10025293-1.html) | Dueling R and Python Followup | Steve Miller
 [2014.02](http://statcompute.wordpress.com/2014/02/11/efficiency-of-importing-large-csv-files-in-r/) | Efficiency of Importing Large CSV Files in R | statcompute
+[**2014.01**](http://arunsrinivasan.github.io/dplyr_benchmark/) | Benchmark on baseball data: dplyr (0.1) and data.table (1.8.10) [[tweet](https://twitter.com/arun_sriniv/status/426081435565322240)] | Arun Srinivasan and Matt Dowle
 [2014.01](http://blog.datascienceretreat.com/post/69789735503/r-the-good-parts) | R: the good parts | Jose Quesada
 [**2014.01**](http://educate-r.org//2014/01/06/FavDataTable/) | Two of my favorite data.table features | Brandon Le Beau
 [**2014.01**](http://educate-r.org//2014/01/24/usePlyr/) | When I use plyr/dplyr/data.table | Educate-R
