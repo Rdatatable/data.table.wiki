@@ -27,4 +27,9 @@ The manual page `?fread` contains :
 > `sep`  The separator between columns. Defaults to the first character in the set [,\t |;:] that exists on line autostart outside quoted ("") regions, and separates the rows above autostart into a consistent number of fields too.
 
 
- 
+### 3. High quality automatic column type detection
+Some files start off with blanks or zeros in some columns and only become fully populated later in the file. For this reason `fread` doesn't just look at the top of the file, but it looks at the middle and the end too. It is possible to jump directly to the middle and the end of the file efficiently because `fread` uses the operating system's `mmap` which does not need to read from the beginning of the file to get to a particular point.
+Currently `fread` reads the top 5, middle 5 and bottom 5 rows. We intend to increase this to 1000 and also increase the number of points from 3 to 10. The increase from 15 to 10,000 rows used for type detection is not expected to add much overhead  because even 10,000 rows is not very large. If it becomes clear that all columns contain character strings then the detection can return early.
+
+The manual page `?fread` contains : 
+> The first 5 rows, middle 5 rows and last 5 rows are then read to determine column types. The lowest type for each column is chosen from the ordered list integer, integer64, double, character. This enables fread to allocate exactly the right number of rows, with columns of the right type, up front once. The file may of course still contain data of a different type in rows other than first, middle and last 5. In that case, the column types are bumped mid read and the data read on previous rows is coerced. Setting verbose=TRUE reports the line and field number of each mid read type bump, and how long this type bumping took (if any).
