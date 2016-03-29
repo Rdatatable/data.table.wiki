@@ -20,7 +20,7 @@ fread("grep -v TRIAL sum_data.txt")`
 The manual page `?fread` contains : 
 > `input`  ..., a shell command that preprocesses the file (e.g. fread("grep blah filename")), ... 
 
-On Windows we highly recommend [Cygwin](https://www.cygwin.com/) which includes the command line tools such as `grep`. On Linux and Mac they are included in the operating system.
+On Windows we highly recommend [Cygwin](https://www.cygwin.com/) (double click one .exe) which includes the command line tools such as `grep`. On Linux and Mac they are included in the operating system.
 
 ### 2. Automatic separator detection
 Given a tab, comma, pipe, space, colon or semi-colon delimited file, you don't need to find or remember the function name or argument name to use. `fread` is a single command that will look at its input and observe the separator for you.  All you as the user has to do is pass the file name to the function.  The rest is done for you.  Of course, if you do wish to override the separator, or use a very unusual one, you can pass it to the `sep=` parameter.
