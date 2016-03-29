@@ -1,7 +1,7 @@
 ### 1. Using command line tools directly
 For example, from [this answer](http://stackoverflow.com/a/36270543/403310).
 ```R
-fread("grep -v TRIAL sum_data.txt")`
+fread("grep -v TRIAL sum_data.txt")
          V1   V2 V3      V4      V5      V6      V7      V8      V9     V10     V11     V12    V13     V14    V15          V16       V17
      1:   2  0.1  0 -0.0047 -0.0168 -0.9938 -0.0087 -0.0105 -0.9709  0.0035  0.0079 -0.9754 0.0081  0.0023 0.9997 -1.35324e-10 0.0278754
      2:   2  0.2  0 -0.0121  0.0002 -0.9898 -0.0364 -0.0027 -0.9925 -0.0242 -0.0050 -0.9929 0.0029 -0.0023 0.9998 -1.33521e-10 0.0425567
