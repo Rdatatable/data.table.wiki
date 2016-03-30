@@ -3,8 +3,6 @@
 
 2016.05.16 Parallel and distributed big joins in H2O, Matt Dowle, Data by the Bay [[agenda](http://databythebay2016.sched.org/)]
 
-2016.04.08 Topic TBC, Matt Dowle, New York R Conference [[agenda](http://www.rstats.nyc/)]
-
 ---
 
 *2016.02* Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]
