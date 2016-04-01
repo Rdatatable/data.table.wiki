@@ -37,14 +37,13 @@ The manual page `?fread` contains :
 > The first 5 rows, middle 5 rows and last 5 rows are then read to determine column types. The lowest type for each column is chosen from the ordered list integer, integer64, double, character. This enables fread to allocate exactly the right number of rows, with columns of the right type, up front once. The file may of course still contain data of a different type in rows other than first, middle and last 5. In that case, the column types are bumped mid read and the data read on previous rows is coerced. Setting verbose=TRUE reports the line and field number of each mid read type bump, and how long this type bumping took (if any).
 
 ### 4. Reading SQL insert scripts
-There is no built-in feature for reading SQL insert scripts, but it can be easily handled with command line pre-processing.  
-Having SQL insert script `insert_script.sql`:
+There is no built-in feature for reading SQL insert scripts but they are easily handled with command line pre-processing. For example, given SQL insert script `insert_script.sql`:
 ```sql
 INSERT INTO tbl VALUES (1, 'asd', 923123123, 'zx');
 INSERT INTO tbl VALUES (1, NULL, 923123123, 'zxz');
 INSERT INTO tbl VALUES (3, 'asd3', 923123123, NULL);
 ```
-You can fread it using following command:
+you can `fread` it using the following command (from [this question](http://stackoverflow.com/questions/32026398/transform-sql-insert-script-into-csv-format)):
 ```r
 fread('awk -F\' *[(),]+ *\' -v OFS=, \'{for (i=2;i<NF;i++) printf "%s%s", ($i=="NULL"?"":$i), (i<(NF-1)?OFS:ORS)}\' insert_script.sql')
 #    V1     V2        V3    V4
@@ -52,3 +51,12 @@ fread('awk -F\' *[(),]+ *\' -v OFS=, \'{for (i=2;i<NF;i++) printf "%s%s", ($i=="
 # 2:  1        923123123 'zxz'
 # 3:  3 'asd3' 923123123      
 ```
+
+### 5. `integer64` support
+`fread` automatically detects large integers (> 2^31) and reads them as type `integer64` from the `bit64` package. This retains full precision by storing the integers as true and accurate integers. This default behaviour can be overridden on a per-column basis using the `colClasses` argument, for all columns in the call to `fread` using its `integer64` argument, or _always_ by setting `options(datatable.integer64="double")` or `options(datatable.integer64="character")`.
+
+The manual page `?fread` contains:
+> `integer64`  "integer64" (default) reads columns detected as containing integers larger than 2^31 as type bit64::integer64. Alternatively, "double"|"numeric" reads as base::read.csv does; i.e., possibly with loss of precision and if so silently. Or, "character".
+
+To know that the default can be changed globally (e.g. in your personal .Rprofile file), you can look at the `Usage` section of `?fread` which contains the default arguments : 
+> `integer64=getOption("datatable.integer64")        # default: "integer64"`
