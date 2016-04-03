@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2016.04](http://datascienceplus.com/working-with-databases-in-r/) | Working with databases in R | Fisseha Berhane
 [**2016.03**](http://r-exercises.com/2016/03/21/data-table-exercises-keys-and-subsetting/) | Data table exercises: keys and subsetting | Han de Vries
 [2016.03](http://datascienceplus.com/performing-sql-selects-on-r-data-frames/) | Performing SQL selects on R data frames | Fisseha Berhane
 [2016.02](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/) | Up to code? An algorithm is helping Chicago health officials predict restaurant safety violations (featured on TV at [06:40](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/)). [[Tweet](https://twitter.com/Geneorama/status/699284871211048960)] [[Code](https://github.com/Chicago/food-inspections-evaluation)] | PBS NewsHour
