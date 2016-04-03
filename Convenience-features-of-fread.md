@@ -22,6 +22,7 @@ The manual page `?fread` contains :
 
 On Windows we recommend [Cygwin](https://www.cygwin.com/) (run one .exe to install) which includes the command line tools such as `grep`. In March 2016, Microsoft [announced](http://www.hanselman.com/blog/DevelopersCanRunBashShellAndUsermodeUbuntuLinuxBinariesOnWindows10.aspx) they will include these tools in Windows 10 natively. On Linux and Mac they have always been included in the operating system. You can find many examples and tutorials online about command line tools. We recommend [Data Science at the Command Line](http://shop.oreilly.com/product/0636920032823.do). Some advantages of this approach were highlighted in slides 10-12 [here](http://www.slideshare.net/0xdata/the-joys-of-clean-data-with-matt-dowle/10).
 
+
 ### 2. Automatic separator detection
 Given a tab, comma, pipe, space, colon or semi-colon delimited file, you don't need to find or remember the function name or argument name to use. `fread` is a single command that will look at its input and observe the separator for you.  All you as the user has to do is pass the file name to the function.  The rest is done for you.  Of course, if you do wish to override the separator, or use a very unusual one, you can pass it to the `sep=` parameter.
 
@@ -35,6 +36,7 @@ Currently `fread` reads the top 5, middle 5 and bottom 5 rows. We intend to incr
 
 The manual page `?fread` contains : 
 > The first 5 rows, middle 5 rows and last 5 rows are then read to determine column types. The lowest type for each column is chosen from the ordered list integer, integer64, double, character. This enables fread to allocate exactly the right number of rows, with columns of the right type, up front once. The file may of course still contain data of a different type in rows other than first, middle and last 5. In that case, the column types are bumped mid read and the data read on previous rows is coerced. Setting verbose=TRUE reports the line and field number of each mid read type bump, and how long this type bumping took (if any).
+
 
 ### 4. Reading SQL insert scripts
 There is no built-in feature for reading SQL insert scripts but they are easily handled with command line pre-processing. For example, given SQL insert script `insert_script.sql`:
@@ -52,6 +54,7 @@ fread('awk -F\' *[(),]+ *\' -v OFS=, \'{for (i=2;i<NF;i++) printf "%s%s", ($i=="
 # 3:  3 'asd3' 923123123      
 ```
 
+
 ### 5. `integer64` support
 `fread` automatically detects large integers (> 2^31) and reads them as type `integer64` from the `bit64` package. This retains full precision by storing the integers as true and accurate integers. This default behaviour can be overridden on a per-column basis using the `colClasses` argument, for all columns in the call to `fread` using its `integer64` argument, or _always_ by setting `options(datatable.integer64="double")` or `options(datatable.integer64="character")`.
 
@@ -60,3 +63,14 @@ The manual page `?fread` contains:
 
 To know that the default can be changed globally (e.g. in your personal .Rprofile file), you can look at the `Usage` section of `?fread` which contains the default arguments : 
 > `integer64=getOption("datatable.integer64")        # default: "integer64"`
+
+
+### 6. `drop` columns by name or number, as well as `select`
+
+Rather than read all columns in to R (using up memory) only to use a subset of columns in your analysis, you can use these arguments to tell `fread` to skip over a set of columns.  If you only have a few to discard, it's easier to just `drop` those. Easier because you don't have to type out the columns to keep or think how to write an R expression that correctly results in the columns to keep. `fread` will warn you if you specify a column that isn't present in the file. You use either `select` or `drop` but not both at the same time.
+
+The manual page `?fread` contains:
+
+> `select` Vector of column names or numbers to keep, drop the rest.
+
+> `drop` Vector of column names or numbers to drop, keep the rest.
