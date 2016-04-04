@@ -71,3 +71,9 @@ head(irisDT)
     ## 4:          6.2         2.2          4.5         1.5 versicolor
     ## 5:          4.5         2.3          1.3         0.3     setosa
     ## 6:          5.0         2.3          3.3         1.0 versicolor
+
+
+
+------------------------------------------------------------------------
+
+[Rmd file](https://gist.github.com/stephlocke/dcb5f0dad688b69afb712f7c55824eea)
