@@ -164,9 +164,9 @@ $(document).ready(function () {
 <h2>Introduction</h2>
 <p>In this vignette, we will</p>
 <ul>
-<li><p>discuss <em>secondary indices</em> and provide rationale as to why we need them by citing cases wherer setting keys is not necessarily ideal,</p></li>
-<li><p>perform fast subsetting, once again, but using the new <code>on</code> argument, which <em>automatically</em> sets secondary indices under the hood,</p></li>
-<li><p>and finally look at <em>auto indexing</em> which goes a step further and sets secondary indices automatically as well, but does so on native R syntax for subsetting!</p></li>
+<li><p>discuss <em>secondary indices</em> and provide rationale as to why we need them by citing cases where setting keys is not necessarily ideal,</p></li>
+<li><p>perform fast subsetting, once again, but using the new <code>on</code> argument, which computes secondary indices internally for the task (temporarily), and reuses if one already exists,</p></li>
+<li><p>and finally look at <em>auto indexing</em> which goes a step further and creates secondary indices automatically, but does so on native R syntax for subsetting.</p></li>
 </ul>
 </div>
 <div id="secondary-indices" class="section level2">
@@ -243,9 +243,6 @@ flights[<span class="st">&quot;JFK&quot;</span>] <span class="co"># or flights[.
 <h1></h1>
 <p>Computing the order isn’t the time consuming part, since data.table uses true radix sorting on integer, character and numeric vectors. However reordering the data.table could be time consuming (depending on the number of rows and columns).</p>
 <p>Unless our task involves repeated subsetting on the same column, fast key based subsetting could effectively be nullified by the time to reorder, depending on our data.table dimensions.</p>
-<div id="reordering-the-entire-table-just-to-addupdate-a-column-is-not-ideal" class="section level4">
-<h4>– Reordering the entire table just to add/update a column is not ideal</h4>
-</div>
 <div id="there-can-be-only-one-key-at-the-most" class="section level4">
 <h4>– There can be only one <code>key</code> at the most</h4>
 <p>Now if we would like to repeat the same operation but on <code>dest</code> column instead, for the value “LAX”, then we have to <code>setkey()</code>, <em>again</em>.</p>
@@ -266,7 +263,7 @@ flights[<span class="st">&quot;LAX&quot;</span>]</code></pre></div>
 <div id="on-argument" class="section level4 bs-callout bs-callout-info">
 <h4><code>on</code> argument</h4>
 <ul>
-<li><p>enables subsetting by creating secondary indices on the fly. This eliminates having to do <code>setindex()</code> every time.</p></li>
+<li><p>enables subsetting by computing secondary indices on the fly. This eliminates having to do <code>setindex()</code> every time.</p></li>
 <li><p>allows easy reuse of existing indices by just checking the attributes.</p></li>
 <li><p>allows for a cleaner syntax by having the columns on which the subset is performed as part of the syntax. This makes the code easier to follow when looking at it at a later point.</p>
 <p>Note that <code>on</code> argument can also be used on keyed subsets as well. In fact, we encourage to provide the <code>on</code> argument even when subsetting using keys for better readability.</p></li>
@@ -299,8 +296,8 @@ flights[<span class="st">&quot;LAX&quot;</span>]</code></pre></div>
 <span class="co"># flights[.(&quot;JFK&quot;), on = &quot;origin&quot;] (or) </span>
 <span class="co"># flights[list(&quot;JFK&quot;), on = &quot;origin&quot;]</span></code></pre></div>
 <ul>
-<li><p>This statement performs a fast binary search based subset as well, by creating the index on the fly. However, note that it doesn’t save the index as an attribute automatically. This may change in the future.</p></li>
-<li><p>If we had already added a secondary index, then <code>on</code> would reuse the existing index instead of computing it on the fly. We can see that by using <code>verbose = TRUE</code>:</p>
+<li><p>This statement performs a fast binary search based subset as well, by computing the index on the fly. However, note that it doesn’t save the index as an attribute automatically. This may change in the future.</p></li>
+<li><p>If we had already created a secondary index, using <code>setindex()</code>, then <code>on</code> would reuse it instead of (re)computing it. We can see that by using <code>verbose = TRUE</code>:</p>
 <div class="sourceCode"><pre class="sourceCode r"><code class="sourceCode r"><span class="kw">setindex</span>(flights, origin)
 flights[<span class="st">&quot;JFK&quot;</span>, on =<span class="st"> &quot;origin&quot;</span>, verbose =<span class="st"> </span><span class="ot">TRUE</span>][<span class="dv">1</span>:<span class="dv">5</span>]
 <span class="co"># Looking for existing (secondary) index... found. Reusing index.</span>
@@ -405,7 +402,7 @@ flights[, <span class="kw">sort</span>(<span class="kw">unique</span>(hour))]
 <span class="co"># 5:     5  853</span>
 <span class="co"># 6:     6  798</span></code></pre></div>
 <ul>
-<li>We would have had to set the <code>key</code> back to <code>origin, dest</code> again, if we did not use <code>on</code> which internally uses secondary indices.</li>
+<li>We would have had to set the <code>key</code> back to <code>origin, dest</code> again, if we did not use <code>on</code> which internally builds secondary indices on the fly.</li>
 </ul>
 </div>
 </div>
@@ -446,12 +443,12 @@ flights[, <span class="kw">sort</span>(<span class="kw">unique</span>(hour))]
 <div id="auto-indexing" class="section level2">
 <h2>3. Auto indexing</h2>
 <p>First we looked at how to fast subset using binary search using <em>keys</em>. Then we figured out that we could improve performance even further and have more cleaner syntax by using secondary indices. What could be better than that? The answer is to optimise <em>native R syntax</em> to use secondary indices internally so that we can have the same performance without having to use newer syntax.</p>
-<p>That is what <em>auto indexing</em> does. At the moment, it is only implemented for binary operators <code>==</code> and <code>%in%</code>. And it only works with a single column at the moment as well. An index is automatically created <em>and</em> saved as an attribute. That is, unlike the <code>on</code> argument which creates a <em>temporary</em> index on the fly each time, a secondary index is created here.</p>
+<p>That is what <em>auto indexing</em> does. At the moment, it is only implemented for binary operators <code>==</code> and <code>%in%</code>. And it only works with a single column at the moment as well. An index is automatically created <em>and</em> saved as an attribute. That is, unlike the <code>on</code> argument which computes the index on the fly each time, a secondary index is created here.</p>
 <p>Let’s start by creating a data.table big enough to highlight the advantage.</p>
 <div class="sourceCode"><pre class="sourceCode r"><code class="sourceCode r"><span class="kw">set.seed</span>(1L)
 dt =<span class="st"> </span><span class="kw">data.table</span>(<span class="dt">x =</span> <span class="kw">sample</span>(1e5L, 1e7L, <span class="ot">TRUE</span>), <span class="dt">y =</span> <span class="kw">runif</span>(100L))
 <span class="kw">print</span>(<span class="kw">object.size</span>(dt), <span class="dt">units =</span> <span class="st">&quot;Mb&quot;</span>)
-<span class="co"># 114.4 Mb</span></code></pre></div>
+<span class="co"># [1] NA NA</span></code></pre></div>
 <p>When we use <code>==</code> or <code>%in%</code> on a single column for the first time, a secondary index is created automtically, and it is used to perform the subset.</p>
 <div class="sourceCode"><pre class="sourceCode r"><code class="sourceCode r">## have a look at all the attribute names
 <span class="kw">names</span>(<span class="kw">attributes</span>(dt))
@@ -460,7 +457,7 @@ dt =<span class="st"> </span><span class="kw">data.table</span>(<span class="dt"
 ## run thefirst time
 (t1 &lt;-<span class="st"> </span><span class="kw">system.time</span>(ans &lt;-<span class="st"> </span>dt[x ==<span class="st"> </span>989L]))
 <span class="co">#    user  system elapsed </span>
-<span class="co">#   0.221   0.006   0.228</span>
+<span class="co">#   0.202   0.006   0.210</span>
 <span class="kw">head</span>(ans)
 <span class="co">#      x         y</span>
 <span class="co"># 1: 989 0.5372007</span>
@@ -481,12 +478,12 @@ dt =<span class="st"> </span><span class="kw">data.table</span>(<span class="dt"
 <div class="sourceCode"><pre class="sourceCode r"><code class="sourceCode r">## successive subsets
 (t2 &lt;-<span class="st"> </span><span class="kw">system.time</span>(dt[x ==<span class="st"> </span>989L]))
 <span class="co">#    user  system elapsed </span>
-<span class="co">#   0.000   0.000   0.001</span>
+<span class="co">#   0.001   0.000   0.001</span>
 <span class="kw">system.time</span>(dt[x %in%<span class="st"> </span><span class="dv">1989</span>:<span class="dv">2012</span>])
 <span class="co">#    user  system elapsed </span>
-<span class="co">#   0.001   0.001   0.001</span></code></pre></div>
+<span class="co">#   0.001   0.000   0.001</span></code></pre></div>
 <ul>
-<li><p>Running the first time took 0.228 seconds where as the second time took 0.001 seconds.</p></li>
+<li><p>Running the first time took 0.210 seconds where as the second time took 0.001 seconds.</p></li>
 <li><p>Auto indexing can be disabled by setting the global argument <code>options(datatable.auto.index = FALSE)</code>.</p></li>
 </ul>
 </div>
