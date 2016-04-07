@@ -70,7 +70,7 @@ To know that the default can be changed globally (e.g. in your personal .Rprofil
 > `integer64=getOption("datatable.integer64")        # default: "integer64"`
 
 
-### 6. `drop` columns by name or number, as well as `select`
+### 6. `drop` columns by name or number, as well as `select` by name or number
 
 Rather than read all columns in to R (using up memory) only to use a subset of columns in your analysis, you can use these arguments to tell `fread` to skip over a set of columns.  If you only have a few to discard, it's easier to just `drop` those. Easier because you don't have to type out the columns to keep or think how to write an R expression that correctly results in the columns to keep. `fread` will warn you if you specify a column that isn't present in the file. You use either `select` or `drop` but not both at the same time.
 
