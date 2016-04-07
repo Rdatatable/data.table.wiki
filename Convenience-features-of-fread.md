@@ -1,5 +1,5 @@
 
-The `fread` function in the `data.table` R package is not just for speed on large files.  Here we highlight its convenience features for small data.
+The `fread` function in the `data.table` R package is _not_ just for speed on large files.  Here we highlight its convenience features for _small_ data.
 
 ### 1. Using command line tools directly
 For example, from [this answer](http://stackoverflow.com/a/36270543/403310) : 
