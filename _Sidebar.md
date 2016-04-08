@@ -3,7 +3,6 @@
 **[[Support]]**<br>
 **[[Getting started]]**<br>
 **[?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)**<br>
-**[[FAQ]]**<br>
 **[[Articles]]**<br>
 **[[Presentations]]**<br>
 **[[Benchmarks : Grouping]]**<br>
