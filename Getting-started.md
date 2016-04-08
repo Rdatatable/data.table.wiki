@@ -1,6 +1,6 @@
 ### HTML vignettes (NEW)
 
-1. [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html)  
+1. [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro.html)  
 2. [Reference semantics](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reference-semantics.html)  
 3. [Keys and fast binary search based subsets](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-keys-fast-subset.html)  
 4. [Secondary indices and auto indexing](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-secondary-indices-and-auto-indexing.html)  
@@ -21,7 +21,7 @@ Read [[Support]] wiki on how to properly ask questions and additional informatio
 
 ### Notices/discussion
 
-* [Use *watch* on github repo](https://github.com/Rdatatable/data.table)
+* [Use **watch** on github repo](https://github.com/Rdatatable/data.table)
 * [Nabble](http://r.789695.n4.nabble.com/datatable-help-f2315188.html)
 * [Gmane](http://dir.gmane.org/gmane.comp.lang.r.datatable)
 * [HTML Archive](http://lists.r-forge.r-project.org/pipermail/datatable-help)
