@@ -13,14 +13,19 @@ fread("grep -v TRIAL sum_data.txt")
 ```
 > The `-v` makes `grep` return all lines except lines containing the string TRIAL. Given the number of high quality engineers that have looked at the command tool grep over the years, it is most likely that it is as fast as you can get, as well as being correct, convenient, well documented online, easy to learn and search for solutions for specific tasks. If you need to do more complicated string filters (e.g. strings at the beginning or the end of the lines, etc) then `grep` syntax is very powerful. Learning its syntax is a _transferable_ skill to other languages and environments.
 
-Here's another example, from [this answer](http://stackoverflow.com/a/35645433/403310) : 
+Another example, from [this answer](http://stackoverflow.com/a/35645433/403310) : 
 ```R
 fread('unzip -cq mtcars.csv.zip')
 #                      V1  mpg cyl  disp  hp drat    wt  qsec vs am gear carb
 #  1:           Mazda RX4 21.0   6 160.0 110 3.90 2.620 16.46  0  1    4    4
 #  2:       Mazda RX4 Wag 21.0   6 160.0 110 3.90 2.875 17.02  0  1    4    4
 #  ...
-``` 
+```
+
+An example using chained commands from [this answer](http://stackoverflow.com/a/35786076/403310) and [tweet](https://twitter.com/SolomonMg/status/708659806161281029) : 
+```R
+fread('cat *dat.gz | gunzip | grep -v "^Day"')
+```
 
 The manual page `?fread` contains : 
 > `input`  ..., a shell command that preprocesses the file (e.g. fread("grep blah filename")), ... 
