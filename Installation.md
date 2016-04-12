@@ -27,6 +27,8 @@ If you install the latest version from GitHub and start using a new feature, you
 
 **Why we recommend `install.packages` above rather than `devtools`**
 
-This way you fetch the last version pushed to master which also passed full tests on a clean instance. This protects you from pulling master if it happens to be in a broken state. `devtools` always pulls master even if a recent push is failing tests. To do that for some reason (e.g. if we've just pushed a fix and you can't wait 15 mins for tests to complete, or if [Travis checks](https://travis-ci.org/Rdatatable/data.table) themselves are not running):<br>
+1. This way you fetch the last version pushed to master which also passed full tests on a clean instance. This protects you from pulling master if it happens to be in a broken state. `devtools` always pulls master even if a recent push is failing tests. To do that for some reason (e.g. if we've just pushed a fix and you can't wait 15 mins for tests to complete, or if [Travis checks](https://travis-ci.org/Rdatatable/data.table) themselves are not running):<br>
  `library(devtools); install_github("Rdatatable/data.table", build_vignettes=FALSE)`
+
+2. As from devtools v1.10.0 (Feb 2016), `install_github()` checks the version number and doesn't update if the version number in master hasn't been bumped (i.e. similar to `update.packages()`). However, we only update the version number on release to CRAN. Therefore with `install.packages()`, you know for sure that it is fetching and installing the latest passing version from dev.
 
