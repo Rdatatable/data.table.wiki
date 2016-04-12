@@ -11,7 +11,8 @@ update.packages()                     # keep up to date
 **Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html).
 ```R
 # Install development version of data.table
-install.packages("data.table", repos = "https://Rdatatable.github.io/data.table", type = "source")
+install.packages("data.table", type = "source",
+    repos = "https://Rdatatable.github.io/data.table")
 
 # Revert back to CRAN version
 remove.packages("data.table")         # First remove the current version
