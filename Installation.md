@@ -20,7 +20,7 @@ install.packages("data.table", type = "source",
 
 # Revert back to CRAN version
 remove.packages("data.table")         # First remove the current version
-install.packages("data.table")        # Then install the CRAN version
+install.packages("data.table")        # Then reinstall the CRAN version
 ```
 
 If you install the latest version from GitHub and start using a new feature, you may have to keep up with updates to ensure that subsequent changes (if any) don't break your code, since it's a development version. When we release to CRAN we are saying that we are happy with the changes and (in general) you can rely on them being there in future. However, if you hit a problem that the development version fixes then it is usually safe to simply upgrade to it. If it doesn't work out, you can very easily revert back to the CRAN version by removing the package and reinstalling (see commands above).
