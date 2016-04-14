@@ -9,7 +9,7 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
 * fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; e.g. GenomicRanges
 * fast add/modify/delete of columns **by reference** by group using no copies at all
-* cells may themselves contain vectors/objects/functions; i.e. **columns of type list**
+* group summary results may be many rows (e.g. **first and last row by group**) and each cell value may itself be a vector/object/function (e.g. **unique ids by group as a list column of varying length vectors** - this is pretty printed with commas)
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
 * a fast **primary ordered index**; e.g. `setkey(DT,col1,col2)`
 * **automatic secondary indexing**; e.g. `DT[col==val,]` and `DT[col %in% vals,]`
