@@ -1,3 +1,9 @@
+[![CRAN](http://www.r-pkg.org/badges/version/data.table)](http://cran.r-project.org/package=data.table)
+[![devel](https://img.shields.io/badge/devel-1.9.7-brightgreen.svg)](https://github.com/Rdatatable/data.table/)
+[![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [![codecov.io](http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master)](http://codecov.io/github/Rdatatable/data.table?branch=master)
+[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true
+)](https://ci.appveyor.com/project/Rdatatable/data-table)
+
 The R `data.table` package provides an enhanced version of `data.frame` including:
 * fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
 * fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
@@ -19,7 +25,8 @@ It has a **natural syntax**:<br>
 These queries can be **chained** together just by adding another one on the end:<br>
 `DT[...][...]`.<br>See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library).
 
-NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.
+NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.<br>
+Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
 
 As of 11 Mar 2016, data.table continues to be the 2nd largest tag about an R package and the 7th [most starred](http://www.r-pkg.org/starred) R package on GitHub. It has over 180 CRAN and Bioconductor packages depending on or importing it.<br>
 [![](/Rdatatable/data.table/wiki/pictures/DTtag.png)](http://stackoverflow.com/questions/tagged/data.table)
