@@ -1,8 +1,8 @@
 [![CRAN](http://www.r-pkg.org/badges/version/data.table)](http://cran.r-project.org/package=data.table)
-[![devel](https://img.shields.io/badge/devel-1.9.7-brightgreen.svg)](https://github.com/Rdatatable/data.table/blob/master/NEWS.md)
-[![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [![codecov.io](http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master)](http://codecov.io/github/Rdatatable/data.table?branch=master)
-[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true
-)](https://ci.appveyor.com/project/Rdatatable/data-table)
+[![codecov.io](http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master)](http://codecov.io/github/Rdatatable/data.table?branch=master)
+&nbsp;[**NEWS**](https://github.com/Rdatatable/data.table/blob/master/NEWS.md): [![devel](https://img.shields.io/badge/devel-1.9.7-brightgreen.svg)](https://github.com/Rdatatable/data.table/blob/master/NEWS.md)
+&nbsp;Linux/Mac: [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table)
+&nbsp;Windows: [![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true)](https://ci.appveyor.com/project/Rdatatable/data-table)
 
 The R `data.table` package provides an enhanced version of `data.frame` including:
 * fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
