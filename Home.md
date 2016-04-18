@@ -5,7 +5,7 @@
 &nbsp;Linux/Mac: [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table)
 &nbsp;Windows: [![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true)](https://ci.appveyor.com/project/Rdatatable/data-table)
 
-The R `data.table` package provides an enhanced version of `data.frame` including:
+The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
 * fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
 * fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
 * fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; e.g. GenomicRanges
@@ -19,7 +19,8 @@ The R `data.table` package provides an enhanced version of `data.frame` includin
 * automatic row numbers built in and exposed via symbol **`.I`**
 * convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
-* has no dependencies at all other than base R itself, for simpler production/maintenance
+* has **no dependencies** at all other than base R itself, for simpler production/maintenance
+* the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release to CRAN will bump dependency up to 4 year old R 2.15.0
 
 It has a **natural syntax**:<br>
 `DT[where, select|update|do, by]`<br>
