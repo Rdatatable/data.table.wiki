@@ -19,7 +19,7 @@ The R `data.table` package provides an **in-memory columnar** structure just lik
 * automatic row numbers built in and exposed via symbol **`.I`**
 * convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
-* has **no dependencies** at all other than base R itself, for simpler production/maintenance
+* has **[no dependencies](https://en.wikipedia.org/wiki/Dependency_hell)** at all other than base R itself, for simpler production/maintenance
 * the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release to CRAN will bump dependency up to 4 year old R 2.15.0
 
 It has a **natural syntax**:<br>
