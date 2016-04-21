@@ -11,6 +11,7 @@
 **[User reviews](http://crantastic.org/packages/data-table)**<br>
 **[[Tips and Tricks]]**<br>
 **[[Do's and Don'ts]]**<br>
+![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**#rdatatable**](https://twitter.com/hashtag/rdatatable)<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@MattDowle**](https://twitter.com/MattDowle)<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@arun_sriniv**](https://twitter.com/arun_sriniv)<br>
 
