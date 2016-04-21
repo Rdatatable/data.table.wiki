@@ -11,7 +11,8 @@
 **[User reviews](http://crantastic.org/packages/data-table)**<br>
 **[[Tips and Tricks]]**<br>
 **[[Do's and Don'ts]]**<br>
-**[Contacts](https://github.com/Rdatatable/data.table/graphs/contributors)**
+![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@MattDowle**](https://twitter.com/MattDowle)<br>
+![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@arun_sriniv**](https://twitter.com/arun_sriniv)<br>
 
 <a href="https://www.datacamp.com/courses/data-analysis-the-data-table-way?referrer=GitHubWiki"><img src="/Rdatatable/data.table/wiki/icons/DataCamp.png"></a>
 <a href="http://h2o.ai/product/"><img src="/Rdatatable/data.table/wiki/icons/H2O.png"></a>
