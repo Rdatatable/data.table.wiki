@@ -17,6 +17,7 @@ update.packages()                     # keep up to date
 **OpenMP enabled compiler for Mac:** Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not. Please install [homebrew](http://brew.sh/) if you have not already, and install `clang-omp` as follows:
 
 ```bash
+xcode-select --install
 brew update && brew install clang-omp
 ```
 Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
