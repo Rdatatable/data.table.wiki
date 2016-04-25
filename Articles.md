@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[**2016.04**](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/) | Fast csv writing for R | Matt Dowle
 [2016.04](http://md.ekstrandom.net/blog/2016/04/using-r/)|I'll Keep Using R|Michael Ekstrand
 [**2016.04**](http://www.win-vector.com/blog/2016/04/data-table-objects-should-not-be-considered-data-frame-instances-in-r/)|data.table objects should not be considered data.frame instances in R [retracted]|John Mount
 [**2016.04**](http://itsalocke.com/r-quick-tip-collapse-a-lists-of-data-frames-with-data-table/)|Collapsing lists of data.frames with data.table| Steph Locke
