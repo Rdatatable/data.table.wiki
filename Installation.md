@@ -25,6 +25,9 @@ Following that add these two lines to `~/.R/Makevars` using your favourite text 
 CC=clang-omp -fopenmp
 CXX=clang-omp++ -fopenmp
 ```
+Save and close the file. Then you should be all set on Mac.
+
+**Install data.table development version:**
 
 ```R
 # Install development version of data.table
