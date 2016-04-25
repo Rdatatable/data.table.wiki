@@ -12,7 +12,20 @@ update.packages()                     # keep up to date
 ---
 
 **v1.9.7 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
-**Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html).
+**Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html). 
+
+**OpenMP enabled compiler for Mac:** Mac users will also additionally need **OpenMP** enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not. Please install [homebrew](http://brew.sh/) if you have not already, and install `clang-omp` as follows:
+
+```bash
+brew update && brew install clang-omp
+```
+Following that add these two lines to `~/.R/Makevars` using your favourite text editor.
+
+```bash
+CC=clang-omp -fopenmp
+CXX=clang-omp++ -fopenmp
+```
+
 ```R
 # Install development version of data.table
 install.packages("data.table", type = "source",
@@ -31,4 +44,3 @@ If you install the latest version from GitHub and start using a new feature, you
  `library(devtools)`<br>`install_github("Rdatatable/data.table", build_vignettes=FALSE)`
 
 2. As from devtools v1.10.0 (Feb 2016), `install_github()` checks the version number and doesn't update if the version number in master hasn't been bumped; i.e., similar to `update.packages()`. However, we only update the version number on release to CRAN. Therefore with `install.packages()`, you know for sure that it is fetching and installing the latest passing version from dev.
-
