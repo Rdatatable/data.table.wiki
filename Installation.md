@@ -19,7 +19,7 @@ update.packages()                     # keep up to date
 ```bash
 brew update && brew install clang-omp
 ```
-Following that add these two lines to `~/.R/Makevars` using your favourite text editor.
+Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
 
 ```bash
 CC=clang-omp -fopenmp
