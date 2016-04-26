@@ -33,7 +33,7 @@ ONLY contact a project member directly (e.g. using email or twitter) if and only
 2. If you don't know how to do something then : 
     * Again, _search_ the [data.table tag](http://stackoverflow.com/questions/tagged/r+data.table) on Stack Overflow using English. [add screenshot]
     * Type `?data.table` and look at all the arguments. Do you know them all; e.g. `with`, `which` and others? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] tag and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not [data.table]) for the data.table _string_ and the argument name. [Add screenshot]
-    * Have a look at the **[data.table FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf)**. Read all the FAQs anyway, even if you don't have those questions.  The FAQ is considered documentation (i.e. required reading) just structured in a FAQ style.
+    * Have a look at the **[data.table FAQ](https://github.com/Rdatatable/data.table/wiki/vignettes/datatable-faq.pdf)**. [THIS LINK OPENS THE WIKI EDITOR FOR ME] Read all the FAQs anyway, even if you don't have those questions.  The FAQ is considered documentation (i.e. required reading) just structured in a FAQ style.
 
 3. Read and _search_ the **[README.md](https://github.com/Rdatatable/data.table/blob/master/README.md)**.  Is there a bug fix or a new feature related to your issue?  Probably we were aware of the issue or someone else reported it and we have already fixed the issue in the current development version.  
 
