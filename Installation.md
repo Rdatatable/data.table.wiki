@@ -1,4 +1,4 @@
-**v1.9.6 on CRAN 19 Sep 2015** ` `[Check status](http://cran.r-project.org/web/packages/data.table/index.html)
+## **v1.9.6 on CRAN 19 Sep 2015** ` `[Check status](http://cran.r-project.org/web/packages/data.table/index.html)
 ```R
 install.packages("data.table")        # install it
 library(data.table)                   # load it
@@ -11,24 +11,10 @@ update.packages()                     # keep up to date
 ---
 ---
 
-**v1.9.7 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table)<br>
-**Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html). 
+## **v1.9.7 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table/blob/master/NEWS.md)<br>
+**Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html), see [OpenMP below](#openmp-enabled-compiler-for-mac). 
 
-**OpenMP enabled compiler for Mac:** Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not. Please install [homebrew](http://brew.sh/) if you have not already, and install `clang-omp` as follows:
-
-```bash
-xcode-select --install
-brew update && brew install clang-omp
-```
-Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
-
-```bash
-CC=clang-omp -fopenmp
-CXX=clang-omp++ -fopenmp
-```
-Save and close the file. Then you should be all set on Mac.
-
-**Install data.table development version:**
+### **Install data.table development version**
 
 ```R
 # Install development version of data.table
@@ -42,7 +28,22 @@ install.packages("data.table")        # Then reinstall the CRAN version
 
 If you install the latest version from GitHub and start using a new feature, you may have to keep up with updates to ensure that subsequent changes (if any) don't break your code, since it's a development version. When we release to CRAN we are saying that we are happy with the changes and (in general) you can rely on them being there in future. However, if you hit a problem that the development version fixes then it is usually safe to simply upgrade to it. If it doesn't work out, you can very easily revert back to the CRAN version by removing the package and reinstalling (see commands above).
 
-**Why we recommend `install.packages` above rather than `devtools::install_github`**
+### **OpenMP enabled compiler for Mac**
+Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not. Please install [homebrew](http://brew.sh/) if you have not already, and install `clang-omp` as follows:
+
+```bash
+xcode-select --install
+brew update && brew install clang-omp
+```
+Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
+
+```bash
+CC=clang-omp -fopenmp
+CXX=clang-omp++ -fopenmp
+```
+Save and close the file. Then you should be all set on Mac.
+
+#### **Why we recommend `install.packages` above rather than `devtools::install_github`**
 
 1. This way you fetch the last version pushed to master which also passed full tests on a clean instance. This protects you from pulling master if it happens to be in a broken state. `devtools` always pulls master even if a recent push is failing tests. To do that for some reason (e.g. if we've just pushed a fix and you can't wait 15 mins for tests to complete, or if [Travis checks](https://travis-ci.org/Rdatatable/data.table) themselves are not running):<br>
  `library(devtools)`<br>`install_github("Rdatatable/data.table", build_vignettes=FALSE)`
