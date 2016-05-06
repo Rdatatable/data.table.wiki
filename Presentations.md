@@ -3,9 +3,12 @@
 
 16th May: Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)
 
-3rd May: Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour, Chicago](http://open.h2o.ai/chicago.html)
-
 ---
+
+*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour, Chicago](http://open.h2o.ai/chicago.html)<br>
+![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_1.jpg)
+![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_2.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_3.png)](http://library.fora.tv/2016/05/03/big_joins_scalable_data_munging_and_datatable)
 
 *2016.02* Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]
 
