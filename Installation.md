@@ -39,7 +39,7 @@ xcode-select --install
 
 If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first.
 
-Then, please install [homebrew](http://brew.sh/) if you have not already. Then install `clang-omp` as follows:
+Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install `clang-omp` with:
 
 ```bash
 brew update && brew install clang-omp
