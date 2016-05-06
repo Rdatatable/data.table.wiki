@@ -2,7 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
-[**2016.06**](http://www.analyticsvidhya.com/blog/2016/05/data-table-data-frame-work-large-data-sets/) | data.table() vs data.frame() – Learn to work on large data sets in R | Manish Saraswat
+[**2016.05**](http://www.analyticsvidhya.com/blog/2016/05/data-table-data-frame-work-large-data-sets/) | data.table() vs data.frame() – Learn to work on large data sets in R | Manish Saraswat
 [2016.04](http://wesmckinney.com/blog/feather-its-the-metadata/) | Feather: it's about metadata | Wes McKinney
 [**2016.04**](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/) | Fast csv writing for R | Matt Dowle
 [2016.04](http://md.ekstrandom.net/blog/2016/04/using-r/) | I'll Keep Using R | Michael Ekstrand
