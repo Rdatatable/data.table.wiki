@@ -2,11 +2,12 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[**2016.06**](http://www.analyticsvidhya.com/blog/2016/05/data-table-data-frame-work-large-data-sets/) | data.table() vs data.frame() – Learn to work on large data sets in R | Manish Saraswat
 [2016.04](http://wesmckinney.com/blog/feather-its-the-metadata/) | Feather: it's about metadata | Wes McKinney
 [**2016.04**](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/) | Fast csv writing for R | Matt Dowle
-[2016.04](http://md.ekstrandom.net/blog/2016/04/using-r/)|I'll Keep Using R|Michael Ekstrand
-[**2016.04**](http://www.win-vector.com/blog/2016/04/data-table-objects-should-not-be-considered-data-frame-instances-in-r/)|data.table objects should not be considered data.frame instances in R [retracted]|John Mount
-[**2016.04**](http://itsalocke.com/r-quick-tip-collapse-a-lists-of-data-frames-with-data-table/)|Collapsing lists of data.frames with data.table| Steph Locke
+[2016.04](http://md.ekstrandom.net/blog/2016/04/using-r/) | I'll Keep Using R | Michael Ekstrand
+[**2016.04**](http://www.win-vector.com/blog/2016/04/data-table-objects-should-not-be-considered-data-frame-instances-in-r/) | data.table objects should not be considered data.frame instances in R [retracted] | John Mount
+[**2016.04**](http://itsalocke.com/r-quick-tip-collapse-a-lists-of-data-frames-with-data-table/) | Collapsing lists of data.frames with data.table | Steph Locke
 [2016.04](http://datascienceplus.com/working-with-databases-in-r/) | Working with databases in R | Fisseha Berhane
 [**2016.03**](http://r-exercises.com/2016/03/21/data-table-exercises-keys-and-subsetting/) | Data table exercises: keys and subsetting | Han de Vries
 [2016.03](http://datascienceplus.com/performing-sql-selects-on-r-data-frames/) | Performing SQL selects on R data frames | Fisseha Berhane
