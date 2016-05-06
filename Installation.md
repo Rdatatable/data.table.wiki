@@ -29,7 +29,7 @@ install.packages("data.table")        # Then reinstall the CRAN version
 If you install the latest version from GitHub and start using a new feature, you may have to keep up with updates to ensure that subsequent changes (if any) don't break your code, since it's a development version. When we release to CRAN we are saying that we are happy with the changes and (in general) you can rely on them being there in future. However, if you hit a problem that the development version fixes then it is usually safe to simply upgrade to it. If it doesn't work out, you can very easily revert back to the CRAN version by removing the package and reinstalling (see commands above).
 
 ### **OpenMP enabled compiler for Mac**
-Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not. Please install [homebrew](http://brew.sh/) if you have not already, and install `clang-omp` as follows:
+Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not. Please install [homebrew](http://brew.sh/) if you have not already.
 
 First, ensure that you have command line tools installed. **Do NOT skip** this step. It is essential. See https://github.com/Rdatatable/data.table/issues/1692.
 
