@@ -10,7 +10,9 @@
 ![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_2.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_3.png)](http://library.fora.tv/2016/05/03/big_joins_scalable_data_munging_and_datatable)
 
-*2016.02* Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]
+*2016.02* Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]<br>
+![](/Rdatatable/data.table/wiki/pictures/BARUG_201602.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/BARUG_201602_SlideImage.png)](talks/BARUG_201602_BigJoin.pdf)
 
 *2016.01* Invited lecture by Matt Dowle at [Stat290 Paradigms for Computing with Data](http://statweb.stanford.edu/~naras/stat290/Stat290_Website/Stat_290.html), Stanford
 
