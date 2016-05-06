@@ -10,7 +10,10 @@
 ![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_2.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_3.png)](http://library.fora.tv/2016/05/03/big_joins_scalable_data_munging_and_datatable)
 
-*2016.02* Parallel and Distributed Joining, Matt Dowle, Bay Area R User Group [[agenda](http://www.meetup.com/R-Users/events/227593159/)]<br>
+*2016.05* : R Lecture #3: data.table, [Peter Hurford](https://twitter.com/peterhurford/status/728340397253120004)<br>
+[![](/Rdatatable/data.table/wiki/pictures/PeterHurfordLecture3.png)](https://www.youtube.com/watch?v=Yuj0DABRXN8)
+
+*2016.02* Parallel and Distributed Joining, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/227593159/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/BARUG_201602.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/BARUG_201602_SlideImage.png)](talks/BARUG_201602_BigJoin.pdf)
 
