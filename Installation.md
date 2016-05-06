@@ -31,7 +31,7 @@ If you install the latest version from GitHub and start using a new feature, you
 ### **OpenMP enabled compiler for Mac**
 Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not.
 
-First, ensure that you have command line tools installed. **Do NOT skip** this step. It is essential. See https://github.com/Rdatatable/data.table/issues/1692.
+First, ensure that you have command line tools installed. **Do NOT skip** this step. It is essential. See https://github.com/Rdatatable/data.table/issues/1692. From the terminal, type:
 
 ```bash
 xcode-select --install
@@ -39,7 +39,7 @@ xcode-select --install
 
 If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first.
 
-Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install `clang-omp` with:
+Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install `clang-omp` from the terminal by typing:
 
 ```bash
 brew update && brew install clang-omp
