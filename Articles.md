@@ -26,7 +26,7 @@ Date | Title | Author
 [**2015.10**](http://www.markhneedham.com/blog/2015/10/02/r-data-table-finding-the-maximum-row/) | R: data.table – Finding the maximum row | Mark Needham
 [2015.09](http://www.markhneedham.com/blog/2015/09/25/r-querying-a-20-million-line-csv-file-data-table-vs-data-frame/) | Querying a 20 million line CSV file – data.table vs data frame | Mark Needham
 [**2015.09**](https://rpubs.com/carbonmetrics/datatable_ihub) | Data ergonomics with data.table, iHub Nairobi, with [supporting materials](http://rpubs.com/carbonmetrics/datatable) | Henk Harmsen
-[2015.09](https://www.youtube.com/watch?v=F-7in6Lzdqw) | R Stories from the Trenches [[Video](https://www.youtube.com/watch?v=F-7in6Lzdqw)] [[Slides](https://speakerdeck.com/szilard/r-stories-from-the-trenches-budapest-r-meetup-aug-2015?slide=59)] | Pafka Szilard
+[2015.09](https://www.youtube.com/watch?v=F-7in6Lzdqw) | R Stories from the Trenches [[Video](https://www.youtube.com/watch?v=F-7in6Lzdqw)] [[Slides](https://speakerdeck.com/szilard/r-stories-from-the-trenches-budapest-r-meetup-aug-2015?slide=59)] | Szilard Pafka
 [**2015.09**](http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/) | Advanced Tips and Tricks with data.table | Andrew Brooks
 [2015.08](https://github.com/stephlocke/Rtraining/blob/master/inst/handouts/fundamentals/tablewrangling.Rmd) | data.table cookbook | Steph Locke
 [2015.06](http://jangorecki.github.io/blog/2015-06-03/dtq.html) | Auditing data transformation | Jan Gorecki
@@ -43,6 +43,7 @@ Date | Title | Author
 [2015.01](http://www.gettinggeneticsdone.com/2015/01/microbenchmark-package-r-compare-runtime-r-expressions.html) | Using the microbenchmark package to compare the execution time of R expressions | Stephen Turner
 [2015.01](http://randyzwitch.com/sessionizing-log-data-using-data-table-follow-2/) | Sessionizing Log Data Using data.table | Randy Zwitch
 [2015.01](http://www.r-bloggers.com/r-in-business-intelligence/) | R in Business Intelligence | Jan Gorecki
+[2014.12](http://datascience.la/dplyr-and-a-very-basic-benchmark/) | dplyr and a very basic benchmark | Szilard Pafka
 [**2014.12**](https://rstudio-pubs-static.s3.amazonaws.com/52230_5ae0d25125b544caab32f75f0360e775.html) | JOINing data in R using data.table | Ronald Stalder
 [2014.12](http://www.information-management.com/blogs/Tips-Data-Science-10026374-1.html) | Cheat Sheets for Data Science | Steve Miller
 [2014.11](http://blog.revolutionanalytics.com/2014/11/partying-r-style.html) | Partying R Style with Sqor Sports, R on Azure, and data.table | Joseph Rickert
