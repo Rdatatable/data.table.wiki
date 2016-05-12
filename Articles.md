@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2016.05](http://www.analyticsvidhya.com/blog/2016/05/h2o-data-table-build-models-large-data-sets) | Use H2O and data.table to build models on large data sets in R | Manish Saraswat
 [2016.05](http://blog.h2o.ai/2016/05/red-herring-bites/) | Red herring bites | Matt Dowle
 [**2016.05**](http://www.analyticsvidhya.com/blog/2016/05/data-table-data-frame-work-large-data-sets/) | data.table() vs data.frame() – Learn to work on large data sets in R | Manish Saraswat
 [2016.04](http://wesmckinney.com/blog/feather-its-the-metadata/) | Feather: it's about metadata | Wes McKinney
