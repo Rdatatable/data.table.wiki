@@ -19,7 +19,7 @@ update.packages()                     # keep up to date
 ```R
 # Install development version of data.table
 install.packages("data.table", type = "source",
-    repos = "https://Rdatatable.github.io/data.table")
+    repos = "http://Rdatatable.github.io/data.table")
 
 # Revert back to CRAN version
 remove.packages("data.table")         # First remove the current version
