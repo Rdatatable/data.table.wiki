@@ -2,7 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
-[2016.05](http://datascience-enthusiast.com/R/favorite_data_manupilation_packages.html) | My two favorite Packages for Data Manipulation in R | Dr. Fisseha Berhane
+[2016.05](http://datascience-enthusiast.com/R/favorite_data_manupilation_packages.html) | My Two favorite Packages for Data Manipulation in R | Dr. Fisseha Berhane
 [**2016.05**](http://www.analyticsvidhya.com/blog/2016/05/h2o-data-table-build-models-large-data-sets) | Use H2O and data.table to build models on large data sets in R | Manish Saraswat
 [2016.05](http://blog.dominodatalab.com/the-r-data-i-o-shootout/) | The R Data I/O Shootout | Eduardo Ariño de la Rubia
 [2016.05](http://blog.h2o.ai/2016/05/red-herring-bites/) | Red herring bites | Matt Dowle
