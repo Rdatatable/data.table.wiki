@@ -1,9 +1,12 @@
 
 27th Jun: Ninja Moves with data.table 3hr free tutorial, Matt Dowle & Arun Srinivasan, [useR!2016, Stanford](http://user2016.org/#tutorials)
 
-16th May: Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)
-
 ---
+
+16th May: Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
+![](/Rdatatable/data.table/wiki/pictures/DataByBay2.jpg)
+![](/Rdatatable/data.table/wiki/pictures/DataByBay1.jpg)
+![](/Rdatatable/data.table/wiki/pictures/DataByBay3.jpg)
 
 *2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour, Chicago](http://open.h2o.ai/chicago.html)<br>
 ![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_1.jpg)
