@@ -1,9 +1,12 @@
 
 27th Jun: Ninja Moves with data.table 3hr free tutorial, Matt Dowle & Arun Srinivasan, [useR!2016, Stanford](http://user2016.org/#tutorials)
 
-16th May: Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)
-
 ---
+
+*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
+![](/Rdatatable/data.table/wiki/pictures/DataByBay2.jpg)
+![](/Rdatatable/data.table/wiki/pictures/DataByBay1.jpg)
+![](/Rdatatable/data.table/wiki/pictures/DataByBay3.jpg)
 
 *2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour, Chicago](http://open.h2o.ai/chicago.html)<br>
 ![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_1.jpg)
@@ -49,7 +52,7 @@
 [![](/Rdatatable/data.table/wiki/icons/BARUGMay2015_small.png)](http://livestream.com/h2oai/events/4046257)
 
 *2015.04* Making R Go Faster and Bigger, Jared Lander, [New York R Conference](http://www.rstats.nyc/)<br>
-[![](/Rdatatable/data.table/wiki/icons/NYRCApril2015.png)](http://www.youtube.com/watch?v=jsK-tJWA46Q)
+[![](/Rdatatable/data.table/wiki/icons/NYRCApril2015.png)](https://youtu.be/jsK-tJWA46Q?t=518)
 
 *2015.04* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
 [![](/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png)](http://livestream.com/accounts/10932136/events/3958345)
