@@ -52,7 +52,7 @@
 [![](/Rdatatable/data.table/wiki/icons/BARUGMay2015_small.png)](http://livestream.com/h2oai/events/4046257)
 
 *2015.04* Making R Go Faster and Bigger, Jared Lander, [New York R Conference](http://www.rstats.nyc/)<br>
-[![](/Rdatatable/data.table/wiki/icons/NYRCApril2015.png)](https://youtu.be/jsK-tJWA46Q?t=518)
+[![](/Rdatatable/data.table/wiki/pictures/NYRCApril2015.png)](https://youtu.be/jsK-tJWA46Q?t=518)
 
 *2015.04* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
 [![](/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png)](http://livestream.com/accounts/10932136/events/3958345)
