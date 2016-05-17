@@ -3,7 +3,7 @@
 
 ---
 
-16th May: Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
+*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay2.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay3.jpg)
