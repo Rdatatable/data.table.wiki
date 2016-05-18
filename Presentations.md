@@ -9,7 +9,7 @@
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay3.jpg)
 
 *2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour, Chicago](http://open.h2o.ai/chicago.html)<br>
-![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_1.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_1.jpg)](https://www.youtube.com/watch?v=urC2Zd0JXaE)
 ![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_2.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_3.png)](http://library.fora.tv/2016/05/03/big_joins_scalable_data_munging_and_datatable)
 
