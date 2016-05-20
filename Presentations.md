@@ -35,7 +35,7 @@
 [![](/Rdatatable/data.table/wiki/pictures/JoyOfCleanData2015_slides.png)](http://www.slideshare.net/0xdata/the-joys-of-clean-data-with-matt-dowle)
 [![](/Rdatatable/data.table/wiki/pictures/JoyOfCleanData2015_video.png)](https://livestream.com/h2oai/events/4369265)
 
-*2015.07* Fast, flexible and memory efficient data manipulation, Arun Srinivasan, [userR! 2015 Denmark](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4) <br>
+*2015.07* Fast, flexible and memory efficient data manipulation, Arun Srinivasan, [userR! Denmark](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4) <br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2015_Arun.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/useR2015_Arun_slides.png)](talks/ArunSrinivasanUseR2015.pdf)
 
@@ -81,7 +81,7 @@
 
 *2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
 
-*2014.06* data.table : fast and flexible data manipulation, Matt Dowle, [useR! 2014 Los Angeles](http://user2014.stat.ucla.edu/#tutorials) <br>
+*2014.06* data.table : fast and flexible data manipulation, Matt Dowle, [useR! Los Angeles](http://user2014.stat.ucla.edu/#tutorials) <br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2014_1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/useR2014_2.jpg)
 [![](/Rdatatable/data.table/wiki/icons/useR2014_Talk.png)](http://www.youtube.com/watch?v=qLrdYhizEMg?t=36)
