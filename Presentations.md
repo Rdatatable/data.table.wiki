@@ -1,5 +1,5 @@
 
-27th Jun: Ninja Moves with data.table 3hr free tutorial, Matt Dowle & Arun Srinivasan, [useR!2016, Stanford](http://user2016.org/#tutorials)
+27 June 2016: Ninja Moves with data.table 3hr free tutorial, Matt Dowle & Arun Srinivasan, [useR!2016, Stanford](http://user2016.org/#tutorials)
 
 ---
 
