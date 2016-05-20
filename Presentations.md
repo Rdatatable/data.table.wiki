@@ -89,9 +89,9 @@
 *2014.06* data.table : fast and flexible data manipulation, Matt Dowle, [useR! Los Angeles](http://user2014.stat.ucla.edu/#tutorials) <br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2014_1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/useR2014_2.jpg)
-[![](/Rdatatable/data.table/wiki/icons/useR2014_Talk.png)](http://www.youtube.com/watch?v=qLrdYhizEMg?t=36)
-[![](/Rdatatable/data.table/wiki/icons/useR2014_Slides.png)](talks/useR2014_Talk.pdf)
-[![](/Rdatatable/data.table/wiki/icons/useR2014_Tutorial.png)](talks/useR2014_Tutorial.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/useR2014_talk.png)](http://www.youtube.com/watch?v=qLrdYhizEMg?t=36)
+[![](/Rdatatable/data.table/wiki/pictures/useR2014_slides_talk.png)](talks/useR2014_Talk.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/useR2014_slides_tutorial.png)](talks/useR2014_Tutorial.pdf)
 
 *2014.05* [One hour tutorial](talks/RFinance2014_Tutorial.pdf), Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
 
