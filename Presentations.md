@@ -24,7 +24,9 @@
 
 *2016.01* Invited lecture by Matt Dowle at [FNCE3490 Data Science and Business Analytics](https://www.scu.edu/business/graduates/academics/concentrations/data-science-and-business-analytics/), Santa Clara University
 
-*2016.01* data table discussion, Gaurav Chaturedi & Nicholas Ng, Singapore R User Group [[agenda](http://www.meetup.com/R-User-Group-SG/events/227313931)] [[slides](https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015)]
+*2016.01* data table discussion, Gaurav Chaturedi & Nicholas Ng, [Singapore R User Group](http://www.meetup.com/R-User-Group-SG/events/227313931)<br>
+[![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_1.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt.html)
+[![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_2.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt_extra.html)
 
 *2015.09* Blazing fast data load and transform with R's data.table and Pentaho's PDI, [Serban Tanasa](https://www.linkedin.com/in/serbantanasa), Data Wranglers DC [[agenda](http://www.meetup.com/Data-Wranglers-DC/events/219100069/)] [[slides](http://www.slideshare.net/SerbanTanasa/get-up-to-speed-quick-guide-to-datatable-in-r-and-pentaho-pdi)]
 
