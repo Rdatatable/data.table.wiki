@@ -45,6 +45,8 @@
 
 *2015.06* H2O Design and Infrastructure, Matt Dowle, [R Summit Copenhagen](http://info.cbs.dk/rsummit2015/programme) <br>
 ![](/Rdatatable/data.table/wiki/pictures/RSummitCopenhagen2015.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/h2o_explainer.png)](https://www.youtube.com/watch?v=UGW3cT_cZLc)
+[![](/Rdatatable/data.table/wiki/pictures/copenhagen_slides.png)](talks/RSummit_Copenhagen.pdf)
 
 *2015.06* News from data.table 1.9 and H2O, Matt Dowle, [London R](http://www.londonr.org/) <br>
 [![](/Rdatatable/data.table/wiki/pictures/LondonR2015_slides.jpg)](talks/LondonR_201506.pdf)
