@@ -36,13 +36,14 @@
 [![](/Rdatatable/data.table/wiki/pictures/JoyOfCleanData2015_slides.png)](http://www.slideshare.net/0xdata/the-joys-of-clean-data-with-matt-dowle)
 [![](/Rdatatable/data.table/wiki/pictures/JoyOfCleanData2015_video.png)](https://livestream.com/h2oai/events/4369265)
 
-*2015.07* Fast, flexible and memory efficient data manipulation, Arun Srinivasan, [userR! Denmark](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4) <br>
+*2015.07* Fast, flexible and memory efficient data manipulation, Arun Srinivasan, [useR! Denmark](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4) <br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2015_Arun.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/useR2015_Arun_slides.png)](talks/ArunSrinivasanUseR2015.pdf)
 
-*2015.07* Fast, stable and scalable true radix sorting, Matt Dowle, userR! 2015 Aalborg [[agenda](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4)] [[slides](http://user2015.math.aau.dk/presentations/234.pdf)]
+*2015.07* Fast, stable and scalable true radix sorting, Matt Dowle, [useR! Denmark](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4) <br>
+[![](/Rdatatable/data.table/wiki/pictures/useR2015_Matt_slides.png)](talks/useR2015_Matt.pdf)
 
-*2015.06* H2O Design and Infrastructure, Matt Dowle, R Summit 2015 Copenhagen [[agenda](http://info.cbs.dk/rsummit2015/programme)]<br>
+*2015.06* H2O Design and Infrastructure, Matt Dowle, [R Summit Copenhagen](http://info.cbs.dk/rsummit2015/programme) <br>
 ![](/Rdatatable/data.table/wiki/pictures/RSummitCopenhagen2015.jpg)
 
 *2015.06* News from data.table 1.9 and H2O, Matt Dowle, [London R](http://www.londonr.org/) <br>
