@@ -29,7 +29,7 @@
 [![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_1.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt.html)
 [![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_2.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt_extra.html)
 
-*2015.09* Blazing fast load and transform with data.table and Pentaho's PDI, Serban Tanasa, [Data Wranglers DC](http://www.meetup.com/Data-Wranglers-DC/events/219100069/) <br>
+*2015.09* Blazing fast load and transform with data.table and Pentaho's PDI, Serban Tanasa, [Data Wranglers Washington DC](http://www.meetup.com/Data-Wranglers-DC/events/219100069/) <br>
 [![](/Rdatatable/data.table/wiki/pictures/Pentaho_slides.png)](http://www.slideshare.net/SerbanTanasa/get-up-to-speed-quick-guide-to-datatable-in-r-and-pentaho-pdi)
 
 *2015.09* The Joys of Clean Data, Matt Dowle, [Silicon Valley Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/224496198/) <br>
