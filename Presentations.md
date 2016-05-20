@@ -113,6 +113,6 @@
 
 *2010.01* [Data munging with SQL and R](http://files.meetup.com/1406240/Data%20munging%20with%20SQL%20and%20R.pdf), Joshua Reich  
 
-*2009.07* Higher speed time series queries, Matt Dowle, LondonR [[agenda](http://www.londonr.org/Presentations.html)]<br>
+*2009.07* Higher speed time series queries, Matt Dowle, [London R](http://www.londonr.org/) <br>
 [![](/Rdatatable/data.table/wiki/icons/LondonR2009_icon.png)](talks/LondonR_2009.pdf)
 [![](/Rdatatable/data.table/wiki/icons/ClientServer.png)](https://www.youtube.com/watch?v=rvT8XThGA8o)
