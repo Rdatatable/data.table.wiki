@@ -42,8 +42,8 @@
 ![](/Rdatatable/data.table/wiki/pictures/RSummitCopenhagen2015.jpg)
 
 *2015.06* News from data.table 1.9 and H2O, Matt Dowle, London R [[agenda](http://www.londonr.org/Presentations.html)] <br>
-[![](/Rdatatable/data.table/wiki/icons/LondonR2015_icon.jpg)](talks/LondonR_201506.pdf)
-[![](/Rdatatable/data.table/wiki/icons/H2ODemoIcon.png)](https://www.youtube.com/watch?v=bInMSgZhDd4)
+[![](/Rdatatable/data.table/wiki/pictures/LondonR2015_slides.jpg)](talks/LondonR_201506.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/LondonR2015_H2Odemo.png)](https://www.youtube.com/watch?v=bInMSgZhDd4)
 ![](/Rdatatable/data.table/wiki/pictures/LondonR2015.jpg)
 
 *2015.05* Fast automatic indexing with data.table, Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)] <br>
