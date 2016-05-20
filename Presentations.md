@@ -25,6 +25,7 @@
 *2016.01* Invited lecture by Matt Dowle at [FNCE3490 Data Science and Business Analytics](https://www.scu.edu/business/graduates/academics/concentrations/data-science-and-business-analytics/), Santa Clara University
 
 *2016.01* data table discussion, Gaurav Chaturedi & Nicholas Ng, [Singapore R User Group](http://www.meetup.com/R-User-Group-SG/events/227313931)<br>
+[![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_3.png)](https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/raw/master/RUGS%20dplyr%20vs%20data%20table%20Jan%202016.ppt)
 [![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_1.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt.html)
 [![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_2.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt_extra.html)
 
