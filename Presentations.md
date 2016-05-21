@@ -68,8 +68,9 @@
 *2015.04* Making R Go Faster and Bigger, Jared Lander, [New York R Conference](http://www.rstats.nyc/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/NYRCApril2015.png)](https://youtu.be/jsK-tJWA46Q?t=518)
 
-*2015.04* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/), Mountain View  [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[R script](https://github.com/h2oai/h2o-meetups/tree/master/2015_04_09_data.table_indexes)] [[video](http://livestream.com/accounts/10932136/events/3958345)]<br>
-[![](/Rdatatable/data.table/wiki/icons/FastIndexingMeetup.png)](http://livestream.com/accounts/10932136/events/3958345)
+*2015.04* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/) <br>
+[![](/Rdatatable/data.table/wiki/pictures/AutomaticIndexing_slides.png)](talks/AutomaticIndexing.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/AutomaticIndexing_talk.png)](http://livestream.com/h2oai/events/3958345)
 
 *2014.11* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
 
