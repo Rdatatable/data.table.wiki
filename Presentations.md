@@ -61,8 +61,9 @@
 *2015.05* Thinking in data.table, Arun Srinivasan, [RBelgium, Brussels](http://www.meetup.com/RBelgium/events/222463726/) <br>
 [![](/Rdatatable/data.table/wiki/pictures/RBelgium_slides.png)](talks/RBelgium.pdf)
 
-*2015.05* Introduction to data.table, Matt Dowle, Bay Area R User Group, H2O office in Mountain View [[agenda](http://www.meetup.com/R-Users/events/221608963/)] [[slides](https://github.com/h2oai/h2o-meetups/tree/master/2015_05_12_BARUG_data.table_intro)] [[video](http://livestream.com/h2oai/events/4046257)]<br>
-[![](/Rdatatable/data.table/wiki/icons/BARUGMay2015_small.png)](http://livestream.com/h2oai/events/4046257)
+*2015.05* Introduction to data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/221608963/) <br>
+[![](/Rdatatable/data.table/wiki/pictures/BARUG_201505_slides.png)](talks/BARUG_201505.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/BARUG_201505_talk.png)](http://livestream.com/h2oai/events/4046257)
 
 *2015.04* Making R Go Faster and Bigger, Jared Lander, [New York R Conference](http://www.rstats.nyc/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/NYRCApril2015.png)](https://youtu.be/jsK-tJWA46Q?t=518)
