@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[**2016.06**](http://r-norberg.blogspot.fr/2016/06/understanding-datatable-rolling-joins.html) | Understanding data.table Rolling Joins | Robert Norberg
 [2016.05](http://jcarroll.com.au/2016/05/30/seed/) | From a (set.)seed grows a mighty dataset | Jonathan Carroll
 [2016.05](http://blog.revolutionanalytics.com/2016/05/feather-package.html) | Feather: fast, interoperable data import/export for R | David Smith
 [2016.05](http://datascienceplus.com/best-packages-for-data-manipulation-in-r/) | Best packages for data manipulation in R | Fisseha Berhane
