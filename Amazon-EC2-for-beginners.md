@@ -73,7 +73,7 @@ require(devtools)
 
 14. Start another shell, paste in the same `ssh` to connect and type `htop`. Leave this running to monitor RAM and CPU usage on the remote instance.
 
-15. Type `df -h` and observe disk size is not large. However you have 244GB of RAM. Use ram risk by writing and reading to `/dev/shm`, plus that'll be very fast disk access. Even if you use 100GB of ram disk, you'll still have 140GB of RAM. Any results you want to keep, transfer them from the server to your local machine.
+15. Type `df -h` and observe disk size is not large. However you have 244GB of RAM. Use ram disk by writing and reading to `/dev/shm`, plus that'll be very fast disk access. Even if you use 100GB of ram disk, you'll still have 140GB of RAM. Any results you want to keep, transfer them from the server to your local machine.
 
 16. To transfer files to and from the server : 
   ```bash
