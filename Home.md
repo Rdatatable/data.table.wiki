@@ -20,7 +20,7 @@ The R `data.table` package provides an **in-memory columnar** structure just lik
 * convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
 * has **[no dependencies](https://en.wikipedia.org/wiki/Dependency_hell)** at all other than base R itself, for simpler production/maintenance
-* the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release v1.9.8 will bump dependency up from 4.5 year old R 2.14.0 to 4 year old R 2.15.0
+* the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release v1.9.8 will bump dependency up from 4.5 year old R 2.14.0 to 3 year old R 3.0.0.
 
 It has a **natural syntax**:<br>
 `DT[where, select|update|do, by]`<br>
