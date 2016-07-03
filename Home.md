@@ -22,7 +22,7 @@ The R `data.table` package provides an **in-memory columnar** structure just lik
 * has **[no dependencies](https://en.wikipedia.org/wiki/Dependency_hell)** at all other than base R itself, for simpler production/maintenance
 * the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release v1.9.8 will bump dependency up from 4.5 year old R 2.14.0 to 3 year old R 3.0.0.
 
-It has a **natural syntax**:<br>
+It has a **[natural syntax](https://cloud.githubusercontent.com/assets/3627377/16545438/d09ce78c-4122-11e6-9ade-7f8b46e12eb7.png)**:<br>
 `DT[where, select|update|do, by]`<br>
 These queries can be **chained** together just by adding another one on the end:<br>
 `DT[...][...]`.<br>See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library).
