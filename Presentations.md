@@ -1,3 +1,4 @@
+29 June 2016 : [Efficient in-memory non-equi joins using the #rdatatable package](talks/ArunSrinivasanUseR2016.pdf), Arun Srinivasan, [UseR!2016](http://user2016.org)<br>
 
 27 June 2016: Ninja Moves with data.table 3hr free tutorial, Matt Dowle & Arun Srinivasan, [useR!2016, Stanford](http://user2016.org/#tutorials)
 
