@@ -1,0 +1,1 @@
+https://github.com/tdhock/datatable-foverlaps compares `data.table`'s `foverlaps` function with `findOverlaps` (BioConductor) and `bedtools intersect`.
