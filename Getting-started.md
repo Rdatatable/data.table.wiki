@@ -12,6 +12,7 @@
 * [?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table)
 * [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)  
 * [pdf manual](https://cran.r-project.org/web/packages/data.table/data.table.pdf)
+* [cheat sheet](https://s3.amazonaws.com/assets.datacamp.com/img/blog/data+table+cheat+sheet.pdf)
 
 ### Questions & Answers
 
