@@ -4,12 +4,15 @@
 ---
 
 *2016.07* : Proposal for parallel sort in base R (and Python/Julia), DSC 2016 Stanford<br>
+![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt_slides.png)](talks/DSC2016_ParallelSort.pdf)
 
 *2016.06* : Efficient in-memory non-equi joins, Arun Srinivasan, [useR! Stanford](http://user2016.org/)<br>
+![](/Rdatatable/data.table/wiki/pictures/useR2016_Arun.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/useR2016_Arun_slides.png)](talks/ArunSrinivasanUseR2016.pdf)
 
-*2016.06* : Ninja Moves with data.table 3hr tutorial, Matt Dowle & Arun Srinivasan, [useR! Stanford](http://user2016.org/#tutorials)
+*2016.06* : Ninja Moves with data.table 3hr tutorial, Matt Dowle & Arun Srinivasan, [useR! Stanford](http://user2016.org/#tutorials)<br>
+![](/Rdatatable/data.table/wiki/pictures/useR2016_tutorial.jpg)
 
 *2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay2.jpg)
