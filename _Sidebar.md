@@ -1,11 +1,11 @@
 **[[Home]]**<br>
+**[[Articles]]**<br>
+**[[Videos & Slides | Presentations]]**<br>
 **[[Installation]]**<br>
 **[[Support]]**<br>
 **[[Getting started]]**<br>
 **[?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread)**<br>
 **[[fread for small data|Convenience features of fread]]**<br>
-**[[Articles]]**<br>
-**[[Presentations]]**<br>
 **[[Benchmarks : Grouping]]**<br>
 **[[Tips and Tricks]]**<br>
 **[[Do's and Don'ts]]**<br>
