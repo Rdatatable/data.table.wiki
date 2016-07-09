@@ -8,7 +8,7 @@
 [![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt_slides.png)](talks/DSC2016_ParallelSort.pdf)
 
 *2016.06* : Efficient in-memory non-equi joins, Arun Srinivasan, [useR! Stanford](http://user2016.org/)<br>
-![](/Rdatatable/data.table/wiki/pictures/useR2016_Arun.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/useR2016_Arun.jpg)](https://channel9.msdn.com/events/useR-international-R-User-conference/useR2016/Efficient-in-memory-non-equi-joins-using-datatable)
 [![](/Rdatatable/data.table/wiki/pictures/useR2016_Arun_slides.png)](talks/ArunSrinivasanUseR2016.pdf)
 
 *2016.06* : Ninja Moves with data.table 3hr tutorial, Matt Dowle & Arun Srinivasan, [useR! Stanford](http://user2016.org/#tutorials)<br>
