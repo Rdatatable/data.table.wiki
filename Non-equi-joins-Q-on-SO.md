@@ -1,5 +1,8 @@
 This is an internal list for me to get an idea of the type of Q that come up often, and how many Q could potentially benefit from non-equi joins.. (+ aggregate/update feature of data.table). These are the Q I've found come across so far.
 
+Date | Link
+---- | -----
+
 29.06.2014 - http://stackoverflow.com/q/24480031/559784  
 
 01.10.2014 - http://stackoverflow.com/q/26134707/559784  
