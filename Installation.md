@@ -24,7 +24,7 @@ install.packages("data.table", type = "source",
 
 If you would like to revert back to CRAN version, then do:
 
-```
+```R
 remove.packages("data.table")         # First remove the current version
 install.packages("data.table")        # Then reinstall the CRAN version
 ```
