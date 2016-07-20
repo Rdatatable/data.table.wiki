@@ -25,3 +25,4 @@ Date | Link
 18.07.2016 | http://stackoverflow.com/q/38424301/559784  
 18.07.2016 | http://stackoverflow.com/q/38432826/559784
 19.07.2016 | http://stackoverflow.com/q/38445864/559784
+20.07.2016 | http://stackoverflow.com/q/38479187/559784 | range join
