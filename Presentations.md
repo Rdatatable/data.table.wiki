@@ -1,10 +1,16 @@
-3rd September 2016: Talk and tutorial, Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays, Budapest](http://budapest.satrdays.org/#cfp)
 
-19-20 July 2016: Advanced Munging in H2O, Matt Dowle, [H2O Open Tour, New York](http://open.h2o.ai/nyc.html)
+26 Oct 2016 : data.table and H2O update, [H2O Open Tour Dallas](http://open.h2o.ai/)
+
+3 Sep 2016 : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)
 
 ---
 
-*2016.07* : Proposal for parallel sort in base R (and Python/Julia), DSC 2016 Stanford<br>
+*2016.07* : Parallel and distributed ordered join benchmark, Matt Dowle, [H2O Open Tour New York](http://open.h2o.ai/nyc.html)<br>
+![](/Rdatatable/data.table/wiki/pictures/H2ONewYork1.jpg)
+![](/Rdatatable/data.table/wiki/pictures/H2ONewYork2.jpg)
+
+
+*2016.07* : Proposal for parallel sort in base R (and Python/Julia), Matt Dowle, DSC 2016 Stanford<br>
 ![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt_slides.png)](talks/DSC2016_ParallelSort.pdf)
 
@@ -17,12 +23,12 @@
 
 *2016.05* Data Science Retreat, 3-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
 
-*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
+*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay San Francisco](http://databythebay2016.sched.org/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/DataByBay2.jpg)](https://www.youtube.com/watch?v=yAURgA-qRQ8)
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay3.jpg)
 
-*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour, Chicago](http://open.h2o.ai/chicago.html)<br>
+*2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [H2O Open Tour Chicago](http://open.h2o.ai/chicago.html)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_1.jpg)](https://www.youtube.com/watch?v=urC2Zd0JXaE)
 ![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_2.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/H2OChicago2016_3.png)](http://library.fora.tv/2016/05/03/big_joins_scalable_data_munging_and_datatable)
