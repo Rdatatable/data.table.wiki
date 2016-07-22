@@ -15,6 +15,8 @@
 *2016.06* : Ninja Moves with data.table 3hr tutorial, Matt Dowle & Arun Srinivasan, [useR! Stanford](http://user2016.org/#tutorials)<br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2016_tutorial.jpg)
 
+*2016.05* Data Science Retreat, 3-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
+
 *2016.05* : Parallel and Distributed Joins in H2O, Matt Dowle, [Data by the Bay, San Francisco](http://databythebay2016.sched.org/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/DataByBay2.jpg)](https://www.youtube.com/watch?v=yAURgA-qRQ8)
 ![](/Rdatatable/data.table/wiki/pictures/DataByBay1.jpg)
@@ -27,6 +29,8 @@
 
 *2016.05* : R Lecture #3: data.table, [Peter Hurford](https://twitter.com/peterhurford/status/728340397253120004)<br>
 [![](/Rdatatable/data.table/wiki/pictures/PeterHurfordLecture3.png)](https://www.youtube.com/watch?v=Yuj0DABRXN8)
+
+*2016.02* Data Science Retreat, 3-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
 
 *2016.02* Parallel and Distributed Joining, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/227593159/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/BARUG_201602.jpg)
@@ -41,12 +45,16 @@
 [![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_1.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt.html)
 [![](/Rdatatable/data.table/wiki/pictures/Singapore_RUGS_2.png)](http://htmlpreview.github.io/?https://github.com/ng-nicholas/RUGS-data.table-Presentation-Jan-2015/blob/master/RUGS_dt_extra.html)
 
+*2015.10* Data Science Retreat, 3-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
+
 *2015.09* Blazing fast load and transform with data.table and Pentaho's PDI, Serban Tanasa, [Data Wranglers Washington DC](http://www.meetup.com/Data-Wranglers-DC/events/219100069/) <br>
 [![](/Rdatatable/data.table/wiki/pictures/Pentaho_slides.png)](http://www.slideshare.net/SerbanTanasa/get-up-to-speed-quick-guide-to-datatable-in-r-and-pentaho-pdi)
 
 *2015.09* The Joys of Clean Data, Matt Dowle, [Silicon Valley Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/224496198/) <br>
 [![](/Rdatatable/data.table/wiki/pictures/JoyOfCleanData2015_slides.png)](http://www.slideshare.net/0xdata/the-joys-of-clean-data-with-matt-dowle)
 [![](/Rdatatable/data.table/wiki/pictures/JoyOfCleanData2015_video.png)](https://livestream.com/h2oai/events/4369265)
+
+*2015.07* Data Science Retreat, 2-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
 
 *2015.07* Fast, flexible and memory efficient data manipulation, Arun Srinivasan, [useR! Denmark](http://user2015.math.aau.dk/oral_sessions#kaleidoscope-4) <br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2015_Arun.jpg)
@@ -85,6 +93,8 @@
 [![](/Rdatatable/data.table/wiki/pictures/AutomaticIndexing_slides.png)](talks/AutomaticIndexing.pdf)
 [![](/Rdatatable/data.table/wiki/pictures/AutomaticIndexing_talk.png)](http://livestream.com/h2oai/events/3958345)
 
+*2015.02* Data Science Retreat, 2-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
+
 *2014.11* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
 
 *2014.11* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]
@@ -92,6 +102,8 @@
 *2014.11* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco  [ TO DO - link to video and slides ]
 
 *2014.11* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
+
+*2014.10* Data Science Retreat, 1-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
 
 *2014.10* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
 
