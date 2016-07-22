@@ -8,7 +8,7 @@
 *2016.07* : Parallel and distributed ordered join benchmark, Matt Dowle, [H2O Open Tour New York](http://open.h2o.ai/nyc.html)<br>
 ![](/Rdatatable/data.table/wiki/pictures/H2ONewYork1.jpg)
 ![](/Rdatatable/data.table/wiki/pictures/H2ONewYork2.jpg)
-
+[![](/Rdatatable/data.table/wiki/pictures/H2ONY_201607_slides.png)](talks/H2ONY2016_BigJoin.pdf)
 
 *2016.07* : Proposal for parallel sort in base R (and Python/Julia), Matt Dowle, DSC 2016 Stanford<br>
 ![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt.jpg)
