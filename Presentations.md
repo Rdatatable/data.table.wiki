@@ -1,3 +1,4 @@
+3rd September 2016: Talk and tutorial, Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays, Budapest](http://budapest.satrdays.org/#cfp)
 
 19-20 July 2016: Advanced Munging in H2O, Matt Dowle, [H2O Open Tour, New York](http://open.h2o.ai/nyc.html)
 
