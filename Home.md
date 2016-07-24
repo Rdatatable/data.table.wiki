@@ -6,16 +6,19 @@
 &nbsp;Windows: [![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true)](https://ci.appveyor.com/project/Rdatatable/data-table)
 
 The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
-* fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
-* fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
-* fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; e.g. GenomicRanges
-* fast add/modify/delete of columns **by reference** by group using no copies at all
-* group summary results may be many rows (e.g. **first and last row by group**) and each cell value may itself be a vector/object/function (e.g. **unique ids by group as a list column of varying length vectors** - this is pretty printed with commas)
+
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
+* **fast and parallelised file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/), from v1.9.8
+* fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
+* fast add/update/delete columns **by reference** by group using no copies at all
+* fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
+* fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; similar to `findOverlaps` function from IRanges/GenomicRanges Bioconductor packages, but not limited to genomic (integer) intervals.
+* fast **non-equi** (or conditional) joins, i.e., joins using operators `>, >=, <, <=` as well, available from v1.9.8+
 * a fast **primary ordered index**; e.g. `setkey(DT,col1,col2)`
 * **automatic secondary indexing**; e.g. `DT[col==val,]` and `DT[col %in% vals,]`
 * fast and memory efficient combined join and group by; **`by=.EACHI`**
 * fast reshape2 methods (**dcast** and **melt**) without needing reshape2 and its dependency chain installed or loaded
+* group summary results may be many rows (e.g. **first and last row by group**) and each cell value may itself be a vector/object/function (e.g. **unique ids by group as a list column of varying length vectors** - this is pretty printed with commas)
 * automatic row numbers built in and exposed via symbol **`.I`**
 * convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
