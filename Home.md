@@ -9,8 +9,8 @@ The R `data.table` package provides an **in-memory columnar** structure just lik
 
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
 * **fast and parallelised file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/), from v1.9.8
-* fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
-* **parallelised row subsets** from v1.9.8 - See [this benchmark for timings](https://github.com/Rdatatable/data.table/issues/1660#issuecomment-212142342)
+* **parallelised row subsets** from v1.9.8 - See [this benchmark for timings]* fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
+(https://github.com/Rdatatable/data.table/issues/1660#issuecomment-212142342)
 * fast add/update/delete columns **by reference** by group using no copies at all
 * fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
 * fast **[overlapping range joins](talks/EARL2014_OverlapRangeJoin_Arun.pdf)**; similar to `findOverlaps` function from IRanges/GenomicRanges Bioconductor packages, but not limited to genomic (integer) intervals.
