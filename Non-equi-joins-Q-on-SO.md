@@ -28,3 +28,4 @@ Date | Link | Type
 20.07.2016 | http://stackoverflow.com/q/38479187/559784 | range join
 24.07.2016 | http://stackoverflow.com/q/38542811/559784 | range join
 26.07.2016 | http://stackoverflow.com/q/38594118/559784 | range join
+27.07.2016 | http://stackoverflow.com/q/38617840/559784 | interval join, mult="first", which=TRUE
