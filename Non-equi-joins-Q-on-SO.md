@@ -34,3 +34,4 @@ Date | Link | Type
 26.07.2016 | http://stackoverflow.com/q/38594118/559784 | range join
 27.07.2016 | http://stackoverflow.com/q/38617840/559784 | interval join, mult="first", which=TRUE
 29.07.2016 | http://stackoverflow.com/q/38649349/559784 | >, by=.EACHI
+29.07.2016 | http://stackoverflow.com/q/38661284/559784 | range join, .N, by=.EACHI
