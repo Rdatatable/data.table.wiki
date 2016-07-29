@@ -8,16 +8,20 @@ Date | Link | Type
 15.11.2014 | http://stackoverflow.com/q/26944565/559784  
 01.10.2015 | http://stackoverflow.com/q/32893022/559784
 24.11.2015 | http://stackoverflow.com/q/33905020/559784
-23.03.2016 | http://stackoverflow.com/q/36190921/559784  
+22.02.2016 | http://stackoverflow.com/q/35565149/559784 | range join, nomatch=0L
+01.03.2016 | http://stackoverflow.com/q/35713958/559784 | range join, nomatch=0L
+23.03.2016 | http://stackoverflow.com/q/36190921/559784 
 29.03.2016 | http://stackoverflow.com/q/36284173/559784  
 06.04.2016 | http://stackoverflow.com/q/36454565/559784  
 10.04.2016 | http://stackoverflow.com/q/36533139/559784  
 09.06.2016 | http://stackoverflow.com/q/37727617/559784  
 22.06.2016 | http://stackoverflow.com/q/37978658/559784  
+22.06.2016 | http://stackoverflow.com/q/37956665/559784 | range join
 24.06.2016 | http://stackoverflow.com/q/38017753/559784  
 25.06.2016 | http://stackoverflow.com/q/37163070/559784  
 27.06.2016 | http://stackoverflow.com/q/38061961/559784  
-10.07.2016 | http://stackoverflow.com/q/38297148/559784  
+30.06.2016 | http://stackoverflow.com/q/38112514/559784 | `>`, mult="first"
+10.07.2016 | http://stackoverflow.com/q/38297148/559784 
 12.07.2016 | http://stackoverflow.com/q/38327158/559784  
 12.07.2016 | http://stackoverflow.com/q/38333140/559784
 18.07.2016 | http://stackoverflow.com/q/38433873/559784  
