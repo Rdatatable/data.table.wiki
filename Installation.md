@@ -20,9 +20,8 @@ From a clean session (make sure data.table package isn't loaded):
 
 ```R
 remove.packages("data.table")                         # First remove the current version
-# Install development version of data.table
 install.packages("data.table", type = "source",
-    repos = "http://Rdatatable.github.io/data.table") # Then install the development version
+    repos = "http://Rdatatable.github.io/data.table") # Then install devel version
 ```
 
 If you would like to revert back to CRAN version, from a clean session, do:
