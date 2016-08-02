@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2016.07](https://ttvand.github.io/Winning-approach-of-the-Facebook-V-Kaggle-competition/) | Winning approach of the Facebook V Kaggle competition | Tom Van de Wiele
 [2016.07](https://matloff.wordpress.com/2016/07/17/new-release-of-partools-package/) | New release of partools package | Norm Matloff
 [2016.07](https://matloff.wordpress.com/2016/07/07/bad-coder-bad-coder/) | Bad Coder, Bad Coder! | Norm Matloff
 [**2016.06**](https://rollingyours.wordpress.com/2016/06/14/fast-aggregation-of-large-data-with-the-data-table-package/) | Intro to the data.table package | Steve Pittard
