@@ -249,7 +249,7 @@ This would be great to investigate. Any volunteers? The time and space to create
 To match `dplyr`. `by=` in `data.table` returns the groups in the order they first appear in the dataset. This can be handy when the data is grouped in blocks and the order those blocks appear has some meaning to be preserved. As far as we know `dplyr` has no equivalent; it always sorts the returned groups. `keyby=` is a `by=` followed by a `setkey` on the group columns in the result.
 
 #### Why did you run these benchmarks?
-To know what the facts are and to demonstrate what we think a decent benchmark for large data is. Also to gain feedback and ideas for improvement.
+To know what the facts are and to demonstrate what we think a decent benchmark for large data is. To gain feedback and ideas for improvement. Single query benchmarks like this enable us to compare in a controlled way various packages on as fair and open a basis as possible using simulated data to measure how they scale in size and cardinality.
 
 #### Is 2 billion the limit?
 Yes. `data.table` and we believe `data.frame` are both currently limited to 2^31 rows. To increase this limit we need to start using long vectors internally which were new in R 3.0.0.
@@ -284,6 +284,12 @@ It would be great to add a comparison for 1E7 rows. We expect the scale to be ho
 
 ### Why is the 2nd run for dplyr faster (9 minutes instead of 14 minutes) unlike the other packages where the 1st and 2nd run are the same (5 mins pandas both runs and 3 mins data.table both runs)?
 We don't know. It has been suggested that dplyr uses more working memory in this test; growing R's heap to accommodate that memory takes more time on the first run. R's heap is then already big enough for the 2nd run. But that is just a theory.
+
+### I have reproduced your timings but when I sum up the 10 `system.time()` calls I arrive at a total time that is ~1.5x less than the actual total time of the 10 calls.
+There are two effects to consider.<br>
+Firstly, `system.time()` returns 3 figures: `user`, `system` and `elapsed`. On a healthy system where no other process is running (e.g. another user, or a virus scan on Windows), `user+system == elapsed`. Our benchmark was run on a healthy fresh EC2 instance and we checked this was the case for all calls. If you compare a `proc.time()` before and after the 10 calls, you should compare `user+system` as well as comparing `elapsed` to check nothing unrelated to the benchmark has increased the wall clock timing.<br>
+Secondly, `system.time()` has an argument `gcFirst` which by default is `TRUE` (see earlier FAQ above). This `gc()` is performed first by `system.time()` to free up memory used by previous commands in the R session. Otherwise a `gc()` during the individual test might increase its variance unfairly just because of previous commands in the session. The time this up-front forced `gc()` takes is not included in the timings `system.time()` reports but it would be included when comparing `proc.time()` before and after the 10 calls. If the algorithm being timed is not memory inefficient and therefore incurs `gc()` costs within it to clean up as it is running (often many times) then those will be included which is fair. It is just the first forced extra `gc()` by `system.time()` that is excluded since if the algorithm is memory efficient and requires no `gc()` then it should not be penalized by a `gc()` that was really caused by a previous unrelated call.<br>
+If you compare the total time of the 10 calls to the total time printed at the top of the plot then you should find it matches as that was done with a `proc.time()` before and after (comparing `user+sys`, see ealier FAQ above) and therefore includes the time of the 10 forced extra `gc()`s by `system.time()`.
 
 #### Have all these questions really been asked?
 Yes they have. Even this question was asked. This is why this is a wiki page, so we could improve the benchmark and easily add to this FAQ as comments and suggestions come in.
