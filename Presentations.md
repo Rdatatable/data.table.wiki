@@ -1,5 +1,5 @@
 
-26 Oct 2016 : data.table and H2O update, [H2O Open Tour Dallas](http://open.h2o.ai/)
+26 Oct 2016 : data.table and H2O update, [H2O Open Tour Dallas](http://open.h2o.ai/dallas.html)
 
 3 Sep 2016 : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)
 
