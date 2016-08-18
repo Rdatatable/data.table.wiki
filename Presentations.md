@@ -6,7 +6,7 @@
 ---
 
 *2016.07* : Parallel and distributed ordered join benchmark, Matt Dowle, [H2O Open Tour New York](http://open.h2o.ai/nyc.html)<br>
-![](/Rdatatable/data.table/wiki/pictures/H2ONewYork1.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/H2ONewYork1.jpg)](https://www.youtube.com/watch?v=5X7h1rZGVs0)
 ![](/Rdatatable/data.table/wiki/pictures/H2ONewYork2.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/H2ONY_201607_slides.png)](talks/H2ONY2016_BigJoin.pdf)
 
