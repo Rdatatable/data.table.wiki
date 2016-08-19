@@ -56,7 +56,10 @@ Following that add these two lines to the file `~/.R/Makevars` using your favour
 ```bash
 CC=/usr/local/opt/llvm/bin/clang -fopenmp
 CXX=/usr/local/opt/llvm/bin/clang++ -fopenmp
+LDFLAGS=-L/usr/local/opt/llvm/lib
+CPPFLAGS=-I/usr/local/opt/llvm/include
 ```
+
 Save and close the file. Then you should be all set on Mac.
 
 #### **Why we recommend `install.packages` above rather than `devtools::install_github`**
