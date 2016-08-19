@@ -47,15 +47,14 @@ If you get an error message: `xcode-select: error: command line tools are alread
 Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install `clang-omp` from the terminal by typing:
 
 ```bash
-# Update: it seems like clang-omp has been moved to boneyard repo.
-# Thanks to @gd-aovchinnikov for the suggestion under issue #1802.
-brew update && brew install homebrew/boneyard/clang-omp
+# update: seems like this installs clang with openmp support, as pointed out by @botanize in #1817
+brew update && brew install llvm
 ```
 Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
 
 ```bash
-CC=clang-omp -fopenmp
-CXX=clang-omp++ -fopenmp
+CC=CC=/usr/local/opt/llvm/bin/clang -fopenmp
+CXX=/usr/local/opt/llvm/bin/clang++ -fopenmp
 ```
 Save and close the file. Then you should be all set on Mac.
 
