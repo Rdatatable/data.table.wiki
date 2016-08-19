@@ -54,7 +54,7 @@ brew update && brew install llvm
 Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
 
 ```bash
-CC=CC=/usr/local/opt/llvm/bin/clang -fopenmp
+CC=/usr/local/opt/llvm/bin/clang -fopenmp
 CXX=/usr/local/opt/llvm/bin/clang++ -fopenmp
 ```
 Save and close the file. Then you should be all set on Mac.
