@@ -44,14 +44,14 @@ xcode-select --install
 
 If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first.
 
-Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install `clang-omp` from the terminal by typing:
+Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` from the terminal by typing:
 
 ```bash
 # update: seems like this installs clang with openmp support, 
 # as pointed out by @botanize in #1817
 brew update && brew install llvm
 ```
-Following that add these two lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
+Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
 
 ```bash
 CC=/usr/local/opt/llvm/bin/clang -fopenmp
