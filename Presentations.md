@@ -10,7 +10,7 @@
 ![](/Rdatatable/data.table/wiki/pictures/H2ONewYork2.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/H2ONY_201607_slides.png)](talks/H2ONY2016_BigJoin.pdf)
 
-*2016.07* : Proposal for parallel sort in base R (and Python/Julia), Matt Dowle, DSC 2016 Stanford<br>
+*2016.07* : Proposal for parallel sort in base R (and Python/Julia), Matt Dowle, [DSC Stanford](https://www.r-project.org/dsc/2016/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/DSC2016_Matt_slides.png)](talks/DSC2016_ParallelSort.pdf)
 
