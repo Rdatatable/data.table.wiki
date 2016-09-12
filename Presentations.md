@@ -1,9 +1,10 @@
 
 26 Oct 2016 : data.table and H2O update, [H2O Open Tour Dallas](http://open.h2o.ai/dallas.html)
 
-3 Sep 2016 : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)
-
 ---
+
+3 Sep 2016 : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)<br>
+[![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609_slides.png)](talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
 
 *2016.07* : Parallel and distributed ordered join benchmark, Matt Dowle, [H2O Open Tour New York](http://open.h2o.ai/nyc.html)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2ONewYork1.jpg)](https://www.youtube.com/watch?v=5X7h1rZGVs0)
