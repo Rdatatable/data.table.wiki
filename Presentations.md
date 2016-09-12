@@ -4,6 +4,7 @@
 ---
 
 3 Sep 2016 : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)<br>
+![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609_slides.png)](talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
 
 *2016.07* : Parallel and distributed ordered join benchmark, Matt Dowle, [H2O Open Tour New York](http://open.h2o.ai/nyc.html)<br>
