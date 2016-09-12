@@ -16,4 +16,4 @@
 
 <a href="https://www.datacamp.com/courses/data-analysis-the-data-table-way?referrer=GitHubWiki"><img src="/Rdatatable/data.table/wiki/icons/DataCamp.png"></a>
 <a href="http://h2o.ai/product/"><img src="/Rdatatable/data.table/wiki/icons/H2O.png"></a>
-<a href="http://www.openanalytics.eu/"><img src="/Rdatatable/data.table/wiki/icons/OpenAnalytics.png"></a>
+
