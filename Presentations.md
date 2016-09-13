@@ -3,7 +3,7 @@
 
 ---
 
-3 Sep 2016 : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)<br>
+*2016.09* : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)<br>
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609.jpg)](http://www.ustream.tv/recorded/91031033)
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609_slides.png)](talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
 
