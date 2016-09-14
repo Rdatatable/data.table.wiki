@@ -6,6 +6,7 @@
 *2016.09* : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)<br>
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609.jpg)](http://www.ustream.tv/recorded/91031033)
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609_slides.png)](talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
+![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609_workshop.jpg)
 
 *2016.07* : Parallel and distributed ordered join benchmark, Matt Dowle, [H2O Open Tour New York](http://open.h2o.ai/nyc.html)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2ONewYork1.jpg)](https://www.youtube.com/watch?v=5X7h1rZGVs0)
