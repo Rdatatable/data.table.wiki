@@ -1,9 +1,25 @@
-[![CRAN](http://www.r-pkg.org/badges/version/data.table)](http://cran.r-project.org/package=data.table)
-[![codecov.io](http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master)](http://codecov.io/github/Rdatatable/data.table?branch=master)
-![](http://cranlogs.r-pkg.org/badges/data.table)<br>
-&nbsp;[**NEWS**](https://github.com/Rdatatable/data.table/blob/master/NEWS.md): [![devel](https://img.shields.io/badge/devel-1.9.7-brightgreen.svg)](https://github.com/Rdatatable/data.table/blob/master/NEWS.md)
-&nbsp;Linux/Mac: [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table)
-&nbsp;Windows: [![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true)](https://ci.appveyor.com/project/Rdatatable/data-table)
+<table>
+<td width="100%" valign="top">
+  <a   href="http://cran.r-project.org/package=data.table">
+  <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
+  <a   href="http://codecov.io/github/Rdatatable/data.table?branch=master">
+  <img  src="http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master"></a>
+  <img  src="http://cranlogs.r-pkg.org/badges/data.table">
+<br>
+  <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>:
+  <a   href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">
+  <img  src="https://img.shields.io/badge/devel-1.9.7-brightgreen.svg"></a>
+  &nbsp; Linux/Mac: 
+  <a   href="https://travis-ci.org/Rdatatable/data.table">
+  <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
+  &nbsp; Windows:
+  <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
+  <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
+</td>
+<td valign="top">
+  
+</td>
+</table>
 
 The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
 
