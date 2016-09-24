@@ -6,7 +6,7 @@
   <img  src="http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master"></a>
   <img  src="http://cranlogs.r-pkg.org/badges/data.table">
 <br>
-  <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">Release Notes</a></strong>
+  <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">Live News</a></strong>
   &nbsp; &nbsp;
   <a   href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">
   <img  src="https://img.shields.io/badge/devel-1.9.7-brightgreen.svg"></a>
