@@ -2,9 +2,14 @@
 <td width="100%" valign="top">
   <a   href="http://cran.r-project.org/package=data.table">
   <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
+
   <a   href="http://codecov.io/github/Rdatatable/data.table?branch=master">
   <img  src="http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master"></a>
+
   <img  src="http://cranlogs.r-pkg.org/badges/data.table">
+
+  <a   href="http://depsy.org/package/r/data.table">
+  <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"]</a>
 <br>
   <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">Live News</a></strong>
   &nbsp; &nbsp;
