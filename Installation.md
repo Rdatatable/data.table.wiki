@@ -51,16 +51,16 @@ Then, install [homebrew](http://brew.sh/) if you have not already. After that, w
 # as pointed out by @botanize in #1817
 brew update && brew install llvm
 ```
-Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist.
+Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
 
 ```bash
 CC=/usr/local/opt/llvm/bin/clang -fopenmp
-CXX=/usr/local/opt/llvm/bin/clang++ -fopenmp
+CXX=/usr/local/opt/llvm/bin/clang++
 LDFLAGS=-L/usr/local/opt/llvm/lib
 CPPFLAGS=-I/usr/local/opt/llvm/include
 ```
 
-Save and close the file. Then you should be all set on Mac.
+Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` line might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp after compiling `data.table`.*
 
 #### **Why we recommend `install.packages` above rather than `devtools::install_github`**
 
