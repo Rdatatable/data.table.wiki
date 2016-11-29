@@ -1,4 +1,4 @@
-## **v1.9.6 on CRAN 19 Sep 2015** ` `[Check status](http://cran.r-project.org/web/packages/data.table/index.html)
+## **v1.9.8 on CRAN 25 Nov 2016** ` `[Check status](https://cran.r-project.org/package=data.table)
 ```R
 install.packages("data.table")        # install it
 library(data.table)                   # load it
@@ -11,7 +11,7 @@ update.packages()                     # keep up to date
 ---
 ---
 
-## **v1.9.7 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table/blob/master/NEWS.md)<br>
+## **v1.9.9 in development from GitHub** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) [Latest news](https://github.com/Rdatatable/data.table/blob/master/NEWS.md)<br>
 **Linux** users usually have all tools already installed by default. **Windows** users should first install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). **Mac** users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html), see [OpenMP below](#openmp-enabled-compiler-for-mac). 
 
 ### **Install data.table development version**
