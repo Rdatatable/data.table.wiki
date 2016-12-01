@@ -33,6 +33,12 @@ install.packages("data.table")        # Then reinstall the CRAN version
 
 If you install the latest version from GitHub and start using a new feature, you may have to keep up with updates to ensure that subsequent changes (if any) don't break your code, since it's a development version. When we release to CRAN we are saying that we are happy with the changes and (in general) you can rely on them being there in future. However, if you hit a problem that the development version fixes then it is usually safe to simply upgrade to it. If it doesn't work out, you can very easily revert back to the CRAN version by removing the package and reinstalling (see commands above). Please also tell us about any such issues you encounter.
 
+### **Windows binaries**
+Windows users without Rtools can still install development version of data.table by using binaries compiled during our Windows CI tests. Visit [data.table on AppVeyor](https://ci.appveyor.com/project/Rdatatable/data-table), click on one of two jobs (release/devel), go to _artifacts_ tab. Copy link of `data.table_*.zip` file and paste it into call below.
+```r
+install.packages("https://ci.appveyor.com/api/buildjobs/ymu75xfgk2vnfd30/artifacts/data.table_1.9.9.zip",repos=NULL)
+```
+
 ### **OpenMP enabled compiler for Mac**
 Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not.
 
