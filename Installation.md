@@ -62,11 +62,13 @@ Following that add these lines to the file `~/.R/Makevars` using your favourite 
 ```bash
 CC=/usr/local/opt/llvm/bin/clang -fopenmp
 CXX=/usr/local/opt/llvm/bin/clang++
-LDFLAGS=-L/usr/local/opt/llvm/lib
-CPPFLAGS=-I/usr/local/opt/llvm/include
+LDFLAGS=-L/usr/local/opt/gettext/lib -L/usr/local/opt/llvm/lib
+CPPFLAGS=-I/usr/local/opt/gettext/include -I/usr/local/opt/llvm/include
 ```
 
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` line might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp after compiling `data.table`.*
+
+Installing R via homebrew might cause additional problems during installation and is not recommended.
 
 #### **Why we recommend `install.packages` above rather than `devtools::install_github`**
 
