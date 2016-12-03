@@ -14,7 +14,7 @@
   <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
   &nbsp; &nbsp;
   <a   href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">
-  <img  src="https://img.shields.io/badge/devel-1.9.9-brightgreen.svg"></a>
+  <img  src="https://img.shields.io/badge/devel-1.10.1-brightgreen.svg"></a>
   &nbsp; Linux/Mac: 
   <a   href="https://travis-ci.org/Rdatatable/data.table">
   <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
