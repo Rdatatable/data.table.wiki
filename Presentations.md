@@ -104,7 +104,8 @@
 
 *2014.11* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
 
-*2014.11* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]
+*2014.11* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]<br>
+![](/Rdatatable/data.table/wiki/pictures/Budapest_2014_BIForum.jpg)
 
 *2014.11* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco  [ TO DO - link to video and slides ]
 
