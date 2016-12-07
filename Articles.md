@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2016.11](https://habrahabr.ru/company/microsoft/blog/316032/) | data.table: squeeze the maximum speed when using data in R | Stanislav Chistyakov
 [2016.09](https://www.analyticsvidhya.com/blog/2016/09/this-machine-learning-project-on-imbalanced-data-can-add-value-to-your-resume) | This Machine Learning Project on Imbalanced Data Can Add Value to Your Resume | Manish Saraswat
 [**2016.09**](http://www.itsakettle.com/rolling) | Rolling a join | Will Rogers
 [2016.07](https://ttvand.github.io/Winning-approach-of-the-Facebook-V-Kaggle-competition/) | Winning approach of the Facebook V Kaggle competition | Tom Van de Wiele
