@@ -56,5 +56,5 @@ These queries can be **chained** together just by adding another one on the end:
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.<br>
 Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
 
-As of 11 Mar 2016, data.table continues to be the 2nd largest tag about an R package and the 7th [most starred](http://www.r-pkg.org/starred) R package on GitHub. It has over 180 CRAN and Bioconductor packages depending on or importing it.<br>
+As of 7 Dec 2016, data.table is the 3rd largest Stack Overflow tag about an R package, the 8th [most starred](http://www.r-pkg.org/starred) R package on GitHub and has 313 CRAN and Bioconductor packages using it.<br>
 [![](/Rdatatable/data.table/wiki/pictures/DTtag.png)](http://stackoverflow.com/questions/tagged/data.table)
