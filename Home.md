@@ -23,7 +23,7 @@
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
 </td>
 <td>
-  <a   href="https://www.stickermule.com/user/1070796761/stickers">
+  <a   href="https://www.stickermule.com/marketplace/16249-r-data-dot-table">
   <img  src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
 </td>
 </table>
