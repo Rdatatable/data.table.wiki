@@ -1,5 +1,5 @@
 <table>
-<td width="100%" valign="top">
+<td valign="top">
   <a   href="http://cran.r-project.org/package=data.table">
   <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
 
@@ -23,7 +23,8 @@
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
 </td>
 <td valign="top">
-  
+  <a href="https://www.stickermule.com/user/1070796761/stickers">
+  <img src="https://github.com/Rdatatable/data.table/icons/sticker.png"></a>
 </td>
 </table>
 
