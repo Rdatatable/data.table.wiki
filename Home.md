@@ -21,11 +21,9 @@
   &nbsp; Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
-</td>
-<td align="right" margin="0" cellpadding="0">
-  <a href="https://www.stickermule.com/user/1070796761/stickers"><img src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
-</td>
-</table>
+</td><td><img display="block" src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></td></table>
+
+<a href="https://www.stickermule.com/user/1070796761/stickers">
 
 The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
 
