@@ -1,5 +1,5 @@
 <table>
-<td valign="top">
+<td>
   <a   href="http://cran.r-project.org/package=data.table">
   <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
 
