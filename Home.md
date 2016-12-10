@@ -1,4 +1,4 @@
-<table border="1" width="100%" margin="0px" cellpadding="0px">
+<table>
 <td valign="top">
   <a   href="http://cran.r-project.org/package=data.table">
   <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
@@ -21,9 +21,12 @@
   &nbsp; Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
-</td><td><img display="block" src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></td></table>
-
-<a href="https://www.stickermule.com/user/1070796761/stickers">
+</td>
+<td>
+  <a   href="https://www.stickermule.com/user/1070796761/stickers">
+  <img  src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
+</td>
+</table>
 
 The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
 
