@@ -24,7 +24,7 @@
 </td>
 <td valign="top">
   <a href="https://www.stickermule.com/user/1070796761/stickers">
-  <img src="https://github.com/Rdatatable/data.table/icons/sticker.png"></a>
+  <img src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
 </td>
 </table>
 
