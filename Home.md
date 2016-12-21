@@ -1,5 +1,9 @@
 <table>
 <td>
+  <a   href="https://www.stickermule.com/marketplace/16249-r-data-dot-table">
+  <img  src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
+</td>
+<td>
   <a   href="http://cran.r-project.org/package=data.table">
   <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
 
@@ -11,8 +15,6 @@
   <a   href="http://depsy.org/package/r/data.table">
   <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"]</a>
 <br>
-  <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
-  &nbsp; &nbsp;
   <a   href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">
   <img  src="https://img.shields.io/badge/devel-1.10.1-brightgreen.svg"></a>
   &nbsp; Linux/Mac: 
@@ -21,10 +23,9 @@
   &nbsp; Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
-</td>
-<td>
-  <a   href="https://www.stickermule.com/marketplace/16249-r-data-dot-table">
-  <img  src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
+<br>
+  <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
+  &nbsp; &nbsp;
 </td>
 </table>
 
