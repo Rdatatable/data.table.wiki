@@ -15,5 +15,5 @@
 ![](/Rdatatable/data.table/wiki/icons/so-icon.png)[![](/Rdatatable/data.table/wiki/icons/so-tag.png)](http://stackoverflow.com/questions/tagged/data.table)
 
 <a href="https://www.datacamp.com/courses/data-analysis-the-data-table-way?referrer=GitHubWiki"><img src="/Rdatatable/data.table/wiki/icons/DataCamp.png"></a>
-<a href="http://h2o.ai/product/"><img src="/Rdatatable/data.table/wiki/icons/H2O.png"></a>
+<a href="https://github.com/h2oai"><img src="/Rdatatable/data.table/wiki/icons/H2O.png"></a>
 
