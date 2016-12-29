@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[**2016.12**](https://github.com/ruddjm/data.table/blob/master/dataDotTable.ipynb) | data.table: Where Have You Been All My Life? | JoAnn Rudd Alvarez
 [2016.11](https://habrahabr.ru/company/microsoft/blog/316032/) | data.table: squeeze the maximum speed when using data in R | Stanislav Chistyakov
 [2016.09](https://www.analyticsvidhya.com/blog/2016/09/this-machine-learning-project-on-imbalanced-data-can-add-value-to-your-resume) | This Machine Learning Project on Imbalanced Data Can Add Value to Your Resume | Manish Saraswat
 [**2016.09**](http://www.itsakettle.com/rolling) | Rolling a join | Will Rogers
