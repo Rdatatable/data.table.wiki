@@ -31,6 +31,9 @@
 </td>
 </table>
 
+[![](/Rdatatable/data.table/wiki/pictures/USTV.png)](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://www.youtube.com/watch?v=qLrdYhizEMg?t=36)
+
 The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
 
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
