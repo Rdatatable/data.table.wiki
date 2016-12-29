@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2016.12](http://blog.h2o.ai/2016/12/behind-the-scenes-of-cran) | Behind the scenes of CRAN | Matt Dowle
 [2016.12](http://dirk.eddelbuettel.com/blog/2016/12/16/#nanotime_0.0.1) | nanotime 0.0.1: New package for Nanosecond Resolution Time for R | Dirk Eddelbuettel
 [2016.12](http://www.win-vector.com/blog/2016/12/does-replyrlet-work-with-data-table/) | Does replyr::let work with data.table? | John Mount
 [**2016.12**](https://github.com/ruddjm/data.table/blob/master/dataDotTable.ipynb) | data.table: Where Have You Been All My Life? | JoAnn Rudd Alvarez
