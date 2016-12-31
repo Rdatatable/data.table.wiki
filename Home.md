@@ -47,8 +47,8 @@ See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.co
 Other features include : 
 
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
-* **fast and parallelised file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/), from v1.9.8
-* **parallelised row subsets** from v1.9.8 - See [this benchmark for timings](https://github.com/Rdatatable/data.table/issues/1660#issuecomment-212142342)
+* **fast and parallelized file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/)
+* **parallelized row subsets** - See [this benchmark for timings](https://github.com/Rdatatable/data.table/issues/1660#issuecomment-212142342)
 * fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
 * fast add/update/delete columns **by reference** by group using no copies at all
 * fast **ordered joins**; e.g. rolling forwards, backwards, nearest and limited staleness
@@ -59,11 +59,10 @@ Other features include :
 * fast and memory efficient combined join and group by; **`by=.EACHI`**
 * fast reshape2 methods (**dcast** and **melt**) without needing reshape2 and its dependency chain installed or loaded
 * group summary results may be many rows (e.g. **first and last row by group**) and each cell value may itself be a vector/object/function (e.g. **unique ids by group as a list column of varying length vectors** - this is pretty printed with commas)
-* automatic row numbers built in and exposed via symbol **`.I`**
-* convenience symbol **`.N`** for the number of rows (usually by group) without the overhead of a function call
+* special symbols built-in for convenience and raw speed by avoiding the overhead of function calls: **[`.N`, `.SD`, `.I`, `.GRP` and `.BY`](https://www.rdocumentation.org/packages/data.table/versions/1.10.0/topics/special-symbols)**
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
 * has **[no dependencies](https://en.wikipedia.org/wiki/Dependency_hell)** at all other than base R itself, for simpler production/maintenance
-* the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release v1.9.8 will bump dependency up from 4.5 year old R 2.14.0 to 3 year old R 3.0.0.
+* the R dependency is **as old as possible for as long as possible** and we test against that version; e.g., v1.9.8 released on 25-Nov-2016 bumped the dependency up from 4.5 year old R 2.14.0 to 3 year old R 3.0.0.
 
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.<br>
 Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
