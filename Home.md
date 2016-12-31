@@ -64,5 +64,14 @@ These queries can be **chained** together just by adding another one on the end:
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.<br>
 Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
 
-As of 30 Dec 2016, data.table is the **3rd** largest [Stack Overflow](http://stackoverflow.com/questions/tagged/data.table) tag about an R package (after [ggplot2](https://cran.r-project.org/package=ggplot2) and [shiny](https://cran.r-project.org/package=shiny)), the **8th** [most starred](http://www.r-pkg.org/starred) R package on GitHub, has **321** CRAN and Bioconductor packages using it and is the **#1** [most directly downloaded](https://www.rdocumentation.org/trends) R package on RStudio's CRAN mirror.<br>
-[![](/Rdatatable/data.table/wiki/pictures/DTtag.png)](http://stackoverflow.com/questions/tagged/data.table)
+As of 30 Dec 2016, data.table is the **3rd** largest [Stack Overflow](http://stackoverflow.com/questions/tagged/data.table) tag about an R package, the **8th** [most starred](http://www.r-pkg.org/starred) R package on GitHub, has **321** CRAN and Bioconductor packages using it and is the **#1** [most directly downloaded](https://www.rdocumentation.org/trends) R package on RStudio's CRAN mirror.<br>
+<table>
+<td valign="top">
+  <a   href="http://stackoverflow.com/questions/tagged/data.table">
+  <img  src="https://github.com/Rdatatable/data.table/wiki/pictures/DTtag.png"></a>
+</td>
+<td>
+  <a   href="https://www.rdocumentation.org/trends">
+  <img  src="https://github.com/Rdatatable/data.table/wiki/pictures/mostdirectlydownloaded.png"></a>
+</td>
+</table>
