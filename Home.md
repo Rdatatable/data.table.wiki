@@ -64,7 +64,10 @@ Other features include :
 * has **[no dependencies](https://en.wikipedia.org/wiki/Dependency_hell)** at all other than base R itself, for simpler production/maintenance
 * the R dependency is **as old as possible for as long as possible** and we test against that version; e.g., v1.9.8 released on 25-Nov-2016 bumped the dependency up from 4.5 year old R 2.14.0 to 3 year old R 3.0.0.
 
-NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.<br>
+Version 1.0 was released to CRAN in 2006. In June 2014 we moved from R-Forge to GitHub.
+
+[![](/Rdatatable/data.table/wiki/pictures/birthday.png)](https://twitter.com/MattDowle/status/720872742933831680)
+
 Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
 
 As of 30 Dec 2016, data.table is the **3rd** largest [Stack Overflow](http://stackoverflow.com/questions/tagged/data.table) tag about an R package, the **8th** [most starred](http://www.r-pkg.org/starred) R package on GitHub, has **321** [CRAN](http://www.maths.lancs.ac.uk/~rowlings/R/TaskViews/) and [Bioconductor](http://www.bioconductor.org/) packages using it and is the **#1** [most directly downloaded](https://www.rdocumentation.org/trends) R package on RStudio's CRAN mirror.<br>
