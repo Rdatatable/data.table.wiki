@@ -35,7 +35,16 @@
 [![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)<br><br>
 [![](/Rdatatable/data.table/wiki/pictures/kaggle.png)](https://www.kaggle.com/titericz/outbrain-click-prediction/giba1-data-table-is-cool-lb-0-63714/code)
 
-The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` (the internal structure is ideal and unchanged) but with the following enhancements :
+The R `data.table` package provides an in-memory columnar structure just like base R's `data.frame` (the internal structure is ideal and unchanged) but with some syntax enhancements for ease of use, convenience and programming speed.
+
+[![](/Rdatatable/data.table/wiki/pictures/syntax1.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)<br>
+[![](/Rdatatable/data.table/wiki/pictures/syntax2.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
+
+These queries can be **chained** together just by adding another one on the end:<br>
+&nbsp; &nbsp; &nbsp; `DT[...][...]`<br>
+See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library).
+
+Other features include : 
 
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
 * **fast and parallelised file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/), from v1.9.8
@@ -55,15 +64,6 @@ The R `data.table` package provides an **in-memory columnar** structure just lik
 * **any R function from any R package** can be used in queries not just the subset of functions made available by a database backend
 * has **[no dependencies](https://en.wikipedia.org/wiki/Dependency_hell)** at all other than base R itself, for simpler production/maintenance
 * the R dependency is **as old as possible for as long as possible** and we test against that version; e.g. next release v1.9.8 will bump dependency up from 4.5 year old R 2.14.0 to 3 year old R 3.0.0.
-
-It has a **[natural syntax](https://cloud.githubusercontent.com/assets/3627377/16545438/d09ce78c-4122-11e6-9ade-7f8b46e12eb7.png)**:<br>
-`DT[where, select|update|do, by]`<br>
-These queries can be **chained** together just by adding another one on the end:<br>
-`DT[...][...]`.<br>See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library).
-
-[![](/Rdatatable/data.table/wiki/pictures/syntax1.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)<br>
-[![](/Rdatatable/data.table/wiki/pictures/syntax2.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
-
 
 NB : We moved from R-Forge to GitHub in June 2014. Commit and issue history was imported.<br>
 Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
