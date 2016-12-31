@@ -32,9 +32,10 @@
 </table>
 
 [![](/Rdatatable/data.table/wiki/pictures/USTV.png)](http://blog.revolutionanalytics.com/2016/12/food-inspection-forecasting.html) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-[![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)
+[![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)<br><br>
+[![](/Rdatatable/data.table/wiki/pictures/kaggle.png)](https://www.kaggle.com/titericz/outbrain-click-prediction/giba1-data-table-is-cool-lb-0-63714/code)
 
-The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` since 1997 (the structure is ideal and unchanged) but with the following enhancements :
+The R `data.table` package provides an **in-memory columnar** structure just like base R's `data.frame` (the structure is ideal and unchanged) but with the following enhancements :
 
 * **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
 * **fast and parallelised file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/), from v1.9.8
