@@ -38,7 +38,7 @@
 The R `data.table` package provides an in-memory columnar structure just like base R's `data.frame` (the internal structure is ideal and unchanged) but with some syntax enhancements for ease of use, convenience and programming speed.
 
 [![](/Rdatatable/data.table/wiki/pictures/syntax1.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)<br>
-[![](/Rdatatable/data.table/wiki/pictures/syntax2.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/syntax2.jpg)](https://youtu.be/Z0gZuh5xsuo?t=12s)
 
 These queries can be **chained** together just by adding another one on the end:<br>
 &nbsp; &nbsp; &nbsp; `DT[...][...]`<br>
