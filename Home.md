@@ -27,7 +27,7 @@
   <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
   &nbsp; &nbsp;
 <br>
-  <<< Help promote data.table and get this hexbin-standard <a href="https://www.stickermule.com/marketplace/16249-r-data-dot-table">sticker</a>.
+  <<< Help promote data.table and get this hexbin-standard <a href="https://www.stickermule.com/marketplace/16249-r-data-dot-table"><strong>sticker</strong></a>.
 </td>
 </table>
 
