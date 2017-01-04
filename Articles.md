@@ -38,6 +38,7 @@ Date | Title | Author
 [2016.02](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/) | Up to code? An algorithm is helping Chicago health officials predict restaurant safety violations (featured on TV at [06:40](http://www.pbs.org/newshour/bb/chicago-revamps-restaurant-inspections-by-tapping-into-social-media/)). [[Tweet](https://twitter.com/Geneorama/status/699284871211048960)] [[Code](https://github.com/Chicago/food-inspections-evaluation)] | PBS NewsHour
 [2016.01](http://datascienceplus.com/strategies-to-speedup-r-code/) | Strategies to Speedup R Code | Selva Prabhakaran
 [2015.12](http://opiateforthemass.es/articles/R-packages-in-2015/) | Our R package roundup 2015 | Christoph Safferling
+[2015.12](http://robjhyndman.com/hyndsight/fpp-downloads/#comment-2479833620) | Who’s downloading the forecast package? | Rob J Hyndman
 [**2015.12**](http://jangorecki.github.io/blog/2015-12-11/Solve-common-R-problems-efficiently-with-data.table.html) | Solve common R problems efficiently with data.table | Jan Gorecki
 [**2015.11**](http://datascienceplus.com/efficient-aggregation-using-data-table/) | Efficient aggregation (and more) using data.table | David Kun
 [**2015.11**](http://jangorecki.github.io/blog/2015-11-23/data.table-index.html) | Scaling data.table with index | Jan Gorecki
