@@ -31,11 +31,12 @@
 </td>
 </table>
 
-[![](/Rdatatable/data.table/wiki/pictures/USTV.png)](http://blog.revolutionanalytics.com/2016/12/food-inspection-forecasting.html) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-[![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)<br><br>
-[![](/Rdatatable/data.table/wiki/pictures/kaggle.png)](https://www.kaggle.com/titericz/outbrain-click-prediction/giba1-data-table-is-cool-lb-0-63714/code)
+`data.table` is one of the 9,800 add-on packages for the programming language [R](https://www.r-project.org/about.html) which is popular in [these fields](http://www.maths.lancs.ac.uk/~rowlings/R/TaskViews/). It provides a high-performance version of base R's `data.frame` with syntax and feature enhancements for ease of use, convenience and programming speed.
 
-The R `data.table` package provides an in-memory columnar structure just like base R's `data.frame` (the internal structure is ideal and unchanged) but with some syntax enhancements for ease of use, convenience and programming speed.
+[![](/Rdatatable/data.table/wiki/pictures/USTV.png)](http://blog.revolutionanalytics.com/2016/12/food-inspection-forecasting.html) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)<br>
+
+[![](/Rdatatable/data.table/wiki/pictures/kaggle.png)](https://www.kaggle.com/titericz/outbrain-click-prediction/giba1-data-table-is-cool-lb-0-63714/code)
 
 [![](/Rdatatable/data.table/wiki/pictures/syntax1.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)<br>
 [![](/Rdatatable/data.table/wiki/pictures/syntax2.jpg)](https://youtu.be/Z0gZuh5xsuo?t=12s)
