@@ -35,3 +35,23 @@ Date | Link | Type
 27.07.2016 | http://stackoverflow.com/q/38617840/559784 | interval join, mult="first", which=TRUE
 29.07.2016 | http://stackoverflow.com/q/38649349/559784 | >, by=.EACHI
 29.07.2016 | http://stackoverflow.com/q/38661284/559784 | range join, .N, by=.EACHI
+07.10.2016 | http://stackoverflow.com/q/39917890/559784 | multiple conditions, by=.EACHI
+14.10.2016 | http://stackoverflow.com/q/40052232/559784 | range join
+18.10.2016 | http://stackoverflow.com/q/40111264/559784 | multiple conditions, :=
+21.10.2016 | http://stackoverflow.com/q/40180244/559784 | range join, nomatch=0L
+14.11.2016 | http://stackoverflow.com/q/40583186/559784 | non-equi join, PERFORMANCE (TODO)
+17.11.2016 | http://stackoverflow.com/q/40658775/559784 | non-equi join, feature request (TODO)
+19.11.2016 | http://stackoverflow.com/q/40689539/559784 | multiple conditions
+02.12.2016 | http://stackoverflow.com/q/40932231/559784 | non-equi join, 🐞 (TODO)
+06.12.2016 | http://stackoverflow.com/q/41007099/559784 | multiple conditions, by=.EACHI, nomatch=0L
+07.12.2016 | http://stackoverflow.com/q/41024867/559784 | multiple conditions
+08.12.2016 | http://stackoverflow.com/q/41043047/559784 | multiple conditions, nomatch=0L
+15.12.2016 | http://stackoverflow.com/q/41164723/559784 | multiple conditions, :=
+22.12.2016 | http://stackoverflow.com/q/41279229/559784 | multiple conditions
+03.01.2017 | http://stackoverflow.com/q/41450543/559784 | multiple conditions, by=.EACHI
+08.01.2017 | http://stackoverflow.com/q/41537187/559784 | multiple conditions, by=.EACHI
+12.01.2017 | http://stackoverflow.com/q/41615967/559784 | multiple conditions, by=.EACHI
+13.01.2017 | http://stackoverflow.com/q/41641813/559784 | multiple conditions, by=.EACHI
+13.01.2017 | http://stackoverflow.com/q/41637736/559784 | multiple conditions, nomatch=0L
+14.01.2017 | http://stackoverflow.com/q/41644471/559784 | range join, by=.EACHI
+16.01.2017 | http://stackoverflow.com/q/41684012/559784 | >=, by=.EACHI
