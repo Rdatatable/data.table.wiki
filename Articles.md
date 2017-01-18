@@ -63,6 +63,7 @@ Date | Title | Author
 [2015.04](http://www.information-management.com/blogs/Open-Source-Business-Intelligence-Evolution-Options-R-10026845-1.html) | Open Source Business Intelligence: Then and Now | Steve Miller
 [2015.04](https://procomun.wordpress.com/2015/04/14/mapping-flows-in-r-with-data-table-and-lattice/) | Mapping Flows in R with data.table and lattice | Oscar Perpiñán Lamigueiro
 [**2015.03**](http://www.openanalytics.eu/blog/need-processing-speed-datatable) | Need for Processing Speed: data.table | OpenAnalytics
+[2015.03](https://www.r-bloggers.com/getting-data-from-an-online-source/) | Getting Data From An Online Source |  Robert Norberg
 [**2015.02**](http://blog.datacamp.com/data-table-r-tutorial/) | A data.table R tutorial by DataCamp: intro to DT[i, j, by] | DataCamp
 [**2015.02**](http://www.magesblog.com/2015/02/minimal-examples-help.html) | Minimal example for joining data.tables | Markus Gesmann
 [2015.01](http://www.gettinggeneticsdone.com/2015/01/microbenchmark-package-r-compare-runtime-r-expressions.html) | Using the microbenchmark package to compare the execution time of R expressions | Stephen Turner
