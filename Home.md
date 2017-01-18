@@ -47,8 +47,8 @@ See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.co
 
 Other features include : 
 
-* **fast and friendly file reader**: [fread](http://www.rdocumentation.org/packages/data.table/functions/fread). This accepts system commands directly such as grep, gunzip, etc.
-* **fast and parallelized file writer**: [fwrite](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/)
+* **fast and friendly file reader**: [`?fread`](http://www.rdocumentation.org/packages/data.table/functions/fread). It accepts system commands directly (such as `grep` and `gunzip`) and other [convenience features for _small_ data](https://github.com/Rdatatable/data.table/wiki/Convenience-features-of-fread).
+* **fast and parallelized file writer**: [`?fwrite`](http://www.rdocumentation.org/packages/data.table/functions/fwrite) announced [here] (http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/) and on CRAN in Nov 2016.
 * **parallelized row subsets** - See [this benchmark for timings](https://github.com/Rdatatable/data.table/issues/1660#issuecomment-212142342)
 * fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
 * fast add/update/delete columns **by reference** by group using no copies at all
