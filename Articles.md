@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.01](http://johnmackintosh.com/2017-01-15-taming-wild-spreadsheets/) | R to the Rescue | John Mackintosh
 [2016.12](http://blog.revolutionanalytics.com/2016/12/food-inspection-forecasting.html) | Using R to prevent food poisoning in Chicago | David Smith
 [2016.12](http://blog.h2o.ai/2016/12/behind-the-scenes-of-cran) | Behind the scenes of CRAN | Matt Dowle
 [2016.12](http://dirk.eddelbuettel.com/blog/2016/12/16/#nanotime_0.0.1) | nanotime 0.0.1: New package for Nanosecond Resolution Time for R | Dirk Eddelbuettel
