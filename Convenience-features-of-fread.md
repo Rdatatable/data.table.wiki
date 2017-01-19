@@ -83,3 +83,15 @@ The manual page `?fread` contains:
 > `select` Vector of column names or numbers to keep, drop the rest.
 
 > `drop` Vector of column names or numbers to drop, keep the rest.
+
+### 7. Empty lines, header and footer information are automatically detected and skipped
+
+This is done by starting on line 30 (by default) and searching upwards for the top of the regular tabular data. Particularly useful if you are reading a set of, say, 910 files and the header information varies in size at the top: `rbindlist(lapply(files,fread))` will automatically find the varying location of the header line for you and create a single `data.table` result stacking the 910 tables.
+
+The manual page `?fread` contains:
+
+> `autostart`  Any line number within the region of machine readable delimited text, by default 30. If the file is shorter or this line is empty (e.g. short files with trailing blank lines) then the last non empty line (with a non empty line above that) is used. This line and the lines above it are used to auto detect `sep`, `sep2` and the number of fields. It's extremely unlikely that `autostart` should ever need to be changed, we hope.
+
+### 8. Read any one of many different tables from a single file.
+
+Just set `autostart` to any line within the table you wish to extract. It searches up and down from that line to find the extent of that table. Blank lines around the table typical define its extent but any inconsistent number of fields (such as a header or footer) is also detected and considered an extent.
