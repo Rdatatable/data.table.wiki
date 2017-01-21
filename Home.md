@@ -36,7 +36,9 @@
 [![](/Rdatatable/data.table/wiki/pictures/USTV.png)](http://blog.revolutionanalytics.com/2016/12/food-inspection-forecasting.html) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
 [![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)<br>
 
-[![](/Rdatatable/data.table/wiki/pictures/kaggle.png)](https://www.kaggle.com/titericz/outbrain-click-prediction/giba1-data-table-is-cool-lb-0-63714/code)
+[![](/Rdatatable/data.table/wiki/pictures/kaggle.png)](https://www.kaggle.com/titericz/outbrain-click-prediction/giba1-data-table-is-cool-lb-0-63714/code)<br>
+
+[![](/Rdatatable/data.table/wiki/pictures/kaggle2.png)](https://ttvand.github.io/Winning-approach-of-the-Facebook-V-Kaggle-competition/)
 
 [![](/Rdatatable/data.table/wiki/pictures/syntax1.jpg)](https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanSatRdaysBudapest2016.pdf)<br>
 [![](/Rdatatable/data.table/wiki/pictures/syntax2.jpg)](https://youtu.be/Z0gZuh5xsuo?t=12s)
