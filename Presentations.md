@@ -1,5 +1,7 @@
 *2017.01* : New developments in the data.table package, Arun Srinivasan, [AmstRdam RUG](https://www.meetup.com/amst-R-dam/events/234963852/)<br>
 
+[![](/Rdatatable/data.table/wiki/pictures/arun-amsterdam-jan-20-2017.png)](talks/arun-amsterdam-jan-20-2017.pdf)
+
 *2016.09* : Data manipulation the #rdatatable way, Arun Srinivasan, [SatRdays Budapest](http://budapest.satrdays.org/#workshops)<br>
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609.jpg)](https://youtu.be/Z0gZuh5xsuo?t=12s)
 [![](/Rdatatable/data.table/wiki/pictures/DT_Budapest_201609_slides.png)](talks/ArunSrinivasanSatRdaysBudapest2016.pdf)
