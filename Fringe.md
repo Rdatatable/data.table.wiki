@@ -4,4 +4,5 @@ This page is experimental. Here we collect the fringe public comments related to
 [25 Dec 2014 Hadley Wickham on Hacker News](https://news.ycombinator.com/item?id=8795778)
 > Data tables are extremely fast but I think their concision makes it harder to learn and code that uses it is harder to read after you've written it. It's very reminiscent of APL.
 
-Our response:  See the [hacker news item](https://news.ycombinator.com/item?id=8795778) and [comparing dplyr to data.table](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) on Stack Overflow.
+Our response:  See the [hacker news item](https://news.ycombinator.com/item?id=8795778) and [comparing dplyr to data.table](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) on Stack Overflow.<br>
+The word _reminiscent_ was used to convey the notion _of-the-past_ and is meant as criticism.
