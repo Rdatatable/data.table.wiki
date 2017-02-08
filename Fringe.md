@@ -1,1 +1,7 @@
 This page is experimental. Here we collect the fringe public comments related to data.table, in date order. Fringe in the sense of [peripheral or extreme](http://www.dictionary.com/browse/fringe). These can often go quietly viral and gently sway a community over time. For those for who English is not their first language, [sarcasm](http://www.dictionary.com/browse/sarcasm) and [jest](http://www.dictionary.com/browse/jest) are powerful tools on display here. We have always added all articles we are aware of to the [[articles page | articles]] if they merely mention data.table (whether positive or negative) and will continue to do so. Even so, the sentiment of the articles page is overwhelming positive. The goal of this fringe page is to collect public comments (anything that is not an article, since that belongs on the articles page) with a bias towards the negative to aid potential new users in their quest to build a full unbiased picture of the data.table package.
+
+----
+[25 Dec 2014 Hadley Wickham on Hacker News](https://news.ycombinator.com/item?id=8795778)
+> Data tables are extremely fast but I think their concision makes it harder to learn and code that uses it is harder to read after you've written it. It's very reminiscent of APL.
+
+Our response:  See the [hacker news article](https://news.ycombinator.com/item?id=8795778) and [comparing dplyr to data.table](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) on Stack Overflow.
