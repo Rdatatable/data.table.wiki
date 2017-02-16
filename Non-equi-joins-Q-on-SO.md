@@ -55,3 +55,4 @@ Date | Link | Type
 13.01.2017 | http://stackoverflow.com/q/41637736/559784 | multiple conditions, nomatch=0L
 14.01.2017 | http://stackoverflow.com/q/41644471/559784 | range join, by=.EACHI
 16.01.2017 | http://stackoverflow.com/q/41684012/559784 | >=, by=.EACHI
+16.02.2017 | http://stackoverflow.com/q/42274151/559784 | non-equi join, by=.EACHI, multiple conditions
