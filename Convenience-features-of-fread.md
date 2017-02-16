@@ -92,7 +92,7 @@ The manual page `?fread` contains:
 
 > `autostart`  Any line number within the region of machine readable delimited text, by default 30. If the file is shorter or this line is empty (e.g. short files with trailing blank lines) then the last non empty line (with a non empty line above that) is used. This line and the lines above it are used to auto detect `sep`, `sep2` and the number of fields. It's extremely unlikely that `autostart` should ever need to be changed, we hope.
 
-### 8. Read any one of multiple tables present in a single file.
+### 8. Read any one of multiple tables present in a single file
 
 There are two ways provided to achieve this.
 
