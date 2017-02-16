@@ -92,6 +92,14 @@ The manual page `?fread` contains:
 
 > `autostart`  Any line number within the region of machine readable delimited text, by default 30. If the file is shorter or this line is empty (e.g. short files with trailing blank lines) then the last non empty line (with a non empty line above that) is used. This line and the lines above it are used to auto detect `sep`, `sep2` and the number of fields. It's extremely unlikely that `autostart` should ever need to be changed, we hope.
 
-### 8. Read any one of many different tables from a single file.
+### 8. Read any one of multiple tables present in a single file.
 
-Just set `autostart` to any line within the table you wish to extract. It searches up and down from that line to find the extent of that table. Blank lines around the table typical define its extent but any inconsistent number of fields (such as a header or footer) is also detected and considered an extent.
+There are two ways provided to achieve this.
+
+1. Set `autostart=` to any line number within the table you wish to extract. It searches up and down from that line to find the extent of that table. Blank lines around the table typical define its extent but any inconsistent number of fields (such as a header or footer) is also detected and considered an extent.
+
+2. Set `skip=` to a character string found anywhere within the table's header row you wish to start on. This could be a column name unique to that table, or a string anywhere on the line just before it.
+
+The manual page `?fread` contains:
+
+> `skip="string"` searches for `"string"` in the file (e.g. a substring of the column names row) and starts on that line (inspired by read.xls in package gdata).
