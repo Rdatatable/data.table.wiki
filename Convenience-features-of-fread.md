@@ -84,15 +84,51 @@ The manual page `?fread` contains:
 
 > `drop` Vector of column names or numbers to drop, keep the rest.
 
-### 7. Empty lines, header and footer information are automatically detected and skipped
+### 7. Empty lines and header text is automatically detected and skipped by default
 
-This is done by starting on line 30 (by default) and searching upwards for the top of the regular tabular data. Particularly useful if you are reading a set of, say, 910 files and the header information varies in size at the top: `rbindlist(lapply(files,fread))` will automatically find the varying location of the header line for you and create a single `data.table` result stacking the 910 tables.
+This is done by starting on line 30 (by default) and searching upwards for the top of the regular tabular data. Particularly useful if you are reading a set of, say, 910 files and the header information varies in size at the top: `rbindlist(lapply(files,fread))` will automatically find the _varying_ location of the header line for you and create a single `data.table` result stacking the 910 tables.
 
 The manual page `?fread` contains:
 
 > `autostart`  Any line number within the region of machine readable delimited text, by default 30. If the file is shorter or this line is empty (e.g. short files with trailing blank lines) then the last non empty line (with a non empty line above that) is used. This line and the lines above it are used to auto detect `sep`, `sep2` and the number of fields. It's extremely unlikely that `autostart` should ever need to be changed, we hope.
 
-### 8. Read any one of multiple tables present in a single file
+### 8. Footer information is automatically discarded with warning
+
+The known common case is the `"Rowcount: <n>"` trailing line that SQL select statements tend to emit. Consider the following input. 
+```
+A,B
+1,3
+2,4
+Rowcount: 2
+```
+
+`data.table::fread` returns the correct result, with warning about the footer being disarded.
+```
+> fread("A,B\n1,3\n2,4\nRowcount: 2\n")
+   A B
+1: 1 3
+2: 2 4
+Warning message:
+In fread("A,B\n1,3\n2,4\nRowcount: 2\n") :
+  Stopped reading at line 4 but text exists afterwards (discarded): Rowcount: 2
+```
+
+`readr::read_csv` does not appear to detect the footer. It treats the first column as character to fit the footer into the first column.
+```
+> read_csv("A,B\n1,3\n2,4\nRowcount: 2\n")
+Warning: 1 parsing failure.
+row col  expected    actual
+  3  -- 2 columns 1 columns
+
+# A tibble: 3 × 2
+            A     B
+        <chr> <int>
+1           1     3
+2           2     4
+3 Rowcount: 2    NA
+```
+
+### 9. Read any one of multiple tables present in a single file
 
 There are two ways provided to achieve this.
 
