@@ -10,7 +10,8 @@
   <a   href="http://codecov.io/github/Rdatatable/data.table?branch=master">
   <img  src="http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master"></a>
 
-  <img  src="http://cranlogs.r-pkg.org/badges/data.table">
+  <a   href="https://www.rdocumentation.org/trends">
+  <img  src="http://cranlogs.r-pkg.org/badges/data.table"></a>
 
   <a   href="http://depsy.org/package/r/data.table">
   <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"]</a>
