@@ -139,3 +139,15 @@ There are two ways provided to achieve this.
 The manual page `?fread` contains:
 
 > `skip="string"` searches for `"string"` in the file (e.g. a substring of the column names row) and starts on that line (inspired by read.xls in package gdata).
+
+### 10. Automatic quote escape method detection including no-escape
+
+You do not have to state whether quotes have been doubled or escaped. The large sample (see point 3 above) is used to automatically detect this. If the large sample cannot determine this and an escaped quote occurs outside the sample, then by then the number of columns is known for sure (from the large sample) and if that determines which escape was used unambiguously, then that determines it. This saves the user from experiencing a failed load and then needing to rerun with the correct manual control arguments at best, or having to edit the file by hand at worst. This can be especially time consuming and frustrating if the quoted field occurs near the end of a large file which takes time to load, or in a file at the end of a list of files which takes time to load.
+
+If fields have been quoted because the source system realized that the separator or newline is present within the field but any quotes present as well were not escaped at all, then `fread` is able to cope with this. From v1.10.6, provided the whole file is readable with the same rule and the same number of columns unambiguously.
+
+If fields were not quoted because no separators or newlines are present in the field but a quote is present in the field at the beginning, then `fread` is able to realize this is not really a quoted field. From v1.10.6, provided the whole file is readable with the same rule and the same number of columns unambiguously.
+
+The principle deployed is the presumption that the file is complete and correct according to some rule. Computers are computers and they simply don't insert quotes or escapes willy nilly. `fread` aims to mimic what we humans do when eyeballing the file: we look at a sample and look at the pattern. Almost all input files we have seen that are not [RFC4180](https://www.ietf.org/rfc/rfc4180.txt) compliant, are actually unambiguously readable.
+
+This ability does not apply when `fill=TRUE`. When `fill=TRUE`, the file must be RFC4180 compliant (in particular with regard to quotes and escapes) other than each row does not have to contain the same number of columns (since that's the point of `fill=TRUE`). It is the fact that every row has the same number of columns that allows `fread` to disambiguate non-RFC4180 files when `fill=FALSE`; the most common and default usage of `fread`.
