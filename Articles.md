@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.03](http://blog.appsilondatascience.com/rstats/2017/03/02/r-fast-lookup.html) | Fast data lookups in R: dplyr vs data.table | Marek Rogala
 [2017.01](https://www.r-bloggers.com/fst-fast-serialization-of-r-data-frames/) | fst: Fast serialization of R data frames | David Smith
 [2017.01](http://www.fstpackage.org/) | fst: Lightning Fast Serialization of Data Frames | Mark Klik
 [2017.01](http://johnmackintosh.com/2017-01-15-taming-wild-spreadsheets/) | R to the Rescue | John Mackintosh
