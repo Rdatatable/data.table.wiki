@@ -44,10 +44,12 @@ The manual page `?fread` contains :
 Some files start off with blanks or zeros in some columns which only become populated later in the file. For this reason `fread` doesn't just look at the top of the file but it jumps to 10 equally spaced points in the file including the very end and reads 100 rows from each point. It is possible to jump directly to these points efficiently because `fread` uses the operating system's `mmap` which does not need to read from the beginning of the file to get to a particular point. Before v1.9.8 it used to read only the top 5, middle 5 and bottom 5 rows. The increase from 15 to 1,000 rows used for type detection is not expected to add any noticeable overhead because even 1,000 rows is not very large.
 
 The manual page `?fread` contains : 
-> A sample of 1,000 rows is used to determine column types (100 rows from 10 points). The lowest type for each column is chosen from the ordered list: logical, integer, integer64, double, character. This enables fread to allocate exactly the right number of rows, with columns of the right type, up front once. The file may of course still contain data of a higher type in rows outside the sample. In that case, the column types are bumped mid read and the data read on previous rows is coerced. Setting verbose=TRUE reports the line and field number of each mid read type bump, and how long this type bumping took (if any).
+> A sample of 1,000 rows is used to determine column types: 100 rows from 10 points including the middle and very end. If the jump lands inside a quoted field containing newlines, each newline is tested until 5 lines are found following it with the expected number of fields. The lowest type for each column is chosen from the ordered list: `logical`, `integer`, `integer64`, `double`, `character`. This enables `fread` to allocate enough rows, with columns of the right type, up front once for efficiency. Rarely, the file may contain data of a higher type in rows outside the large sample. In this event `fread` will report the first such value from all such columns and be helpful in suggesting how to set `colClasses` in a single rerun.
 
+### 4. Early return in the case of errors
+Since the large sample includes the very end of the file, errors at the end (e.g., an inconsistent number of columns, a mangled footer or the last field having an opening quote but no closing quote) are detected and reported almost instantly. It isn't necessary to wait a long time for the whole file to be read before reaching an error at the end.
 
-### 4. Reading SQL insert scripts
+### 5. Reading SQL insert scripts
 There is no built-in feature for reading SQL insert scripts but they are easily handled with command line pre-processing. For example, given SQL insert script `insert_script.sql`:
 ```sql
 INSERT INTO tbl VALUES (1, 'asd', 923123123, 'zx');
@@ -64,7 +66,7 @@ fread('awk -F\' *[(),]+ *\' -v OFS=, \'{for (i=2;i<NF;i++) printf "%s%s", ($i=="
 ```
 
 
-### 5. `integer64` support
+### 6. `integer64` support
 `fread` automatically detects large integers (> 2^31) and reads them as type `integer64` from the `bit64` package. This retains full precision by storing the integers as true and accurate integers. This default behaviour can be overridden on a per-column basis using the `colClasses` argument, for all columns in the call to `fread` using its `integer64` argument, or _always_ by setting `options(datatable.integer64="double")` or `options(datatable.integer64="character")`.
 
 The manual page `?fread` contains:
@@ -74,7 +76,7 @@ To know that the default can be changed globally (e.g. in your personal .Rprofil
 > `integer64=getOption("datatable.integer64")        # default: "integer64"`
 
 
-### 6. `drop` columns by name or number, as well as `select` by name or number
+### 7. `drop` columns by name or number, as well as `select` by name or number
 
 Rather than read all columns in to R (using up memory) only to use a subset of columns in your analysis, you can use these arguments to tell `fread` to skip over a set of columns.  If you only have a few to discard, it's easier to just `drop` those. Easier because you don't have to type out the columns to keep or think how to write an R expression that correctly results in the columns to keep. `fread` will warn you if you specify a column that isn't present in the file. You use either `select` or `drop` but not both at the same time.
 
@@ -84,7 +86,7 @@ The manual page `?fread` contains:
 
 > `drop` Vector of column names or numbers to drop, keep the rest.
 
-### 7. Empty lines and header text is automatically detected and skipped by default
+### 8. Empty lines and header text is automatically detected and skipped by default
 
 This is done by starting on line 30 (by default) and searching upwards for the top of the regular tabular data. Particularly useful if you are reading a set of, say, 910 files and the header information varies in size at the top: `rbindlist(lapply(files,fread))` will automatically find the _varying_ location of the header line for you and create a single `data.table` result stacking the 910 tables.
 
@@ -92,7 +94,7 @@ The manual page `?fread` contains:
 
 > `autostart`  Any line number within the region of machine readable delimited text, by default 30. If the file is shorter or this line is empty (e.g. short files with trailing blank lines) then the last non empty line (with a non empty line above that) is used. This line and the lines above it are used to auto detect `sep`, `sep2` and the number of fields. It's extremely unlikely that `autostart` should ever need to be changed, we hope.
 
-### 8. Footer information is automatically discarded with warning
+### 9. Footer information is automatically discarded with warning
 
 The known common case is the `"Rowcount: <n>"` trailing line that SQL select statements tend to emit. Consider the following input. 
 ```
@@ -128,7 +130,7 @@ row col  expected    actual
 3 Rowcount: 2    NA
 ```
 
-### 9. Read any one of multiple tables present in a single file
+### 10. Read any one of multiple tables present in a single file
 
 There are two ways provided to achieve this.
 
@@ -140,7 +142,7 @@ The manual page `?fread` contains:
 
 > `skip="string"` searches for `"string"` in the file (e.g. a substring of the column names row) and starts on that line (inspired by read.xls in package gdata).
 
-### 10. Automatic quote escape method detection including no-escape
+### 11. Automatic quote escape method detection including no-escape
 
 You do not have to state whether quotes have been doubled or escaped. The large sample (see point 3 above) is used to automatically detect this. If the large sample cannot determine this and an escaped quote occurs outside the sample, then by then the number of columns is known for sure (from the large sample) and if that determines which escape was used unambiguously, then that determines it. This saves the user from experiencing a failed load and then needing to rerun with the correct manual control arguments at best, or having to edit the file by hand at worst. This can be especially time consuming and frustrating if the quoted field occurs near the end of a large file which takes time to load, or in a file at the end of a list of files which takes time to load.
 
