@@ -33,11 +33,12 @@ The manual page `?fread` contains :
 On Windows we recommend [Cygwin](https://www.cygwin.com/) (run one .exe to install) which includes the command line tools such as `grep`. In March 2016, Microsoft [announced](http://www.hanselman.com/blog/DevelopersCanRunBashShellAndUsermodeUbuntuLinuxBinariesOnWindows10.aspx) they will include these tools in Windows 10 natively. On Linux and Mac they have always been included in the operating system. You can find many examples and tutorials online about command line tools. We recommend [Data Science at the Command Line](http://shop.oreilly.com/product/0636920032823.do). Some advantages of this approach were highlighted in slides 10-12 [here](http://www.slideshare.net/0xdata/the-joys-of-clean-data-with-matt-dowle/10).
 
 
-### 2. Automatic separator detection
+### 2. Automatic separator and skip detection
 Given a tab, comma, pipe, space, colon or semi-colon delimited file, you don't need to find or remember the function name or argument name to use. `fread` is a single command that will look at its input and observe the separator for you.  All you as the user has to do is pass the file name to the function.  The rest is done for you.  Of course, if you do wish to override the separator, or use a very unusual one, you can pass it to the `sep=` parameter.
 
 The manual page `?fread` contains : 
-> `sep`  The separator between columns. Defaults to the character in the set [,\t |;:] that separates the sample of rows into the most number of lines with the same number of fields.
+> `sep`  The separator between columns. Defaults to the character in the set `[,\t |;:]` that separates the sample of rows into the most number of lines with the same number of fields. The first row with this number of fields is taken as column names if every field on this row is type character, otherwise as data and default column names (V1, V2, etc) are assigned.
+
 
 ### 3. High quality automatic column type detection
 Some files start off with blanks or zeros in some columns which only become populated later in the file. For this reason `fread` doesn't just look at the top of the file but it jumps to 10 equally spaced points in the file including the very end and reads 100 rows from each point. It is possible to jump directly to these points efficiently because `fread` uses the operating system's `mmap` which does not need to read from the beginning of the file to get to a particular point. Before v1.9.8 it used to read only the top 5, middle 5 and bottom 5 rows. The increase from 15 to 1,000 rows used for type detection is not expected to add any noticeable overhead because even 1,000 rows is not very large.
@@ -45,8 +46,10 @@ Some files start off with blanks or zeros in some columns which only become popu
 The manual page `?fread` contains : 
 > A sample of 1,000 rows is used to determine column types: 100 rows from 10 points including the middle and very end. If the jump lands inside a quoted field containing newlines, each newline is tested until 5 lines are found following it with the expected number of fields. The lowest type for each column is chosen from the ordered list: `logical`, `integer`, `integer64`, `double`, `character`. This enables `fread` to allocate enough rows, with columns of the right type, up front once for efficiency. Rarely, the file may contain data of a higher type in rows outside the large sample. In this event `fread` will report the first such value from all such columns and be helpful in suggesting how to set `colClasses` in a single rerun.
 
+
 ### 4. Early return in the case of errors
 Since the large sample includes the very end of the file, errors at the end (e.g., an inconsistent number of columns, a mangled footer or the last field having an opening quote but no closing quote) are detected and reported almost instantly. It isn't necessary to wait a long time for the whole file to be read before reaching an error at the end.
+
 
 ### 5. Reading SQL insert scripts
 There is no built-in feature for reading SQL insert scripts but they are easily handled with command line pre-processing. For example, given SQL insert script `insert_script.sql`:
@@ -76,7 +79,6 @@ To know that the default can be changed globally (e.g. in your personal .Rprofil
 
 
 ### 7. `drop` columns by name or number, as well as `select` by name or number
-
 Rather than read all columns in to R (using up memory) only to use a subset of columns in your analysis, you can use these arguments to tell `fread` to skip over a set of columns.  If you only have a few to discard, it's easier to just `drop` those. Easier because you don't have to type out the columns to keep or think how to write an R expression that correctly results in the columns to keep. `fread` will warn you if you specify a column that isn't present in the file. You use either `select` or `drop` but not both at the same time.
 
 The manual page `?fread` contains:
@@ -85,16 +87,8 @@ The manual page `?fread` contains:
 
 > `drop` Vector of column names or numbers to drop, keep the rest.
 
-### 8. Empty lines and header text is automatically detected and skipped by default
 
-This is done by starting on line 30 (by default) and searching upwards for the top of the regular tabular data. Particularly useful if you are reading a set of, say, 910 files and the header information varies in size at the top: `rbindlist(lapply(files,fread))` will automatically find the _varying_ location of the header line for you and create a single `data.table` result stacking the 910 tables.
-
-The manual page `?fread` contains:
-
-> `autostart`  Any line number within the region of machine readable delimited text, by default 30. If the file is shorter or this line is empty (e.g. short files with trailing blank lines) then the last non empty line (with a non empty line above that) is used. This line and the lines above it are used to auto detect `sep`, `sep2` and the number of fields. It's extremely unlikely that `autostart` should ever need to be changed, we hope.
-
-### 9. Footer information is automatically discarded with warning
-
+### 8. Footer information is automatically discarded with warning
 The known common case is the `"Rowcount: <n>"` trailing line that SQL select statements tend to emit. Consider the following input. 
 ```
 A,B
@@ -129,19 +123,13 @@ row col  expected    actual
 3 Rowcount: 2    NA
 ```
 
-### 10. Read any one of multiple tables present in a single file
-
-There are two ways provided to achieve this.
-
-1. Set `autostart=` to any line number within the table you wish to extract. It searches up and down from that line to find the extent of that table. Blank lines around the table typical define its extent but any inconsistent number of fields (such as a header or footer) is also detected and considered an extent.
-
-2. Set `skip=` to a character string found anywhere within the table's header row you wish to start on. This could be a column name unique to that table, or a string anywhere on the line just before it.
-
+### 9. Skip to a sub-table's header row by searching for a substring of its column names
 The manual page `?fread` contains:
 
 > `skip="string"` searches for `"string"` in the file (e.g. a substring of the column names row) and starts on that line (inspired by read.xls in package gdata).
 
-### 11. Automatic quote escape method detection including no-escape
+
+### 10. Automatic quote escape method detection including no-escape
 
 You do not have to state whether quotes have been doubled or escaped. The large sample (see point 3 above) is used to automatically detect this. If the large sample cannot determine this and an escaped quote occurs outside the sample, then by then the number of columns is known for sure (from the large sample) and if that determines which escape was used unambiguously, then that determines it. This saves the user from experiencing a failed load and then needing to rerun with the correct manual control arguments at best, or having to edit the file by hand at worst. This can be especially time consuming and frustrating if the quoted field occurs near the end of a large file which takes time to load, or in a file at the end of a list of files which takes time to load.
 
