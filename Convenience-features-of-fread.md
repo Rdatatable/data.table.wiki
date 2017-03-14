@@ -37,8 +37,7 @@ On Windows we recommend [Cygwin](https://www.cygwin.com/) (run one .exe to insta
 Given a tab, comma, pipe, space, colon or semi-colon delimited file, you don't need to find or remember the function name or argument name to use. `fread` is a single command that will look at its input and observe the separator for you.  All you as the user has to do is pass the file name to the function.  The rest is done for you.  Of course, if you do wish to override the separator, or use a very unusual one, you can pass it to the `sep=` parameter.
 
 The manual page `?fread` contains : 
-> `sep`  The separator between columns. Defaults to the first character in the set [,\t |;:] that exists on line autostart outside quoted ("") regions, and separates the rows above autostart into a consistent number of fields too.
-
+> `sep`  The separator between columns. Defaults to the character in the set [,\t |;:] that separates the sample of rows into the most number of lines with the same number of fields.
 
 ### 3. High quality automatic column type detection
 Some files start off with blanks or zeros in some columns which only become populated later in the file. For this reason `fread` doesn't just look at the top of the file but it jumps to 10 equally spaced points in the file including the very end and reads 100 rows from each point. It is possible to jump directly to these points efficiently because `fread` uses the operating system's `mmap` which does not need to read from the beginning of the file to get to a particular point. Before v1.9.8 it used to read only the top 5, middle 5 and bottom 5 rows. The increase from 15 to 1,000 rows used for type detection is not expected to add any noticeable overhead because even 1,000 rows is not very large.
