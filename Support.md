@@ -1,7 +1,11 @@
 
+ONLY contact a project member directly (e.g. using email or twitter) if and only if : 
+* you have already raised a question on Stack Overflow or issue on Github and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails or tweets.
+* you are unable to raise a public question or issue (please tell us why not) or require enterprise support.
+
 #### Required steps
 
-When asking on Stack Overflow, filing a new bug report/feature request on GitHub, or posting to datatable-help, the following steps are required. Please :
+When asking on Stack Overflow or filing a new bug report/feature request on GitHub, the following steps are required please.
 
 1. Read **[how to ask](http://stackoverflow.com/help/how-to-ask)**.
 2. Read **[how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html)**.
@@ -14,10 +18,6 @@ When asking on Stack Overflow, filing a new bug report/feature request on GitHub
 9. What is your R version, and data.table version? Better to post the `sessionInfo()` output.
 
 In addition to the above mandatory steps, any additional information is most definitely welcome!
-
-ONLY contact a project member directly (e.g. using email or twitter) if and only if : 
-* you have already raised a question or issue and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails or tweets.
-* you are unable to raise a public question or issue (please tell us why not), or require enterprise support.
 
 #### Top 3 mistakes
 
