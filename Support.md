@@ -3,6 +3,8 @@ ONLY contact a project member directly (e.g. using email or twitter) if and only
 * you have already raised a question on Stack Overflow or issue on Github and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention.  We welcome such emails or tweets.
 * you are unable to raise a public question or issue (please tell us why not) or require enterprise support.
 
+Please do not post to r-help about data.table. r-help is not supposed to be used for package support otherwise it would get swamped. Use the [\[data.table\]](http://stackoverflow.com/questions/tagged/data.table) tag on Stack Overflow or the project's [issue tracker](https://github.com/Rdatatable/data.table/issues).
+
 #### Required steps
 
 When asking on Stack Overflow or filing a new bug report/feature request on GitHub, the following steps are required please.
