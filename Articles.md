@@ -5,6 +5,7 @@ Date | Title | Author
 [2017.03](http://blog.appsilondatascience.com/rstats/2017/03/02/r-fast-lookup.html) | Fast data lookups in R: dplyr vs data.table | Marek Rogala
 [2017.02](http://dsnotes.com/post/2017-02-07-large-data-feature-hashing-and-online-learning-part-2/) | Fitting logistic regression on 100gb dataset on a laptop | Dmitriy Selivanov
 [2017.02](http://dsnotes.com/post/2017-01-27-lessons-learned-from-outbrain-click-prediction-kaggle-competition/) | Large data, feature hashing and online learning | Dmitriy Selivanov
+[2017.01](https://cran.r-project.org/web/packages/xgboost/vignettes/discoverYourData.html) | Discover your data (XGBoost vignette) | Tianqi Chen, Tong He, Michaël Benesty, Yuan Tang
 [2017.01](https://www.r-bloggers.com/fst-fast-serialization-of-r-data-frames/) | fst: Fast serialization of R data frames | David Smith
 [2017.01](http://www.fstpackage.org/) | fst: Lightning Fast Serialization of Data Frames | Mark Klik
 [2017.01](http://johnmackintosh.com/2017-01-15-taming-wild-spreadsheets/) | R to the Rescue | John Mackintosh
