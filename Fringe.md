@@ -5,7 +5,7 @@ This page is experimental. Here we collect the fringe public comments related to
 [24 Mar 2017 @statquant on Twitter](https://twitter.com/statquant/status/845421270896402432)
 > @MattDowle is up to another bloody benchmark, #python stocks are tumbling down
 
-The word "bloody" is used in a negative connotation to convey that benchmarking is not appreciated by them. After the comma is sarcasm. It is a [jibe](http://www.wikidiff.com/jibe/taunt). Anyway, if you ever need row-wise recursive updates within group, then take a look at the [S.O. answer](http://stackoverflow.com/a/41891693/403310) which shows how to reduce 19.2s to 0.27s using data.table together with Rcpp.
+The word "bloody" is used in a negative connotation to convey that benchmarking is not appreciated by them. After the comma is sarcasm. It is a [jibe](http://www.wikidiff.com/jibe/taunt). Anyway, if you ever need row-wise recursive updates within group, then take a look at the [S.O. answer](http://stackoverflow.com/a/41891693/403310) which shows how to reduce 19.2s to 0.27s using data.table together with Rcpp. My question was answered and [here](https://twitter.com/clarkfitzg/status/845436714394923008) is how to do similar in Python.
 
 ----
 
