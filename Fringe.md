@@ -5,7 +5,7 @@ This page is experimental. Here we collect the fringe public comments related to
 [24 Mar 2017 @statquant on Twitter](https://twitter.com/statquant/status/845421270896402432)
 > @MattDowle is up to another bloody benchmark, #python stocks are tumbling down
 
-The word "bloody" is used in a negative connotation to convey that benchmarking is not appreciated by them. What kind of science is it when we don't compare our tools? If you ever need row-wise recursive updates within group, then take a look at the [S.O. answer](http://stackoverflow.com/a/41891693/403310) which shows how to reduce 19.2s to 0.27s in R using data.table together with Rcpp.
+The word "bloody" is used in a negative connotation to convey that benchmarking is not appreciated by them. If you ever need row-wise recursive updates within group, then take a look at the [S.O. answer](http://stackoverflow.com/a/41891693/403310) which shows how to reduce 19.2s to 0.27s in R using data.table together with Rcpp.
 
 ----
 
