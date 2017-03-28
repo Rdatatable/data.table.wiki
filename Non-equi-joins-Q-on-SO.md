@@ -56,3 +56,6 @@ Date | Link | Type
 14.01.2017 | http://stackoverflow.com/q/41644471/559784 | range join, by=.EACHI
 16.01.2017 | http://stackoverflow.com/q/41684012/559784 | >=, by=.EACHI
 16.02.2017 | http://stackoverflow.com/q/42274151/559784 | non-equi join, by=.EACHI, multiple conditions
+16.03.2017 | http://stackoverflow.com/q/42833132/559784 | non-equi join, by=.EACHI, multiple conditions
+24.03.2017 | http://stackoverflow.com/a/42994872/559784 | range join
+28.03.2017 | http://stackoverflow.com/q/43072063/559784 | non-equi join, by=.EACHI, allow.cartesian=TRUE, FR
