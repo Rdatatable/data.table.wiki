@@ -60,8 +60,11 @@ brew update && brew install llvm
 Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
 
 ```bash
-CC=/usr/local/opt/llvm/bin/clang -fopenmp
+CC=/usr/local/opt/llvm/bin/clang
 CXX=/usr/local/opt/llvm/bin/clang++
+# -O3 should be faster than -O2 level optimisation which is default ..
+CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -fopenmp -pipe
+CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -fopenmp -pipe
 LDFLAGS=-L/usr/local/opt/gettext/lib -L/usr/local/opt/llvm/lib
 CPPFLAGS=-I/usr/local/opt/gettext/include -I/usr/local/opt/llvm/include
 ```
