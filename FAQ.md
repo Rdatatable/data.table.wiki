@@ -1,2 +1,2 @@
-R data.table FAQ vignette has been already moved to Rmarkdown format and can be found [here](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html).  
-It is also shipped together with data.table package, so can be accessed locally using `vignette("datatable-faq", package="data.table")`.  
+R data.table FAQ vignette has been converted to Rmarkdown format and can be found [here](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html).  
+It is also shipped together with `data.table` package, so it can be accessed locally using `vignette("datatable-faq", package="data.table")`.  
