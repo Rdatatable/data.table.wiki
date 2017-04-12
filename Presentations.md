@@ -4,6 +4,10 @@
 2017.04.11  Parallel fread and other news from data.table, Matt Dowle, [Bay Area RUG](https://www.meetup.com/R-Users/events/238421170/)
 
 ---
+*2017.04* : data.table power hour, [SQLBits](http://sqlbits.com)
+
+[![](https://github.com/stephlocke/lazyCDN/blob/master/datatablecover.png)](http://stephlocke.info/Rtraining/datatablepowerhour.html#/)
+
 
 *2017.01* : New developments in the data.table package, Arun Srinivasan, [AmstRdam RUG](https://www.meetup.com/amst-R-dam/events/234963852/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/arun-amsterdam-jan-20-2017.png)](talks/arun-amsterdam-jan-20-2017.pdf)
