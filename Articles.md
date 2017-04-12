@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.04](http://blog.appsilondatascience.com/rstats/2017/04/11/fast-data-load.html) | Fast data loading from files to R | Olga Mierzwa-Sulima
 [2017.03](http://blog.appsilondatascience.com/rstats/2017/03/02/r-fast-lookup.html) | Fast data lookups in R: dplyr vs data.table | Marek Rogala
 [2017.02](http://dsnotes.com/post/2017-02-07-large-data-feature-hashing-and-online-learning-part-2/) | Fitting logistic regression on 100gb dataset on a laptop | Dmitriy Selivanov
 [2017.02](http://dsnotes.com/post/2017-01-27-lessons-learned-from-outbrain-click-prediction-kaggle-competition/) | Large data, feature hashing and online learning | Dmitriy Selivanov
