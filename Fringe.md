@@ -7,7 +7,7 @@ Or, in other words, a problem shared is a problem halved.
 [25 April 2017 Adam T. Austin‏ on Twitter](https://twitter.com/just_add_data/status/856561367662440448)
 > Collaborating with someone who uses data.table. My loyalty to the #tidyverse grows greater by the second... cc @hadleywickham #rstats
 
-This was copied to #rstats, retweeted by Hadley and intended to be widely seen. Is it not pleasant to be criticized publicly and to be denied the knowledge of why. Unfortunately this does work and it does sway a community. Perhaps the tweeter or his collaborator have misunderstood something - we will never know. Replying to ask risks escalating and taking even more time. Time I can't make.
+This was copied to #rstats, retweeted by Hadley and intended to be widely seen. It is not pleasant to be criticized publicly and to be denied the knowledge of why. Unfortunately this does work and it does sway a community. Perhaps the tweeter or his collaborator have misunderstood something - we will never know. Replying to ask risks escalating and taking even more time. Time I can't make.
 
 ----
 
