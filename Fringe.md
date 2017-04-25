@@ -29,5 +29,5 @@ The word _reminiscent_ was used to convey the notion _of-the-past_ and is meant 
 [26 Jun 2014 Hadley Wickham on Stack Overflow](http://stackoverflow.com/a/24428572/403310)
 > Also read.csv() reads everything into a big character matrix and then modifies that, does fread() do the same thing? In fastread we guess column types and then coerce as we go to avoid a complete copy of the df.
 
-The Stack Overflow question is "Reason behind speed of fread in data.table package in R" and an implicit compliment to data.table. That's the context. The comment starts by asking a question which is already clear in the answer: "notice that [fread] skips straight to the middle and the end of the file to make a much better guess of the column types (although in this case the top 5 were enough)."  Asking that question is a subtle way to i) create doubt about `fread` and ii) announce his new `fastread` package which had not been known before that. `fastread` subsequently became `readr`.
+The Stack Overflow question is "Reason behind speed of fread in data.table package in R" and an implicit compliment to data.table. That's the context. The comment is a subtle way to i) create doubt about `fread` and ii) announce his new `fastread` package which had not been known before that. `fastread` subsequently became `readr`.
 
