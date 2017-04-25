@@ -9,6 +9,11 @@ Or, in other words, a problem shared is a problem halved.
 
 This was copied to #rstats, retweeted by Hadley and intended to be widely seen. It is not pleasant to be criticized publicly and to be denied the knowledge of why. Unfortunately this does work and it does sway a community. Perhaps the tweeter or his collaborator have misunderstood something - we will never know. Replying to ask risks escalating and taking even more time. Time I can't make.
 
+My response was to retweet this one from earlier in the month. I hadn't felt it was appropriate to retweet that before. Silly, isn't it.<br>
+[8 April 2017 Thọ Duy Nguyễn‏ on Twitter](https://twitter.com/cd_nhac_us_uk/status/850701293773389824)
+> back to data.table after a long time with dplyr #rstats
+
+
 ----
 
 [24 Mar 2017 @statquant on Twitter](https://twitter.com/statquant/status/845421270896402432)
