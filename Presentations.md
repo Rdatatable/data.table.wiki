@@ -8,7 +8,7 @@
 [![](/Rdatatable/data.table/wiki/pictures/BARUG_201704_slides.png)](talks/BARUG_201704_ParallelFread.pdf)
 
 *2017.04* : data.table power hour, [SQLBits](http://sqlbits.com)<br>
-[![](https://github.com/stephlocke/lazyCDN/blob/master/datatablecover.png)](http://stephlocke.info/Rtraining/datatablepowerhour.html#/)
+[![](https://github.com/stephlocke/lazyCDN/blob/master/datatablecover.png)](http://snip.ly/h4o6v)
 
 *2017.01* : New developments in the data.table package, Arun Srinivasan, [AmstRdam RUG](https://www.meetup.com/amst-R-dam/events/234963852/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/arun-amsterdam-jan-20-2017.png)](talks/arun-amsterdam-jan-20-2017.pdf)
