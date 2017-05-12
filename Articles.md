@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.05](http://kbroman.org/blog/2017/05/11/reading/writing-biggish-data-revisited/) | Reading/writing biggish data, revisited | Karl Broman
 [2017.05](http://www.win-vector.com/blog/2017/05/dplyr-in-context/#comment-66533) | dplyr in context | John Mount
 [2017.05](http://r-posts.com/everyone-knows-that-loops-in-r-are-to-be-avoided-but-vectorization-is-not-always-possible/) | Everyone knows that loops in R are to be avoided but vectorization is not always possible | Keith Goldfeld
 [2017.04](http://blog.appsilondatascience.com/rstats/2017/04/11/fast-data-load.html) | Fast data loading from files to R | Olga Mierzwa-Sulima
