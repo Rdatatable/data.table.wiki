@@ -1,11 +1,11 @@
 ### HTML vignettes (NEW)
 
-1. [Introduction to data.table](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro.html)  
-2. [Reference semantics](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reference-semantics.html)  
-3. [Keys and fast binary search based subsets](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-keys-fast-subset.html)  
-4. [Secondary indices and auto indexing](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-secondary-indices-and-auto-indexing.html)    **<== NEW**
-5. [Efficient reshaping using data.tables](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-reshape.html)  
-6. [Frequently asked questions](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html)  
+1. [Introduction to data.table](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)  
+2. [Reference semantics](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-reference-semantics.html)  
+3. [Keys and fast binary search based subsets](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-keys-fast-subset.html)  
+4. [Secondary indices and auto indexing](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-secondary-indices-and-auto-indexing.html)    **<== NEW**
+5. [Efficient reshaping using data.tables](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-reshape.html)  
+6. [Frequently asked questions](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-faq.html)  
 
 ### Documentation and examples
 
