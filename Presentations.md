@@ -1,6 +1,7 @@
 
 *2017.07* : data.table for beginners (tutorial), Arun Srinivasan, [useR! Brussels](https://user2017.brussels/tutorials)<br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2017_Arun.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/useR2017_TutorialMaterial.png)](https://github.com/arunsrinivasan/user2017-data.table-tutorial)
 
 *2017.04* : Parallel fread and other news from data.table, Matt Dowle, [Bay Area RUG](https://www.meetup.com/R-Users/events/238421170/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/BARUG_201704_talk.png)
