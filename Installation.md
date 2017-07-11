@@ -36,10 +36,10 @@ If you install the latest version from GitHub and start using a new feature, you
 ### **Windows binaries**
 Windows users are recommended to install the Windows binary .zip for the development version of data.table by downloading the binary compiled during our Windows CI tests. You do not need to have any tools installed to compile it yourself because it has already been compiled for you. Visit [data.table on AppVeyor](https://ci.appveyor.com/project/Rdatatable/data-table). The two job names at the bottom are clickable. Click on the job containing "R_VERSION=release". On the next page, click the ARTIFACTS tab. Scroll down to the bottom and there you should see the `data.table_<ver>.zip` file. Download this .zip file to your Downloads folder.
 
-On Windows, when upgrading any package that uses compiled code, it appears to be important to close all R sessions before upgrading. This releases all locks that Windows holds on dlls. To be really sure, reboot too. Then open a new fresh R session. Some users have a `.Rprofile` file that automatically loads `data.table` whenever any R sessions starts. You probably do not have an `.Rprofile` file but *if* you do, *and* it loads any packages (which themselves might load `data.table`), either temporarily rename `.Rprofile` or pass `--vanilla` when starting R to stop it runnning `.Rprofile`.  Once you have a single fresh R session without data.table loaded, install the `data.table_<ver>.zip` file you downloaded using a menu in the R GUI that you use, or type the following command : 
+On Windows, when upgrading any package that uses compiled code, it appears to be important to close all R sessions before upgrading. This releases all locks that Windows holds on dlls. To be really sure, reboot too. Then open a new fresh R session. Some users have a `.Rprofile` file that automatically loads `data.table` whenever any R sessions starts. You probably do not have an `.Rprofile` file but *if* you do, *and* it loads any packages (which themselves might load `data.table`), either temporarily rename `.Rprofile` or pass `--vanilla` when starting R to stop it runnning `.Rprofile`.  Once you have a single fresh R session without data.table loaded, install the `data.table_<ver>.zip` file you downloaded using the menu in the R GUI that you use, or type the following command : 
 
 ```r
-install.packages("data.table_<ver>.zip",repos=NULL)
+install.packages("data.table_<ver>.zip", repos=NULL)
 ```
 
 To test your installation : 
