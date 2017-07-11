@@ -1,4 +1,4 @@
-## **v1.10.4 on CRAN 1 Feb 2017** ` `[Check status](https://cran.r-project.org/package=data.table)
+## **v1.10.4 on CRAN 1 Feb 2017**
 ```R
 install.packages("data.table")        # install it
 library(data.table)                   # load it
