@@ -97,6 +97,7 @@ Date | Title | Author
 [**2014.10**](http://blog.datacamp.com/data-analysis-the-data-table-way-introducing-datacamps-newest-course/) | Complete data.table tutorial: data analysis the data.table way | DataCamp
 [**2014.10**](http://www.information-management.com/blogs/data-table-university-10026160-1.html) | data.table University | Steve Miller
 [2014.10](http://www.magesblog.com/2014/10/visualising-seasonality-of-atlantic.html) | Visualising the seasonality of Atlantic windstorms | Markus Gesmann
+[2014.08](http://radar.oreilly.com/2014/08/scaling-up-data-frames.html) | Scaling up data frames | Ben Lorica
 [**2014.08**](http://www.wisdomandwonder.com/link/9024/data-table-for-r) | data.table for R | Grant Rettke
 [2014.08](http://www.joyofdata.de/blog/mongodb-state-of-the-r-rmongodb/) | MongoDB – State of the R | Raffael Vogler
 [**2014.08**](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/) | **VIDEO** Matt Dowle's data.table talk from useR! 2014 | Eduardo Ariño de la Rubia
