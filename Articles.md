@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.08](http://dirk.eddelbuettel.com/blog/2017/08/03/#r_for_system_administration) | R for System Adminstration | Dirk Eddelbuettel
 [**2017.06**](http://www.r-exercises.com/2017/06/29/data-manipulation-with-data-table-part-2/) | Data Manipulation with data.table (part 2) | Biswarup Ghosh
 [2017.06](https://blog.dominodatalab.com/zillow-kaggle/) | Improving Zillow’s Zestimate with 36 Lines of Code |  Eduardo Ariño de la Rubia
 [**2017.06**](http://www.r-exercises.com/2017/06/15/data-manipulation-with-data-table-part-1/) | Data Manipulation with data.table (part 1) | Biswarup Ghosh
