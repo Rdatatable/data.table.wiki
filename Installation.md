@@ -43,16 +43,16 @@ Linux users usually have all tools already installed by default. Mac users will 
 From a clean session (make sure data.table package isn't loaded):
 
 ```R
-remove.packages("data.table")                         # First remove the current version
+remove.packages("data.table")
 install.packages("data.table", type = "source",
-    repos = "http://Rdatatable.github.io/data.table") # Then install devel version
+    repos = "http://Rdatatable.github.io/data.table")
 ```
 
 If you would like to revert back to CRAN version, from a clean session, do:
 
 ```R
-remove.packages("data.table")         # First remove the current version
-install.packages("data.table")        # Then reinstall the CRAN version
+remove.packages("data.table")
+install.packages("data.table")
 ```
 
 **Why `install.packages` above rather than `devtools::install_github`**
