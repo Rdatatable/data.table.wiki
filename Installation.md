@@ -5,7 +5,7 @@ Linux, Mac and Windows
 ```R
 install.packages("data.table")        # install it
 library(data.table)                   # load it
-example(data.table)                   # run some examples
+example(data.table)                   # run the examples section of ?data.table
 ?data.table                           # read
 ?fread                                # read
 update.packages()                     # keep up to date
@@ -19,7 +19,7 @@ update.packages()                     # keep up to date
 Please click and read [**latest news**](https://github.com/Rdatatable/data.table/blob/master/NEWS.md) and keep up to date. That page is updated live as we push changes in development. When we release to CRAN we are saying that we are happy with the changes and in general you can rely on them being there in future. It is safe to simply upgrade to development version and give it a go. If it doesn't work out, you can very easily revert back to the CRAN version by removing the package and reinstalling using the commands above.
 
 ### **Windows**
-You do not need to have any tools installed to compile the development version yourself because it has already been compiled for you. Click [**Windows .zip**](https://ci.appveyor.com/project/Rdatatable/data-table). The two job names at the bottom are clickable. Click on the job containing "R_VERSION=release". On the next page, click the ARTIFACTS tab. Scroll down to the bottom and there you should see the `data.table_<ver>.zip` file. Click that .zip filename to download it to your Downloads folder. Notice that the address changes every time we push a change to development. That's why we can't just link to the .zip file directly; you have to click through those pages. The history of Windows .zip files in development (after each and every change) is actually available there; if you wish to fetch a .zip Windows binary from last week, for example, before a more recent breaking change you discover.
+No tools are needed. A compiled Windows .zip file is created after every change in development that passes the test suite. Click [**Windows .zip**](https://ci.appveyor.com/project/Rdatatable/data-table). The two job names at the bottom are clickable. Click on the job containing "R_VERSION=release". On the next page, click the ARTIFACTS tab. Scroll down to the bottom and there you should see the `data.table_<ver>.zip` file. Click that .zip filename to download it to your Downloads folder. Notice that the HTML address of this page changes every time we push a change to development. That's why we can't just link to the .zip file directly; you have to click through those pages. In fact, the history of Windows .zip binaries from development is available there should you need a binary as of a few weeks ago, for example.
 
 On Windows, when upgrading any package that uses compiled code, it appears to be important to close all R sessions before upgrading. This releases all locks that Windows holds on dlls. To be really sure, reboot too. Then open a new fresh R session. Some users have a `.Rprofile` file that automatically loads `data.table` whenever any R sessions starts. You probably do not have an `.Rprofile` file but *if* you do, *and* it loads any packages (which themselves might load `data.table`), either temporarily rename `.Rprofile` or pass `--vanilla` when starting R to stop it runnning `.Rprofile`.  Once you have a single fresh R session without data.table loaded, install the `data.table_<ver>.zip` file you downloaded using the menu in the R GUI that you use, or type the following command : 
 
@@ -34,7 +34,7 @@ require(data.table)
 test.data.table()
 ```
 
-If `test.data.table()` fails then you know the installation has not worked properly. Typical problems on Windows involve functions missing or parameters mismatching. These problems can result in a crash. Reboot your Windows machine to clear all dll locks and try again. `test.data.table()` is a reliable way to test your installation. The full suite of over 5,000 tests runs locally on your machine and should not take more than 2 minutes.
+If `test.data.table()` fails then you know the installation has not worked properly. Typical problems on Windows involve functions missing or parameters mismatching. These problems can result in a crash. Reboot your Windows machine to clear all dll locks and reinstall the .zip again. `test.data.table()` is a reliable way to test your installation. The full suite of over 5,000 tests runs locally on your machine and should not take more than 2 minutes.
 
 ### **Linux and Mac**
 
