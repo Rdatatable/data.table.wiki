@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[**2017.08**](http://www.r-exercises.com/2017/08/23/basics-of-data-table-smooth-data-exploration/) | Basics of data.table: Smooth data exploration | Sindri
 [**2017.08**](http://sahirbhatnagar.com/polygenic-risk-scores) | Polygenic Risks Scores with data.table in R | Sahir Rai Bhatnagar
 [2017.08](http://johnmackintosh.com/2017-07-27-July_Roundup/) | July(ish) Update | John MacKintosh
 [2017.08](http://dirk.eddelbuettel.com/blog/2017/08/03/#r_for_system_administration) | R for System Adminstration | Dirk Eddelbuettel
