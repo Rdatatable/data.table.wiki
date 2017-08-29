@@ -7,7 +7,7 @@ Or, in other words, a problem shared is a problem halved.
 [28 Aug 2017 Jose Manuel Vera‏ on Twitter](https://twitter.com/verajosemanuel/status/902419349574742017)
 > Use data.table for wrangling data without the ugly data.table syntax [https://cran.r-project.org/web/packages/dataPreparation](https://cran.r-project.org/web/packages/dataPreparation/vignettes/dataPreparation.html) … #rstats
 
-It doesn't feel good for your work to be called "ugly". My only response was to retweet it.
+It doesn't feel good for your work to be called "ugly". My only response was to retweet it so that others see it and help/suggest. To engage to disagree (of course I disagree strongly) will waste time and likely end badly. To not engage leaves negative sentiment others will find. I have no idea how to handle people who use such hateful words for any work, let alone work that is offered freely.
 
 ---
 
@@ -35,6 +35,10 @@ The word "bloody" is used in a negative connotation to convey that benchmarking 
 
 Our response:  See the [hacker news item](https://news.ycombinator.com/item?id=8795778) and [comparing dplyr to data.table](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) on Stack Overflow.<br>
 The word _reminiscent_ was used to convey the notion _of-the-past_ and is meant as criticism.
+Note the that Hadley was responding to a positive post about data.table on Hacker News : 
+> Anyone doing R comparisons should use data.table instead of data.frame. More so for benchmarks. data.table is the best data structure/query language I have found in my career. It's leading the way in The R world, and in my way, in all the data-focused languages.
+
+Hadley sought to shoot down this positive sentiment. His negative sentiment is what has stuck in the community rather than the original post which was positive. That's what works.
 
 ----
 
