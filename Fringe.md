@@ -35,7 +35,7 @@ The word "bloody" is used in a negative connotation to convey that benchmarking 
 
 Our response:  See the [hacker news item](https://news.ycombinator.com/item?id=8795778) and [comparing dplyr to data.table](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) on Stack Overflow.<br>
 The word _reminiscent_ was used to convey the notion _of-the-past_ and is meant as criticism.
-Note the that Hadley was responding to a positive post about data.table on Hacker News : 
+Note that Hadley was responding to a positive post about data.table on Hacker News. The original item was : 
 > Anyone doing R comparisons should use data.table instead of data.frame. More so for benchmarks. data.table is the best data structure/query language I have found in my career. It's leading the way in The R world, and in my way, in all the data-focused languages.
 
 Hadley sought to shoot down this positive sentiment. His negative sentiment is what has stuck in the community rather than the original post which was positive. That's what works.
