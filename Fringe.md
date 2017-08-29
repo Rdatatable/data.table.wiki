@@ -1,8 +1,15 @@
-This page is experimental. Here we collect the fringe public comments related to data.table, in date order. Fringe in the sense of [peripheral or extreme](http://www.dictionary.com/browse/fringe) but also [subtle](http://www.dictionary.com/browse/subtle). These can often go quietly viral and gently sway a community over time. For those for who English is not their first language, [sarcasm](http://www.dictionary.com/browse/sarcasm) and [jest](http://www.dictionary.com/browse/jest) are powerful tools sometimes on display here. We have always added all articles we are aware of to the [[articles page | articles]] if they merely mention data.table (whether positive or negative) and will continue to do so. Even so, the sentiment of the articles page is overwhelming positive. The goal of this fringe page is to collect public comments (anything that is not an article, since that belongs on the articles page) with a bias towards the negative to aid potential new users in their quest to build a full unbiased picture of the data.table package.
+This page is experimental. Here we collect the fringe public comments related to data.table, in date order. Fringe in the sense of [peripheral or extreme](http://www.dictionary.com/browse/fringe) but also [subtle](http://www.dictionary.com/browse/subtle). These can often go quietly viral and gently sway a community over time. For those for who English is not their first language, [sarcasm](http://www.dictionary.com/browse/sarcasm) and [jest](http://www.dictionary.com/browse/jest) are powerful tools sometimes on display here. We have always added all articles we are aware of to the [[articles page | articles]] if they mention data.table (whether positive or negative) and will continue to do so. Even so, the sentiment of the articles page is overwhelming positive. The goal of this fringe page is to collect public comments (anything that is not an article, since that belongs on the articles page) with a bias towards the negative to aid potential new users in their quest to build a full unbiased picture of the data.table package.
 
 Or, in other words, a problem shared is a problem halved.
 
 ----
+
+[28 Aug 2017 Jose Manuel Vera‏ on Twitter](https://twitter.com/verajosemanuel/status/902419349574742017)
+> Use data.table for wrangling data without the ugly data.table syntax [https://cran.r-project.org/web/packages/dataPreparation](https://cran.r-project.org/web/packages/dataPreparation/vignettes/dataPreparation.html) … #rstats
+
+It doesn't feel good for your work to be called "ugly". My only response was to retweet it.
+
+---
 
 [25 April 2017 Adam T. Austin‏ on Twitter](https://twitter.com/just_add_data/status/856561367662440448)
 > Collaborating with someone who uses data.table. My loyalty to the #tidyverse grows greater by the second... cc @hadleywickham #rstats
