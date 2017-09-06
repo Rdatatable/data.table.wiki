@@ -72,7 +72,7 @@ Version 1.0 was released to CRAN in 2006. In June 2014 we moved from R-Forge to 
 
 [![](/Rdatatable/data.table/wiki/pictures/birthday.png)](https://twitter.com/MattDowle/status/720872742933831680)
 
-Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/blob/master/Contributing.md).
+Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/wiki/Contributing).
 
 As of 30 Dec 2016, data.table was the **3rd** largest [Stack Overflow](http://stackoverflow.com/questions/tagged/data.table) tag about an R package, the **8th** [most starred](http://www.r-pkg.org/starred) R package on GitHub, had **321** [CRAN](http://www.maths.lancs.ac.uk/~rowlings/R/TaskViews/) and [Bioconductor](http://www.bioconductor.org/) packages using it and was the **#1** [most directly downloaded](https://www.rdocumentation.org/trends) R package on RStudio's CRAN mirror.<br>
 <table>
