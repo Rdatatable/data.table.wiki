@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.09](http://r-statistics.co/Strategies-To-Improve-And-Speedup-R-Code.html) | Strategies to Speed-up R Code | Selva Prabhakaran
 [**2017.08**](https://billyfung.com/writing/2017/08/r-dplyr-vs-data-table/) | Is the Hadleyverse the only option? | Billy Fung
 [**2017.08**](http://www.r-exercises.com/2017/08/23/basics-of-data-table-smooth-data-exploration/) | Basics of data.table: Smooth data exploration | Sindri
 [**2017.08**](http://sahirbhatnagar.com/polygenic-risk-scores) | Polygenic Risks Scores with data.table in R | Sahir Rai Bhatnagar
