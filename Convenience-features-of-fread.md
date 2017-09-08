@@ -50,7 +50,7 @@ From v1.10.5 (current dev), `?fread` continues:
 > Rarely, the file may contain data of a higher type in rows outside the sample (referred to as an out-of-sample type exception). In this event `fread` will _automatically reread_ just those columns so that you don't have the inconvenience of having to set `colClasses` yourself. Such columns are reread from the beginning of the file to correctly distinguish, for example, `,00,` from `,000,` when those values were both interpreted as integer 0, but then `00A` occurs out-of-sample in that column. Set `verbose=TRUE` to see a detailed report of the logic deployed to read the file.
 
 
-### 4. Early return in the case of errors
+### 4. Early return if `fill=TRUE` is suggested to heal a too-short last line
 Since the large sample includes the very end of the file, errors at the end (e.g., an inconsistent number of columns, a mangled footer or the last field having an opening quote but no closing quote) are detected and reported almost instantly. It isn't necessary to wait a long time for the whole file to be read or allocate a large amount of memory which might swap out other processes, only to reach an error at the end.
 
 
