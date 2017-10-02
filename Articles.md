@@ -2,8 +2,9 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
-[2017.09](https://mathewanalytics.com/2017/09/27/data-table-by-example-part-2/) | Data.Table by Example – Part 2 | atmathew
-[2017.09](https://mathewanalytics.com/2017/09/26/data-table-by-example-part-1/) | Data.Table by Example – Part 1 | atmathew
+[**2017.10**](https://mathewanalytics.com/2017/09/30/data-table-by-example-part-3/) | Data.Table by Example – Part 3 | atmathew
+[**2017.09**](https://mathewanalytics.com/2017/09/27/data-table-by-example-part-2/) | Data.Table by Example – Part 2 | atmathew
+[**2017.09**](https://mathewanalytics.com/2017/09/26/data-table-by-example-part-1/) | Data.Table by Example – Part 1 | atmathew
 [**2017.09**](https://www.r-bloggers.com/beyond-the-basics-of-data-table-smooth-data-exploration/) | Beyond the basics of data.table: Smooth data exploration | Sindri
 [2017.09](http://r-statistics.co/Strategies-To-Improve-And-Speedup-R-Code.html) | Strategies to Speed-up R Code | Selva Prabhakaran
 [**2017.08**](https://billyfung.com/writing/2017/08/r-dplyr-vs-data-table/) | Is the Hadleyverse the only option? | Billy Fung
