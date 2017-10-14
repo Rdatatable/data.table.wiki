@@ -2,6 +2,7 @@ These articles are either solely about data.table (**bold**) or mention/use it (
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.10](https://stackoverflow.blog/2017/10/10/impressive-growth-r/) | The Impressive Growth of R | David Robinson
 [**2017.10**](https://mathewanalytics.com/2017/09/30/data-table-by-example-part-3/) | Data.Table by Example – Part 3 | atmathew
 [**2017.09**](https://mathewanalytics.com/2017/09/27/data-table-by-example-part-2/) | Data.Table by Example – Part 2 | atmathew
 [**2017.09**](https://mathewanalytics.com/2017/09/26/data-table-by-example-part-1/) | Data.Table by Example – Part 1 | atmathew
