@@ -72,6 +72,7 @@ xcode-select --install
 
 If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first.
 
+**Option 1**
 Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` from the terminal by typing:
 
 ```bash
@@ -79,6 +80,16 @@ Then, install [homebrew](http://brew.sh/) if you have not already. After that, w
 # as pointed out by @botanize in #1817
 brew update && brew install llvm
 ```
+
+**Option 2** brew less install
+```bash
+# Download
+wget http://releases.llvm.org/5.0.0/clang+llvm-5.0.0-x86_64-apple-darwin.tar.xz
+tar -xzvf clang+llvm-5.0.0-x86_64-apple-darwin.tar.xz
+# Move to a folder in your PATH and rename
+sudo mv clang+llvm-5.0.0-x86_64-apple-darwin NEW_PATH/clang
+```
+
 Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
 
 ```bash
@@ -94,4 +105,3 @@ CPPFLAGS=-I/usr/local/opt/gettext/include -I/usr/local/opt/llvm/include
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` line might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp after compiling `data.table`.*
 
 Installing R via homebrew might cause additional problems during installation and is not recommended.
-
