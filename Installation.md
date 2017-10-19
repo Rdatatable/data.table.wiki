@@ -106,4 +106,4 @@ Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag 
 
 Installing R via homebrew might cause additional problems during installation and is not recommended.
 
-It has been reported [here](https://github.com/Rdatatable/data.table/issues/2418#issuecomment-337763750) that `gettext` is needed to be installed too. There are several posts online on how to do that, and it may depend on which version of MacOS you have.
+It has been reported that `gettext` is needed to be installed too. There are several posts online on how to do that, and it may depend on which version of MacOS you have.
