@@ -105,3 +105,5 @@ CPPFLAGS=-I/usr/local/opt/gettext/include -I/usr/local/opt/llvm/include
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` line might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp after compiling `data.table`.*
 
 Installing R via homebrew might cause additional problems during installation and is not recommended.
+
+It has been reported [here](https://github.com/Rdatatable/data.table/issues/2418#issuecomment-337763750) that `gettext` is needed to be installed too. There are several posts online on how to do that, and it may depend on which version of MacOS you have.
