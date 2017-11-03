@@ -6,6 +6,7 @@ Date | Link | Type
 01.10.2014 | http://stackoverflow.com/q/26134707/559784  
 21.10.2014 | http://stackoverflow.com/q/26482559/559784  
 15.11.2014 | http://stackoverflow.com/q/26944565/559784  
+21.11.2014 | https://stackoverflow.com/q/27059924/3817004 | replace combn() by non-equi join
 01.10.2015 | http://stackoverflow.com/q/32893022/559784
 24.11.2015 | http://stackoverflow.com/q/33905020/559784
 22.02.2016 | http://stackoverflow.com/q/35565149/559784 | range join, nomatch=0L
@@ -61,3 +62,6 @@ Date | Link | Type
 28.03.2017 | http://stackoverflow.com/q/43072063/559784 | non-equi join, by=.EACHI, allow.cartesian=TRUE, FR
 30.03.2017 | http://stackoverflow.com/q/43106465/559784 | non-equi, by=.EACHI, multiple conditions
 03.04.2017 | http://stackoverflow.com/q/43180227/559784 | non equi join, update by reference
+17.10.2017 | https://stackoverflow.com/q/46800031/3817004 | range join, by=.EACHI
+28.10.2017 | https://stackoverflow.com/q/46985193/3817004 | non-equi join, by=.EACHI, nomatch=0L
+02.11.2017 | https://stackoverflow.com/q/47054497/3817004 | replace combn() by non-equi join
