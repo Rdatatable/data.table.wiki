@@ -62,6 +62,7 @@ Date | Link | Type
 28.03.2017 | http://stackoverflow.com/q/43072063/559784 | non-equi join, by=.EACHI, allow.cartesian=TRUE, FR
 30.03.2017 | http://stackoverflow.com/q/43106465/559784 | non-equi, by=.EACHI, multiple conditions
 03.04.2017 | http://stackoverflow.com/q/43180227/559784 | non equi join, update by reference
+21.09.2017 | https://stackoverflow.com/q/46339638/3817004 | range join, multiple conditions
 17.10.2017 | https://stackoverflow.com/q/46800031/3817004 | range join, by=.EACHI
 28.10.2017 | https://stackoverflow.com/q/46985193/3817004 | non-equi join, by=.EACHI, nomatch=0L
 02.11.2017 | https://stackoverflow.com/q/47054497/3817004 | replace combn() by non-equi join
