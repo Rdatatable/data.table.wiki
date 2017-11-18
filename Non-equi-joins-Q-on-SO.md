@@ -43,7 +43,7 @@ Date | Link | Type
 14.11.2016 | http://stackoverflow.com/q/40583186/559784 | non-equi join, PERFORMANCE (TODO)
 17.11.2016 | http://stackoverflow.com/q/40658775/559784 | non-equi join, feature request (TODO)
 19.11.2016 | http://stackoverflow.com/q/40689539/559784 | multiple conditions
-02.12.2016 | http://stackoverflow.com/q/40932231/559784 | non-equi join, 🐞 (TODO)
+02.12.2016 | http://stackoverflow.com/q/40932231/559784 | non-equi join, [#1991 Fixed](https://github.com/Rdatatable/data.table/issues/1991) <strike>🐞 (TODO)</strike>
 06.12.2016 | http://stackoverflow.com/q/41007099/559784 | multiple conditions, by=.EACHI, nomatch=0L
 07.12.2016 | http://stackoverflow.com/q/41024867/559784 | multiple conditions
 08.12.2016 | http://stackoverflow.com/q/41043047/559784 | multiple conditions, nomatch=0L
