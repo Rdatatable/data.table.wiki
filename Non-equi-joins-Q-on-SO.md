@@ -66,3 +66,4 @@ Date | Link | Type
 17.10.2017 | https://stackoverflow.com/q/46800031/3817004 | range join, by=.EACHI
 28.10.2017 | https://stackoverflow.com/q/46985193/3817004 | non-equi join, by=.EACHI, nomatch=0L
 02.11.2017 | https://stackoverflow.com/q/47054497/3817004 | replace combn() by non-equi join
+17.11.2017 | https://stackoverflow.com/q/47336129/559784 | non-equi, 1 condition, allow.cartesian and by=.EACHI
