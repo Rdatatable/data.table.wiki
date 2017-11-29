@@ -84,6 +84,7 @@ Date | Title | Author
 [2015.09](https://www.youtube.com/watch?v=F-7in6Lzdqw) | R Stories from the Trenches [[Video](https://www.youtube.com/watch?v=F-7in6Lzdqw)] [[Slides](https://speakerdeck.com/szilard/r-stories-from-the-trenches-budapest-r-meetup-aug-2015?slide=59)] | Szilard Pafka
 [**2015.09**](http://brooksandrew.github.io/simpleblog/articles/advanced-data-table/) | Advanced Tips and Tricks with data.table | Andrew Brooks
 [2015.08](https://github.com/stephlocke/Rtraining/blob/master/inst/handouts/fundamentals/tablewrangling.Rmd) | data.table cookbook | Steph Locke
+[**2015.07**](http://zevross.com/blog/2015/07/09/overlap-joins-in-r-a-speed-comparison-with-packages-sqldf-and-data-table-3/) | Overlap joins in R: a speed comparison with packages sqldf and data.table | Zev Ross
 [**2015.06**](http://jangorecki.github.io/blog/2015-06-03/dtq.html) | Auditing data transformation | Jan Gorecki
 [2015.06](http://www.magesblog.com/2015/06/back-from-rfinance-in-chicago.html) | Back from R/Finance in Chicago | Markus Gesmann
 [2015.05](http://www.slideshare.net/AlexMerle/data-munging-r) | Fast data munging in R | Alexander Konduforov
