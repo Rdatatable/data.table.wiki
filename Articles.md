@@ -1,7 +1,8 @@
-These articles are either solely about data.table (**bold**) or mention/use it (perhaps only briefly and you may need to search the article for "data.table"), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
+These articles either focus on data.table (**bold**) or mention/use it (perhaps only briefly and you may need to search the article for "data.table"), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
 
 Date | Title | Author
 ---- | ----- | ------
+[**2017.11**](http://r-spatial.org/r/2017/11/13/perp-performance.html) | Using data.table and Rcpp to scale geo-spatial analysis with sf | Tim Appelhans
 [2017.11](http://gallery.rcpp.org/articles/creating-integer64-and-nanotime-vectors/) | Creating integer64 and nanotime vectors in C++ | Dirk Eddelbuettel
 [2017.10](https://stackoverflow.blog/2017/10/10/impressive-growth-r/) | The Impressive Growth of R | David Robinson
 [**2017.10**](https://mathewanalytics.com/2017/09/30/data-table-by-example-part-3/) | Data.Table by Example – Part 3 | atmathew
