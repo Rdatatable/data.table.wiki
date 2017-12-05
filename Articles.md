@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.12](https://magesblog.com/post/correlated-lognormal-chain-ladder-model/) | Correlated log-normal chain-ladder model | Markus Gesmann
 [**2017.11**](http://r-spatial.org/r/2017/11/13/perp-performance.html) | Using data.table and Rcpp to scale geo-spatial analysis with sf | Tim Appelhans
 [2017.11](http://gallery.rcpp.org/articles/creating-integer64-and-nanotime-vectors/) | Creating integer64 and nanotime vectors in C++ | Dirk Eddelbuettel
 [2017.10](https://stackoverflow.blog/2017/10/10/impressive-growth-r/) | The Impressive Growth of R | David Robinson
