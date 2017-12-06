@@ -93,16 +93,15 @@ sudo mv clang+llvm-5.0.0-x86_64-apple-darwin NEW_PATH/clang
 Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
 
 ```bash
-#note that /usr/local/opt/llvm/ should be replaced everywhere 
-#  below by the NEW_PATH/clang destination you chose in
-#  the previous step if you downloaded llvm manually
-CC=/usr/local/opt/llvm/bin/clang -fopenmp
-CXX=/usr/local/opt/llvm/bin/clang++
+# if you downloaded llvm manually above, set LLVM_LOC appropriately
+LLVM_LOC = /usr/local/opt/llvm
+CC=$(LLVM_LOC)/bin/clang -fopenmp
+CXX=$(LLVM_LOC)/bin/clang++
 # -O3 should be faster than -O2 (default) level optimisation ..
 CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
 CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
-LDFLAGS=-L/usr/local/opt/gettext/lib -L/usr/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib
-CPPFLAGS=-I/usr/local/opt/gettext/include -I/usr/local/opt/llvm/include
+LDFLAGS=-L/usr/local/opt/gettext/lib -L$(LLVM_LOC)/lib -Wl,-rpath,$(LLVM_LOC)/lib
+CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
 ```
 
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` line might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp after compiling `data.table`.*
