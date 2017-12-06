@@ -93,6 +93,11 @@ sudo mv clang+llvm-5.0.0-x86_64-apple-darwin NEW_PATH/clang
 Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
 
 ```bash
+#note that /usr/local/opt/llvm/
+#  should be replaced everywhere below
+#  by wherever you chose to
+#  move clang if you downloaded
+#  manually in the previous step
 CC=/usr/local/opt/llvm/bin/clang -fopenmp
 CXX=/usr/local/opt/llvm/bin/clang++
 # -O3 should be faster than -O2 (default) level optimisation ..
