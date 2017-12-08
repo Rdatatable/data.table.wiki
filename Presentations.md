@@ -1,4 +1,7 @@
 
+*2017.11* : data.table, Sebastian Jeworutzki, [useR! Bochum](https://user.rub.de/#sl54)<br>
+[![](/Rdatatable/data.table/wiki/pictures/Ruhr201711_slides.png)](talks/Ruhr_201711.pdf)
+
 *2017.07* : data.table for beginners (tutorial), Arun Srinivasan, [useR! Brussels](https://user2017.brussels/tutorials)<br>
 [![](/Rdatatable/data.table/wiki/pictures/useR2017_Arun.jpg)](https://channel9.msdn.com/Events/useR-international-R-User-conferences/useR-International-R-User-2017-Conference/datatable-for-beginners)
 [![](/Rdatatable/data.table/wiki/pictures/useR2017_TutorialMaterial.png)](https://github.com/arunsrinivasan/user2017-data.table-tutorial)
