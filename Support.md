@@ -20,7 +20,7 @@ Please DO NOT contact a project member directly (e.g. using email or twitter), U
 
 1. [How to ask](http://stackoverflow.com/help/how-to-ask)
 2. [How to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html)
-3. [R posting guide](https://www.r-project.org/posting-guide.html)
+3. [R posting guide](https://www.r-project.org/posting-guide.html) for tips but do not post to r-help about data.table. r-help is for base R questions only. It would get swamped if you could ask about any and every package there.
 4. [Github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/) (for formatting your code)
 5. Exclude the prompt `>` from the code in your question. Including it means it won't work when we copy and paste it to our prompt. Use "#" to comment the output parts.
 6. What is the intended behaviour? And what do you get instead? Show the output. If you get a warning or an error message, be sure to include the full message in your question otherwise nobody can confirm they have reproduced the same error or warning that you get.
