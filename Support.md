@@ -20,17 +20,18 @@ Please DO NOT contact a project member directly (e.g. using email or twitter), U
 
 1. [How to ask](http://stackoverflow.com/help/how-to-ask)
 2. [How to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html)
-3. [Github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/) (for formatting your code)
-4. Exclude the prompt `>` from the code in your question. Including it means it won't work when we copy and paste it to our prompt. Use "#" to comment the output parts.
-5. What is the intended behaviour? And what do you get instead? Show the output. If you get a warning or an error message, be sure to include the full message in your question otherwise nobody can confirm they have reproduced the same error or warning that you get.
-6. Turn on verbose mode with `verbose=TRUE` passed to the function or turn on the global option with `options(datatable.verbose=TRUE)`.
-7. Provide an external link to the minimal reproducible file and use that file name in your code.
-8. Look at [closed issues](https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aclosed). Observe the good and the bad.
-9. Type `?data.table` and look at all the arguments. Do you know them all? For example, do you know `which=` and others? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] tag and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not [data.table]) for the "data.table" and the argument name.
-10. Read all the [vignettes](https://github.com/Rdatatable/data.table/wiki/Getting-started).
-11. Read all the questions in the [data.table FAQ](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html) even if you don't have those questions yet.
-12. Take the [Datacamp course](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
+3. [R posting guide](https://www.r-project.org/posting-guide.html)
+4. [Github flavoured markdown](https://help.github.com/articles/github-flavored-markdown/) (for formatting your code)
+5. Exclude the prompt `>` from the code in your question. Including it means it won't work when we copy and paste it to our prompt. Use "#" to comment the output parts.
+6. What is the intended behaviour? And what do you get instead? Show the output. If you get a warning or an error message, be sure to include the full message in your question otherwise nobody can confirm they have reproduced the same error or warning that you get.
+7. Turn on verbose mode with `verbose=TRUE` passed to the function or turn on the global option with `options(datatable.verbose=TRUE)`.
+8. Provide an external link to the minimal reproducible file and use that file name in your code.
+9. Look at [closed issues](https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aclosed). Observe the good and the bad.
+10. Type `?data.table` and look at all the arguments. Do you know them all? For example, do you know `which=` and others? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] tag and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not [data.table]) for the "data.table" and the argument name.
+11. Read all the [vignettes](https://github.com/Rdatatable/data.table/wiki/Getting-started).
+12. Read all the questions in the [data.table FAQ](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html) even if you don't have those questions yet.
+13. Take the [Datacamp course](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
 
-**Thank you!**
+**Best wishes!**
 
 <!-- **TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious. -->
