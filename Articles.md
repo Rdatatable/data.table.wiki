@@ -17,6 +17,7 @@ Date | Title | Author
 [2017.08](http://johnmackintosh.com/2017-07-27-July_Roundup/) | July(ish) Update | John MacKintosh
 [2017.08](http://dirk.eddelbuettel.com/blog/2017/08/03/#r_for_system_administration) | R for System Adminstration | Dirk Eddelbuettel
 [**2017.06**](http://www.r-exercises.com/2017/06/29/data-manipulation-with-data-table-part-2/) | Data Manipulation with data.table (part 2) | Biswarup Ghosh
+[2017.06](http://multithreaded.stitchfix.com/blog/2017/06/15/beware-r-in-production/) | R in pRoduction: theRe be dRagons! | Tim Sweetser and Kyle Schmaus
 [2017.06](https://blog.dominodatalab.com/zillow-kaggle/) | Improving Zillow’s Zestimate with 36 Lines of Code |  Eduardo Ariño de la Rubia
 [**2017.06**](http://www.r-exercises.com/2017/06/15/data-manipulation-with-data-table-part-1/) | Data Manipulation with data.table (part 1) | Biswarup Ghosh
 [2017.05](https://moderndata.plot.ly/plotly-4-7-0-now-on-cran/) | plotly 4.7.0 now on CRAN | Carson Sievert
