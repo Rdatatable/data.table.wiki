@@ -1,4 +1,7 @@
 
+*2017.12* : data.table, Matt Dowle, [H2O World, Mountain View](https://h2oworld.h2o.ai/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/H2O2017_Matt.png)](https://www.youtube.com/watch?v=GHrebwrqZ-c)
+
 *2017.11* : data.table, Sebastian Jeworutzki, [useR! Bochum](https://user.rub.de/#sl54)<br>
 [![](/Rdatatable/data.table/wiki/pictures/Ruhr201711_slides.png)](talks/Ruhr_201711.pdf)
 
