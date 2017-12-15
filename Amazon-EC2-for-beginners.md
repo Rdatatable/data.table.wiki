@@ -30,7 +30,8 @@ What are you waiting for?
 
   Step 5: (Tag Instance) Next
 
-  Step 6: (Configure Security Group)  SSH (port 22) is already open by default.  It's important to add HTTP (80) and HTTPS (443) otherwise R can't download packages.  Optional: In the security group name field, change "launch-wizard-1" to "R Server", then next time you can just choose "Existing security group" instead.
+  Step 6: (Configure Security Group)  SSH (port 22) is already open by default.  It's important to add HTTP (80) and HTTPS (443) otherwise R can't download packages.  Optional: In the security group name field, change "launch-wizard-1" to "R Server", then next time you can just choose "Existing security group" instead. 
+**[UPDATE 12/2017]** In my case, it seems that ssh was not open by default and also apt-key was hard to get to work. In the end I added an outbound rule for "all traffic" to destination "Anywhere" and an inbound rule for "SSH" from source "anywhere".
 
 7. Click Review and launch
 
@@ -41,6 +42,7 @@ What are you waiting for?
 10. Check the tick box and click "Request Spot Instance" blue button.
 
   Your request will now appear as a new line in the "Spot Requests" view. After at most a minute the status will change from yellow to a green state "active" and status "fulfilled". However, the view does not refresh automatically so you need to click the refresh button in the top right every 10 seconds or so. You can now change to the "Instances" view (INSTANCES=>Instances on the left menu) and you have a new line there as well. Your instance is now running and you are being charged per hour whether it is idle or not. Ensure you don't forget to kill any running instances when you're finished otherwise you'll get a surprise when the monthly bill arrives in your inbox. There are no time limits or warnings about running instances you may have forgotten to terminate.
+**[UPDATE 12/2017]** There is an item at the bottom of the page: "Request valid until" where you can enter a timeout date. I haven't tested that it really kills the instance, though.
 
 9. Select the instance (if not already selected) by ensuring the blue check box is filled in so that the grey Connect button at the top is active and click it. This doesn't really connect, it just displays a window showing you how to connect.
 
