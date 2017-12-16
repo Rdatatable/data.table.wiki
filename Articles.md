@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2017.12](http://www.win-vector.com/blog/2017/12/more-pipes-in-r/) | More Pipes in R | John Mount
 [2017.12](https://mlr-org.github.io/Team-Rtus-wins-MunichRe-Datathon/) | Team Rtus wins Munich Re Datathon with mlr | Jann Goschenhofer
 [2017.12](https://magesblog.com/post/correlated-lognormal-chain-ladder-model/) | Correlated log-normal chain-ladder model | Markus Gesmann
 [**2017.11**](http://r-spatial.org/r/2017/11/13/perp-performance.html) | Using data.table and Rcpp to scale geo-spatial analysis with sf | Tim Appelhans
