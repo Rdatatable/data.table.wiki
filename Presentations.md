@@ -1,5 +1,5 @@
 
-*2017.12* : data.table, Matt Dowle, [H2O World, Mountain View](https://h2oworld.h2o.ai/)<br>
+*2017.12* : data.table, Matt Dowle, [H2O World Mountain View](https://h2oworld.h2o.ai/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2O2017_Matt.png)](https://www.youtube.com/watch?v=GHrebwrqZ-c)
 
 *2017.11* : data.table, Sebastian Jeworutzki, [useR! Bochum](https://user.rub.de/#sl54)<br>
@@ -128,7 +128,8 @@
 *2014.11* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]<br>
 [![](/Rdatatable/data.table/wiki/pictures/Budapest_2014_BIForum.jpg)](https://twitter.com/daroczig/status/545920912043028480)
 
-*2014.11* [H2O World 2014](http://0xdata.com/h2o-world/), San Fransisco  [ TO DO - link to video and slides ]
+*2014.11* data.table and R in Insurance, Matt Dowle, [H2O World Mountain View](https://h2oworld.h2o.ai/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/H2O2014_Matt.png)](https://www.youtube.com/watch?v=MvH1eTdsekA)
 
 *2014.11* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
 
