@@ -21,7 +21,6 @@
   &nbsp; Linux/Mac: 
   <a   href="https://travis-ci.org/Rdatatable/data.table">
   <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
-  <a href="https://github.com/travis-ci/travis-ci/issues/8964">issue</a>
   &nbsp; Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
