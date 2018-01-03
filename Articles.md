@@ -47,6 +47,7 @@ Date | Title | Author
 [2016.12](http://www.win-vector.com/blog/2016/12/organize-your-data-manipulation-in-terms-of-grouped-ordered-apply/#comment-66404) | Organize your data manipulation in terms of “grouped ordered apply” | John Mount
 [**2016.12**](https://rveryday.wordpress.com/2016/12/02/comparing-a-mysql-query-with-a-data-table-in-r/) | Comparing a MySQL Query with a Data Table in R | Douglas Rice
 [2016.11](https://habrahabr.ru/company/microsoft/blog/316032/) | data.table: squeeze the maximum speed when using data in R | Stanislav Chistyakov
+[2016.10](http://rpubs.com/Vincent/DataWrangling) | Data Wrangling: Quick Guide for dplyr, data.table and R build-in data.frame | Vincent Cao
 [2016.09](https://www.analyticsvidhya.com/blog/2016/09/this-machine-learning-project-on-imbalanced-data-can-add-value-to-your-resume) | This Machine Learning Project on Imbalanced Data Can Add Value to Your Resume | Manish Saraswat
 [**2016.09**](http://www.itsakettle.com/rolling) | Rolling a join | Will Rogers
 [2016.07](https://ttvand.github.io/Winning-approach-of-the-Facebook-V-Kaggle-competition/) | Winning approach of the Facebook V Kaggle competition | Tom Van de Wiele
