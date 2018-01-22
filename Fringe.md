@@ -9,6 +9,8 @@ Or, in other words, a problem shared is a problem halved.
 
 To weigh this opinion you need to know what this person does, first, to know whether they do a similar thing to what you do.
 
+---
+
 [28 Aug 2017 Jose Manuel Vera‏ on Twitter](https://twitter.com/verajosemanuel/status/902419349574742017)
 > Use data.table for wrangling data without the ugly data.table syntax [https://cran.r-project.org/web/packages/dataPreparation](https://cran.r-project.org/web/packages/dataPreparation/vignettes/dataPreparation.html) … #rstats
 
