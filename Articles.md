@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.01](http://dirk.eddelbuettel.com/blog/2018/01/21/#015_tidyverse_and_datatable_part_1) | Tidyverse and data.table, sitting side by side (Part 1) | Dirk Eddelbuettel
 [2018.01](http://www.win-vector.com/blog/2018/01/base-r-can-be-fast/#comment-66744) | Base R can be Fast | John Mount
 [2018.01](http://blog.fstpackage.org/2018/01/fst_0.8.0/) | Lightning fast serialization of datasets using the fst package | Mark Klik
 [2018.01](http://www.win-vector.com/blog/2018/01/rquery-fast-data-manipulation-in-r/) | rquery: Fast Data Manipulation in R | John Mount
