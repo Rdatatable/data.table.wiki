@@ -81,13 +81,11 @@ Then, install [homebrew](http://brew.sh/) if you have not already. After that, w
 brew update && brew install llvm
 ```
 
-**Option 2** brew less install
+**Option 2** brew _less_ install
 ```bash
-# Download
-wget http://releases.llvm.org/5.0.0/clang+llvm-5.0.0-x86_64-apple-darwin.tar.xz
-tar -xzvf clang+llvm-5.0.0-x86_64-apple-darwin.tar.xz
-# Move to a folder in your PATH and rename
-sudo mv clang+llvm-5.0.0-x86_64-apple-darwin NEW_PATH/clang
+wget http://releases.llvm.org/5.0.1/clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
+sudo tar -xzvf clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz -C/usr/local --strip-components 1
+sudo rm clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
 ```
 
 Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
