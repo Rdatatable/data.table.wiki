@@ -10,7 +10,7 @@ Or, in other words, a problem shared is a problem halved.
 [22 Jan 2018 hrbrmstr on Twitter](https://twitter.com/hrbrmstr/status/955256993253613570)
 > data.table is 👍 if you really need munging speed in R & can tolerate unreadable hieroglyphics. I’ll take tidyverse + ops in DBs any day.
 
-To weigh any opinion you need to know what they do to know whether they do a similar thing to what you do and what their motivations are. I have previously replied regarding the tribal adjective [here on his article](https://rud.is/b/2017/05/23/r%e2%81%b6-idiomatic-for-the-people/#comment-18815) and [here](https://twitter.com/MattDowle/status/867810597647163393) on twitter. Since he knows this is troubling to me, he continues to use the word to [taunt](http://www.dictionary.com/browse/taunt).
+To weigh any opinion you need to know what they do to know whether they do a similar thing to what you do and what their motivations are, first, before looking at the details of the claim. I have previously replied regarding the tribal adjective [here on his article](https://rud.is/b/2017/05/23/r%e2%81%b6-idiomatic-for-the-people/#comment-18815) and [here](https://twitter.com/MattDowle/status/867810597647163393) on twitter. Since he knows this is troubling to me, he continues to use the word to [taunt](http://www.dictionary.com/browse/taunt). The derogatory tribal adjective is an [ad hominem](https://en.wikipedia.org/wiki/Ad_hominem) attack.
 
 ---
 
