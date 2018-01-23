@@ -10,7 +10,7 @@ Or, in other words, a problem shared is a problem halved.
 [22 Jan 2018 hrbrmstr on Twitter](https://twitter.com/hrbrmstr/status/955256993253613570)
 > data.table is 👍 if you really need munging speed in R & can tolerate unreadable hieroglyphics. I’ll take tidyverse + ops in DBs any day.
 
-To weigh this opinion you need to know what this person does, first, to know whether they do a similar thing to what you do.
+To weigh any opinion you need to know what they do to know whether they do a similar thing to what you do and what their motivations are. I have previously replied regarding the tribal adjective [here on his article](https://rud.is/b/2017/05/23/r%e2%81%b6-idiomatic-for-the-people/#comment-18815) and [here](https://twitter.com/MattDowle/status/867810597647163393) on twitter. Since he knows this is troubling to me, he continues to use the words to [taunt](http://www.dictionary.com/browse/taunt).
 
 ---
 
@@ -24,7 +24,7 @@ It doesn't feel good for your work to be called "ugly". My only response was to 
 [25 April 2017 Adam T. Austin‏ on Twitter](https://twitter.com/just_add_data/status/856561367662440448)
 > Collaborating with someone who uses data.table. My loyalty to the #tidyverse grows greater by the second... cc @hadleywickham #rstats
 
-This was copied to #rstats, retweeted by Hadley and intended to be widely seen. It is not pleasant to be criticized publicly and, crucially, to be denied the knowledge of why. Unfortunately this does work and it does sway a community. Perhaps the tweeter or his collaborator have misunderstood something - we will never know. Replying to ask risks escalating and taking even more time. Time I can't make.
+This was copied to #rstats, retweeted by Hadley and intended to be widely seen. It is not pleasant to be denied the knowledge of why you're being criticized publicly. Unfortunately, this tactic does work and it does sway a community. Perhaps the tweeter or his collaborator have misunderstood something; we will never know. Replying to ask risks escalating and taking even more time. Time I can't make.
 
 My response was to retweet this one from earlier in the month. I hadn't felt it was appropriate to retweet that before. Silly, isn't it.<br>
 [8 April 2017 Thọ Duy Nguyễn‏ on Twitter](https://twitter.com/cd_nhac_us_uk/status/850701293773389824)
