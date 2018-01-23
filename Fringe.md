@@ -4,6 +4,9 @@ Or, in other words, a problem shared is a problem halved.
 
 ----
 
+[23 Jan 2018 hrbrmstr on Twitter](https://twitter.com/hrbrmstr/status/955801388944187392)
+> I think the other bit is that data.table does (despite what some tribal members posit) whack some of the extract (i.e. [], [[]]) idioms. So some "data.frame" syntax does not work & causes confusion. That bit me when making widgets. I always normalize widget df input to data.frame
+
 [22 Jan 2018 hrbrmstr on Twitter](https://twitter.com/hrbrmstr/status/955256993253613570)
 > data.table is 👍 if you really need munging speed in R & can tolerate unreadable hieroglyphics. I’ll take tidyverse + ops in DBs any day.
 
