@@ -1,4 +1,8 @@
 
+*2018.05.14* : The beauty of data manipulation with data.table (workshop), János Divényi, [eRum Budapest](http://2018.erum.io/#workshops)
+
+---
+
 *2017.12* : data.table, Matt Dowle, [H2O World Mountain View](https://h2oworld.h2o.ai/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2O2017_Matt.png)](https://www.youtube.com/watch?v=GHrebwrqZ-c)
 
