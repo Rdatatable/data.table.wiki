@@ -5,7 +5,7 @@ Date | Title | Author
 [2018.02](https://mathewanalytics.com/2018/02/18/packages-for-getting-started-with-time-series-analysis-in-r/) | Packages for Getting Started with Time Series Analysis in R | Abraham Mathew
 [2018.02](http://blog.revolutionanalytics.com/2018/02/dataexplorer.html) | DataExplorer: Fast Data Exploration With Minimum Code | Boxuan Cui
 [2018.01](http://www.win-vector.com/blog/2018/01/supercharge-your-r-code-with-wrapr/) | Supercharge your R code with wrapr | John Mount
-[2018.01](https://www.r-bloggers.com/tidyverse-and-data-table-sitting-side-by-side-and-then-base-r-walks-in/) | Tidyverse and data.table, sitting side by side… and then base R walks in | Iñaki Úcar
+[2018.01](https://www.enchufa2.es/archives/tidyverse-and-data-table-sitting-side-by-side-and-then-base-r-walks-in.html) | Tidyverse and data.table, sitting side by side… and then base R walks in | Iñaki Úcar
 [2018.01](http://dirk.eddelbuettel.com/blog/2018/01/21/#015_tidyverse_and_datatable_part_1) | Tidyverse and data.table, sitting side by side (Part 1) | Dirk Eddelbuettel
 [2018.01](http://www.win-vector.com/blog/2018/01/base-r-can-be-fast/#comment-66744) | Base R can be Fast | John Mount
 [2018.01](http://blog.fstpackage.org/2018/01/fst_0.8.0/) | Lightning fast serialization of datasets using the fst package | Mark Klik
