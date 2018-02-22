@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.02](https://scottishsnow.wordpress.com/2018/02/18/dplyr-lapply-for-loop/) | dplyr, (mc)lapply, for-loop and speed | Mike Spencer
 [2018.02](https://lbusettspatialr.blogspot.it/2018/02/speeding-up-spatial-analyses-by.html) | Speeding up spatial analyses by integrating `sf` and `data.table`: a test case | Lorenzo Busetto
 [2018.02](https://mathewanalytics.com/2018/02/18/packages-for-getting-started-with-time-series-analysis-in-r/) | Packages for Getting Started with Time Series Analysis in R | Abraham Mathew
 [2018.02](http://blog.revolutionanalytics.com/2018/02/dataexplorer.html) | DataExplorer: Fast Data Exploration With Minimum Code | Boxuan Cui
