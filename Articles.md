@@ -21,6 +21,7 @@ Date | Title | Author
 [2017.11](http://gallery.rcpp.org/articles/creating-integer64-and-nanotime-vectors/) | Creating integer64 and nanotime vectors in C++ | Dirk Eddelbuettel
 [2017.10](https://stackoverflow.blog/2017/10/10/impressive-growth-r/) | The Impressive Growth of R | David Robinson
 [**2017.10**](https://mathewanalytics.com/2017/09/30/data-table-by-example-part-3/) | Data.Table by Example – Part 3 | atmathew
+[2017.09](https://www.codementor.io/zhuojiadai/speed-of-data-manipulation-in-julia-vs-r-cd7praapv) | Speed of data manipulations in Julia vs R | ZJ
 [**2017.09**](https://mathewanalytics.com/2017/09/27/data-table-by-example-part-2/) | Data.Table by Example – Part 2 | atmathew
 [**2017.09**](https://mathewanalytics.com/2017/09/26/data-table-by-example-part-1/) | Data.Table by Example – Part 1 | atmathew
 [**2017.09**](https://www.r-bloggers.com/beyond-the-basics-of-data-table-smooth-data-exploration/) | Beyond the basics of data.table: Smooth data exploration | Sindri
