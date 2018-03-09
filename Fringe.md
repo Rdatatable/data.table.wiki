@@ -7,7 +7,7 @@ Or, in other words, a problem shared is a problem halved.
 [8 Mar 2018 Rachael Tatman on Twitter](https://twitter.com/rctatman/status/971921731073036289)
 > Wickham: one of the reasons data.table is much faster than dplyr is because everything is modified in place, which gives me the heebie-jeebies
 
-There is no hope if Wickham said that. What he says goes, for most people. Well, against my better judgement, I tried anyway and replied: [part 1](https://twitter.com/MattDowle/status/972165394717802496), [part 2](https://twitter.com/MattDowle/status/972166334397075456).
+There is no hope if Wickham said that. What he says goes, for most people. Well, against my better judgement, I tried anyway and replied: [part 1](https://twitter.com/MattDowle/status/972165394717802496), [part 2](https://twitter.com/MattDowle/status/972166334397075456), [part 3](https://twitter.com/MattDowle/status/972167854157062144)
 
 
 
