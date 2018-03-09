@@ -4,6 +4,13 @@ Or, in other words, a problem shared is a problem halved.
 
 ----
 
+[8 Mar 2018 Rachael Tatman on Twitter](https://twitter.com/rctatman/status/971921731073036289)
+> Wickham: one of the reasons data.table is much faster than dplyr is because everything is modified in place, which gives me the heebie-jeebies
+
+There is no hope if Wickham said that. What he says goes, for most people. Well, against my better judgement, I tried anyway and replied: [part 1](https://twitter.com/MattDowle/status/972165394717802496), [part 2](https://twitter.com/MattDowle/status/972166334397075456).
+
+
+
 [23 Jan 2018 hrbrmstr on Twitter](https://twitter.com/hrbrmstr/status/955801388944187392)
 > I think the other bit is that data.table does (despite what some tribal members posit) whack some of the extract (i.e. [], [[]]) idioms. So some "data.frame" syntax does not work & causes confusion. That bit me when making widgets. I always normalize widget df input to data.frame
 
