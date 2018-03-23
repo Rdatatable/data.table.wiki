@@ -94,7 +94,7 @@ Following that add these lines to the file `~/.R/Makevars` using your favourite 
 # if you downloaded llvm manually above, replace with your chosen NEW_PATH/clang
 LLVM_LOC = /usr/local/opt/llvm
 CC=$(LLVM_LOC)/bin/clang -fopenmp
-CXX=$(LLVM_LOC)/bin/clang++
+CXX=$(LLVM_LOC)/bin/clang++ -fopenmp
 # -O3 should be faster than -O2 (default) level optimisation ..
 CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
 CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
