@@ -102,7 +102,7 @@ LDFLAGS=-L/usr/local/opt/gettext/lib -L$(LLVM_LOC)/lib -Wl,-rpath,$(LLVM_LOC)/li
 CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
 ```
 
-Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` line might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp after compiling `data.table`.*
+Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` and `CXX` lines might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp or comment `#` after compiling `data.table`.*
 
 Installing R via homebrew might cause additional problems during installation and is not recommended.
 
