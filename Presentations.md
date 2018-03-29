@@ -1,3 +1,4 @@
+*2018.08.02* : Success with OpenMP in R package data.table, Matt Dowle, [JSM Vancouver](http://ww2.amstat.org/meetings/jsm/2018/onlineprogram/ActivityDetails.cfm?SessionID=215097)
 
 *2018.05.14* : The beauty of data manipulation with data.table (workshop), János Divényi, [eRum Budapest](http://2018.erum.io/#workshops)
 
