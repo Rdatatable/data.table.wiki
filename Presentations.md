@@ -1,3 +1,4 @@
+*2018.08.02* : Success with OpenMP in R package data.table, Matt Dowle, [JSM Vancouver](http://ww2.amstat.org/meetings/jsm/2018/onlineprogram/ActivityDetails.cfm?SessionID=215097)
 
 *2018.05.14* : The beauty of data manipulation with data.table (workshop), János Divényi, [eRum Budapest](http://2018.erum.io/#workshops)
 
@@ -107,73 +108,4 @@
 ![](/Rdatatable/data.table/wiki/pictures/LondonR2015.jpg)
 
 *2015.05* Fast automatic indexing with data.table, Matt Dowle, [R/Finance Chicago](http://www.rinfinance.com/RinFinance2015/agenda/) <br>
-[![](/Rdatatable/data.table/wiki/pictures/RFinance2015_slides.png)](talks/RFinance2015_Lightning.pdf)
-![](/Rdatatable/data.table/wiki/pictures/RFinance2015_1.jpg)
-![](/Rdatatable/data.table/wiki/pictures/RFinance2015_2.jpg)
-
-*2015.05* Thinking in data.table, Arun Srinivasan, [RBelgium, Brussels](http://www.meetup.com/RBelgium/events/222463726/) <br>
-[![](/Rdatatable/data.table/wiki/pictures/RBelgium_slides.png)](talks/RBelgium.pdf)
-
-*2015.05* Introduction to data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/221608963/) <br>
-[![](/Rdatatable/data.table/wiki/pictures/BARUG_201505_slides.png)](talks/BARUG_201505.pdf)
-[![](/Rdatatable/data.table/wiki/pictures/BARUG_201505_talk.png)](http://livestream.com/h2oai/events/4046257)
-
-*2015.04* Making R Go Faster and Bigger, Jared Lander, [New York R Conference](http://www.rstats.nyc/)<br>
-[![](/Rdatatable/data.table/wiki/pictures/NYRCApril2015.png)](https://youtu.be/jsK-tJWA46Q?t=518)
-
-*2015.04* Fast automatic indexing with data.table for beginners, Matt Dowle, [Big Data Science Meetup](http://www.meetup.com/Silicon-Valley-Big-Data-Science/events/221575298/) <br>
-[![](/Rdatatable/data.table/wiki/pictures/AutomaticIndexing_slides.png)](talks/AutomaticIndexing.pdf)
-[![](/Rdatatable/data.table/wiki/pictures/AutomaticIndexing_talk.png)](http://livestream.com/h2oai/events/3958345)
-
-*2015.02* Data Science Retreat, 2-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
-
-*2014.11* data.table talk, Matt Dowle, [Budapest R Users Group](http://www.meetup.com/Budapest-Users-of-R-Network/events/213346852/) [ TO DO - link to video ]
-
-*2014.11* data.table talk, Matt Dowle, [Budapest BI Forum](http://2014.budapestbiforum.com/program/) [ TO DO - link to slides ]<br>
-[![](/Rdatatable/data.table/wiki/pictures/Budapest_2014_BIForum.jpg)](https://twitter.com/daroczig/status/545920912043028480)
-
-*2014.11* data.table and R in Insurance, Matt Dowle, [H2O World Mountain View](https://h2oworld.h2o.ai/)<br>
-[![](/Rdatatable/data.table/wiki/pictures/H2O2014_Matt.png)](https://www.youtube.com/watch?v=MvH1eTdsekA)
-
-*2014.11* A look at what's new in data.table, Matt Dowle, [Bay Area R User Group](http://www.meetup.com/R-Users/events/216025562/), San Fransisco
-
-*2014.10* Data Science Retreat, 1-day data.table course, Arun Srinivasan, [DSR Berlin](http://datascienceretreat.com/)
-
-*2014.10* data.table talk, Matt Dowle, [SQL Relay, London](http://www.sqlrelay.co.uk/sqlrelay-2014/london-30-10-14.html)
-
-*2014.10* data.table talk, Matt Dowle, [SQL Relay, Cardiff](http://www.sqlrelay.co.uk/sqlrelay-2014/cardiff-16-10-14.html)
-
-*2014.09* [New feature - Overlapping range joins for Genomics](talks/EARL2014_OverlapRangeJoin_Arun.pdf) by Arun Srinivasan, [history and benchmarks](talks/EARL2014_Talk_Matt.pdf) by Matt Dowle and [four hour workshop](http://www.earl-conference.com/2014%20Website/Speakers/Workshop1_DataTable.html), EARL Conference London [[agenda](http://www.earl-conference.com/2014%20Website/Agenda.html)]  [ TO DO - link to video ]
-
-*2014.07* [data.table talk](talks/RinInsurance2014_Talk.pdf), Matt Dowle, R/Insurance London [[agenda](http://www.cass.city.ac.uk/news-and-events/conferences/r-in-insurance-2014/r-in-insurance,-conference-programme)]
-
-*2014.06* data.table : fast and flexible data manipulation, Matt Dowle, [useR! Los Angeles](http://user2014.stat.ucla.edu/#tutorials) <br>
-![](/Rdatatable/data.table/wiki/pictures/useR2014_1.jpg)
-![](/Rdatatable/data.table/wiki/pictures/useR2014_2.jpg)
-[![](/Rdatatable/data.table/wiki/pictures/useR2014_talk.png)](http://www.youtube.com/watch?v=qLrdYhizEMg?t=36)
-[![](/Rdatatable/data.table/wiki/pictures/useR2014_slides_talk.png)](talks/useR2014_Talk.pdf)
-[![](/Rdatatable/data.table/wiki/pictures/useR2014_slides_tutorial.png)](talks/useR2014_Tutorial.pdf)
-
-*2014.05* [One hour tutorial](talks/RFinance2014_Tutorial.pdf), Matt Dowle, R/Finance Chicago [[agenda](http://www.rinfinance.com/agenda/)]
-
-*2013.12* [Introduction and news from 1.8.11](talks/CologneR_2013.pdf), Matt Dowle and Arun Srinivasan, Köln R User Group  
-
-*2013.05* [Lightning introduction](talks/RFinance2013_Lightning.pdf) and [tutorial](talks/RFinance2013_Tutorial.pdf), Matt Dowle, R/Finance Chicago  
-
-*2013.02* [Data Tables: An introduction (and pitch)](talks/GeneLeynes.pdf), Gene Leynes, ChicagoR. [Online examples](http://chicagodatascience.com/public/Example_2_-_26th_and_Calif.html)  
-
-*2012.06* [News from data.table 1.6, 1.7 and 1.8](talks/LondonR_2012.pdf), Matt Dowle, LondonR  
-
-*2012.03* [Advanced analytics with R and SAP HANA](talks/randsaphana-dkom.pdf) (slides 22-24), Jitender Aswani and Jens Doerpmund. Code snippets on [their blog](http://allthingsbusinessanalytics.blogspot.com/).
-
-*2011.06* [Data munging with R](talks/JimHoltman.pdf), Jim Holtman, CinDayR  
-
-*2011.06* [The data.table package](http://files.meetup.com/1677477/R_Group_June_2011.pdf), Fernando Figueiredo  
-
-*2010.07* [News from data.table 1.4 and 1.5](http://www.londonr.org/LondonR%20201007.pdf), Matt Dowle, LondonR  
-
-*2010.01* [Data munging with SQL and R](http://files.meetup.com/1406240/Data%20munging%20with%20SQL%20and%20R.pdf), Joshua Reich  
-
-*2009.07* Higher speed time series queries, Matt Dowle, [London R](http://www.londonr.org/) <br>
-[![](/Rdatatable/data.table/wiki/pictures/LondonR2009_slides.png)](talks/LondonR_2009.pdf)
-[![](/Rdatatable/data.table/wiki/pictures/ClientServer.png)](https://www.youtube.com/watch?v=rvT8XThGA8o)
+[![](/Rdatatable/data.table/wiki/pictures/R
