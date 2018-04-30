@@ -27,11 +27,9 @@
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
 <br>
-  <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
-  &nbsp; &nbsp;
+  <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
-  <strong>Apr 2018 R 3.5.0 Solution: </strong><a href="https://stackoverflow.com/a/50031325/403310">data.table package in R 3.5 does not install</a>
-  &nbsp; &nbsp;
+  <strong>Apr 2018 R 3.5.0 Solution: <a href="https://stackoverflow.com/a/50031325/403310">data.table package in R 3.5 does not install</a></strong>
 <br>
 </td>
 </table>
