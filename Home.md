@@ -30,7 +30,7 @@
   <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
   &nbsp; &nbsp;
 <br>
-  <strong>R 3.5.0 Solution: </strong><a href="https://stackoverflow.com/a/50031325/403310">data.table package in R 3.5 does not install</a>
+  <strong>Apr 2018 R 3.5.0 Solution: </strong><a href="https://stackoverflow.com/a/50031325/403310">data.table package in R 3.5 does not install</a>
   &nbsp; &nbsp;
 <br>
 </td>
