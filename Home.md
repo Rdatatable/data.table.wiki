@@ -52,7 +52,7 @@ See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.co
 
 Other features include : 
 
-* **fast and friendly delimited file reader**: [`?fread`](http://www.rdocumentation.org/packages/data.table/functions/fread). It accepts system commands directly (such as `grep` and `gunzip`), has other [convenience features for _small_ data](https://github.com/Rdatatable/data.table/wiki/Convenience-features-of-fread) and is now **parallelized** in dev (announced [here](https://github.com/Rdatatable/data.table/wiki/talks/BARUG_201704_ParallelFread.pdf)).
+* **fast and friendly delimited file reader**: [`?fread`](http://www.rdocumentation.org/packages/data.table/functions/fread). It accepts system commands directly (such as `grep` and `gunzip`), has other [convenience features for _small_ data](https://github.com/Rdatatable/data.table/wiki/Convenience-features-of-fread) and is now **parallelized** on CRAN May 2018 and presented earlier [here](https://github.com/Rdatatable/data.table/wiki/talks/BARUG_201704_ParallelFread.pdf).
 * **fast and parallelized file writer**: [`?fwrite`](http://www.rdocumentation.org/packages/data.table/functions/fwrite) announced [here](http://blog.h2o.ai/2016/04/fast-csv-writing-for-r/) and on CRAN in Nov 2016.
 * **parallelized row subsets** - See [this benchmark for timings](https://github.com/Rdatatable/data.table/issues/1660#issuecomment-212142342)
 * fast **aggregation** of large data; e.g. 100GB in RAM (see [[benchmarks|Benchmarks : Grouping]] on up to **two billion rows**)
