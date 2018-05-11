@@ -10,7 +10,7 @@ Or, in other words, a problem shared is a problem halved.
 [8 May 2018 Matt Cowgill on Twitter](https://twitter.com/MattCowgill/status/993820881888559104)
 > great to hear, that'll be simple to switch to dplyr::right_join() or whatever
 
-Both were responses to Hugh Parsonage using data.table at Grattan Institute (see the threads on Twitter). The results were quoted several times in [this Question Time article](https://www.msn.com/en-gb/finance/other/coalitions-tax-plan-more-than-half-of-cuts-will-go-to-wealthiest-20-25-analysis-finds/ar-AAx3bzK). I created an issue to write up this work and compare and contrast to alternatives [here](https://github.com/Rdatatable/data.table/issues/2862).
+Both were responses to Hugh Parsonage using data.table at Grattan Institute (see the threads on Twitter). The results were quoted several times in [this Question Time article](https://www.msn.com/en-gb/finance/other/coalitions-tax-plan-more-than-half-of-cuts-will-go-to-wealthiest-20-25-analysis-finds/ar-AAx3bzK). I created an issue to write up this work and compare and contrast to alternatives [here](https://github.com/Rdatatable/data.table/issues/2862). Matt Cowgill has 7,600 followers at this time, more than twice mine. It's these kind of side-remarks that work very well and sway a community. Unless we spend more time demonstrating how rolling join was used and showing 2 secs vs 30 mins, the community will believe the more popular people speaking out against data.table, like Matt Cowgill.
 
 ---
 
