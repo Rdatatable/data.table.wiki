@@ -2,14 +2,24 @@ This page is experimental. Here we collect the fringe public comments related to
 
 Or, in other words, a problem shared is a problem halved.
 
-----
+---
+
+[11 May 2018 Matt Cowgill on Twitter](https://twitter.com/MattCowgill/status/994541449076097024)
+> or do it in a slower, but more readable way with dplyr
+
+[8 May 2018 Matt Cowgill on Twitter](https://twitter.com/MattCowgill/status/993820881888559104)
+> great to hear, that'll be simple to switch to dplyr::right_join() or whatever
+
+Both were responses to Hugh Parsonage using data.table at Grattan Institute (see the threads on Twitter). The results were quoted several times in [this Question Time article](https://www.msn.com/en-gb/finance/other/coalitions-tax-plan-more-than-half-of-cuts-will-go-to-wealthiest-20-25-analysis-finds/ar-AAx3bzK). I created an issue to write up this work and compare and contrast to alternatives [here](https://github.com/Rdatatable/data.table/issues/2862).
+
+---
 
 [8 Mar 2018 Rachael Tatman on Twitter](https://twitter.com/rctatman/status/971921731073036289)
 > Wickham: one of the reasons data.table is much faster than dplyr is because everything is modified in place, which gives me the heebie-jeebies
 
 There is no hope if Wickham said that. What he says goes, for most people. Well, against my better judgement, I tried anyway and replied: [part 1](https://twitter.com/MattDowle/status/972165394717802496), [part 2](https://twitter.com/MattDowle/status/972166334397075456), [part 3](https://twitter.com/MattDowle/status/972167854157062144)
 
-
+---
 
 [23 Jan 2018 hrbrmstr on Twitter](https://twitter.com/hrbrmstr/status/955801388944187392)
 > I think the other bit is that data.table does (despite what some tribal members posit) whack some of the extract (i.e. [], [[]]) idioms. So some "data.frame" syntax does not work & causes confusion. That bit me when making widgets. I always normalize widget df input to data.frame
@@ -37,15 +47,14 @@ My response was to retweet this one from earlier in the month. I hadn't felt it 
 [8 April 2017 Thọ Duy Nguyễn‏ on Twitter](https://twitter.com/cd_nhac_us_uk/status/850701293773389824)
 > back to data.table after a long time with dplyr #rstats
 
-
-----
+---
 
 [24 Mar 2017 @statquant on Twitter](https://twitter.com/statquant/status/845421270896402432)
 > @MattDowle is up to another bloody benchmark, #python stocks are tumbling down
 
 The word "bloody" is used in a negative connotation to convey that benchmarking is not appreciated by them. After the comma is sarcasm. It is a [jibe](http://www.wikidiff.com/jibe/taunt). Anyway, if you ever need row-wise recursive updates within group, then take a look at the [S.O. answer](http://stackoverflow.com/a/41891693/403310) which shows how to reduce 19.2s to 0.27s using data.table together with Rcpp. My question was answered and [here](https://twitter.com/clarkfitzg/status/845436714394923008) is how to do similar in Python.
 
-----
+---
 
 [25 Dec 2014 Hadley Wickham on Hacker News](https://news.ycombinator.com/item?id=8795778)
 > Data tables are extremely fast but I think their concision makes it harder to learn and code that uses it is harder to read after you've written it. It's very reminiscent of APL.
@@ -57,7 +66,7 @@ Note that Hadley was responding to a positive post about data.table on Hacker Ne
 
 Hadley sought to shoot down this positive sentiment. His negative sentiment is what has stuck in the community rather than the original post which was positive. That's what works.
 
-----
+---
 
 [26 Jun 2014 Hadley Wickham on Stack Overflow](http://stackoverflow.com/a/24428572/403310)
 > Also read.csv() reads everything into a big character matrix and then modifies that, does fread() do the same thing? In fastread we guess column types and then coerce as we go to avoid a complete copy of the df.
