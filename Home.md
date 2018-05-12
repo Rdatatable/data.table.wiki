@@ -6,7 +6,7 @@
   <img  src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
 </td>
 <td>
-  <a   href="http://cran.r-project.org/package=data.table">
+  <a   href="https://cran.r-project.org/web/checks/check_results_data.table.html">
   <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
 
   <a   href="http://codecov.io/github/Rdatatable/data.table?branch=master">
@@ -16,20 +16,18 @@
   <img  src="http://cranlogs.r-pkg.org/badges/data.table"></a>
 
   <a   href="http://depsy.org/package/r/data.table">
-  <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"]</a>
+  <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"></a>
 <br>
-  <a   href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">
-  <img  src="https://img.shields.io/badge/devel-1.11.3-brightgreen.svg"></a>
-  &nbsp; Linux/Mac: 
+v1.11.3 (dev) =>
+  &nbsp; Linux/Mac:
   <a   href="https://travis-ci.org/Rdatatable/data.table">
   <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
   &nbsp; Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
 <br>
-  <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
-  <strong>Apr 2018 R 3.5.0 Solution: <a href="https://stackoverflow.com/a/50031325/403310">data.table package in R 3.5 does not install</a></strong>
+  <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
 </td>
 </table>
