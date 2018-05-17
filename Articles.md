@@ -21,6 +21,7 @@ Date | Title | Author
 [2017.12](http://www.win-vector.com/blog/2017/12/more-pipes-in-r/) | More Pipes in R | John Mount
 [2017.12](https://mlr-org.github.io/Team-Rtus-wins-MunichRe-Datathon/) | Team Rtus wins Munich Re Datathon with mlr | Jann Goschenhofer
 [2017.12](https://magesblog.com/post/correlated-lognormal-chain-ladder-model/) | Correlated log-normal chain-ladder model | Markus Gesmann
+[2017.11](https://channel9.msdn.com/Events/useR-international-R-User-conferences/useR-International-R-User-2017-Conference/How-we-built-a-Shiny-App-for-700-users) | How we built a Shiny App for 700 users | Olga Mierzwa-Sulima
 [**2017.11**](http://r-spatial.org/r/2017/11/13/perp-performance.html) | Using data.table and Rcpp to scale geo-spatial analysis with sf | Tim Appelhans
 [2017.11](http://gallery.rcpp.org/articles/creating-integer64-and-nanotime-vectors/) | Creating integer64 and nanotime vectors in C++ | Dirk Eddelbuettel
 [2017.10](https://stackoverflow.blog/2017/10/10/impressive-growth-r/) | The Impressive Growth of R | David Robinson
