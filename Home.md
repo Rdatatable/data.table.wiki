@@ -7,7 +7,8 @@
 </td>
 <td>
   <a   href="https://cran.r-project.org/web/checks/check_results_data.table.html">
-  <img  src="http://www.r-pkg.org/badges/version/data.table"></a>
+  <img  src="https://cranchecks.info/badges/flavor/release/data.table"></a>
+<!-- see: https://github.com/ropensci/cchecksapi#badges. -->
 
   <a   href="http://codecov.io/github/Rdatatable/data.table?branch=master">
   <img  src="http://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master"></a>
