@@ -19,7 +19,7 @@
   <a   href="http://depsy.org/package/r/data.table">
   <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"></a>
 <br>
-v1.11.3 (dev) =>
+v1.11.5 (dev) =>
   &nbsp; Linux/Mac:
   <a   href="https://travis-ci.org/Rdatatable/data.table">
   <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
