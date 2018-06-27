@@ -8,7 +8,6 @@
 **[?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread) [?fwrite](http://www.rdocumentation.org/packages/data.table/functions/fwrite)**<br>
 **[[fread for small data|Convenience features of fread]]**<br>
 **[[Benchmarks : Grouping]]**<br>
-**[[Tips and Tricks]]**<br>
 **[[Do's and Don'ts]]**<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**#rdatatable**](https://twitter.com/hashtag/rdatatable)<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@MattDowle**](https://twitter.com/MattDowle)<br>
