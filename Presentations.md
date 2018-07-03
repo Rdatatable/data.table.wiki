@@ -2,10 +2,10 @@
 
 *2018.07.05* : Plenary talk, Arun Srinivasan, [R in Montreal](http://rmontreal2018.ca/)
 
-*2018.07.03* : What's new in data.table, Jan Gorecki, [WhyR Wroclaw](http://whyr2018.pl/)
-
 ---
 
+*2018.07.03* : What's new in data.table, Jan Gorecki, [WhyR Wroclaw](http://whyr2018.pl/)<br>
+[![data.table-whyr2018](https://user-images.githubusercontent.com/3627377/42232991-712e1402-7ef0-11e8-83f6-1dea656c2051.png)](https://jangorecki.gitlab.io/r-talks/2018-07-03_Wroclaw_What_s-new-in-data.table/What's%20new%20in%20data.table.pdf)
 *2018.05* : The beauty of data manipulation with data.table, János Divényi, [eRum Budapest](http://2018.erum.io/#workshops)<br>
 ![](/Rdatatable/data.table/wiki/pictures/eRum2018_Janos.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/eRum2018_slides.png)]( http://divenyijanos.github.io/documents/erum_workshop_datatable.html)
