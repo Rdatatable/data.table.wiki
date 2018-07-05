@@ -1,3 +1,5 @@
+*2018.09.12* : Fast and efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)
+
 *2018.08.02* : Success with OpenMP in R package data.table, Matt Dowle, [JSM Vancouver](http://ww2.amstat.org/meetings/jsm/2018/onlineprogram/ActivityDetails.cfm?SessionID=215097)
 
 *2018.07.05* : Plenary talk, Arun Srinivasan, [R in Montreal](http://rmontreal2018.ca/)
