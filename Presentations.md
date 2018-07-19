@@ -2,9 +2,10 @@
 
 *2018.08.02* : Success with OpenMP in R package data.table, Matt Dowle, [JSM Vancouver](http://ww2.amstat.org/meetings/jsm/2018/onlineprogram/ActivityDetails.cfm?SessionID=215097)
 
-*2018.07.05* : Plenary talk, Arun Srinivasan, [R in Montreal](http://rmontreal2018.ca/)
-
 ---
+
+*2018.07* : 12 years of data.table (past, present and future), Arun Srinivasan, [R in Montreal](http://rmontreal2018.ca/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/MontReal2018_Arun.png)](talks/MontReal2018_Arun.pdf)<br>
 
 *2018.07* : What's new in data.table, Jan Gorecki, [WhyR Wroclaw](http://whyr2018.pl/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/WhyR2018_Jan.png)](https://jangorecki.gitlab.io/r-talks/2018-07-03_Wroclaw_What_s-new-in-data.table/What's%20new%20in%20data.table.pdf)<br>
