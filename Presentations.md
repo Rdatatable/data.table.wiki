@@ -7,7 +7,7 @@
 ---
 
 *2018.07* : What's new in data.table, Jan Gorecki, [WhyR Wroclaw](http://whyr2018.pl/)<br>
-[![data.table-whyr2018](https://user-images.githubusercontent.com/3627377/42232991-712e1402-7ef0-11e8-83f6-1dea656c2051.png)](https://jangorecki.gitlab.io/r-talks/2018-07-03_Wroclaw_What_s-new-in-data.table/What's%20new%20in%20data.table.pdf)<br>
+[![](/Rdatatable/data.table/wiki/pictures/WhyR2018_Jan.png)](https://jangorecki.gitlab.io/r-talks/2018-07-03_Wroclaw_What_s-new-in-data.table/What's%20new%20in%20data.table.pdf)<br>
 
 *2018.06* : Data munging in driverless.ai with datatable, Pasha Stetsenko, [H2OWorld New York](http://h2oworld.h2o.ai/newyork/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2ONY2018_Pasha.png)](https://youtu.be/vVsNDOPjtWI)
