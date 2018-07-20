@@ -27,8 +27,9 @@ v1.11.5 (dev) =>
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
 <br>
-<br>
   <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
+<br>
+  <strong>New presentations July 2018. Click Videos&Slides in sidebar =></strong>
 <br>
 </td>
 </table>
