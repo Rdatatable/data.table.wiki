@@ -1,3 +1,5 @@
+*2018.09.17* : ALTREP from a data.table perspective, Matt Dowle, DSC Stanford
+
 *2018.09.12* : Fast and efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)
 
 ---
