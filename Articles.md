@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
 [2018.07](http://www.win-vector.com/blog/2018/07/speed-up-your-r-work/) | Speed up your R Work | John Mount
 [2018.06](https://www.r-exercises.com/2018/06/22/melt-and-cast-the-shape-of-your-data-frame-exercises/) | Melt and Cast The Shape of Your Data-Frame: Exercises | sindri
 [**2018.06**](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/) | Sharpening The Knives in The data.table Toolbox: [[Exercises](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/)] [[Solutions](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-solutions/)] | sindri
