@@ -1,4 +1,4 @@
-These articles either focus on data.table (**bold**) or mention/use it (perhaps only briefly and you may need to search the article for "data.table"), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>.
+These articles either focus on data.table (**bold**) or mention/use it (perhaps only briefly and you may need to search the article for "data.table"), ordered by date. If you know of an article that may be of interest to others, please add it here. You can also search all articles from the R blogosphere since c. 2009 on <http://www.r-bloggers.com/>. There is no filter applied: if the article exists and mentions data.table, positively or negatively, it is included on this page. There is no quality filter either; e.g., several articles contain benchmarks measured in microseconds on extremely small data. Comparisons on such small scale often do not hold when scaled up to larger data because they over-represent call overhead. Another common fault is either failing to use `setkey()` at all, or not timing `setkey()` separately. 
 
 Date | Title | Author
 ---- | ----- | ------
@@ -7,6 +7,7 @@ Date | Title | Author
 [2018.06](https://www.r-exercises.com/2018/06/22/melt-and-cast-the-shape-of-your-data-frame-exercises/) | Melt and Cast The Shape of Your Data-Frame: Exercises | sindri
 [**2018.06**](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/) | Sharpening The Knives in The data.table Toolbox: [[Exercises](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/)] [[Solutions](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-solutions/)] | sindri
 [**2018.06**](http://www.win-vector.com/blog/2018/06/rqdatatable-rquery-powered-by-data-table/) | rqdatatable: rquery Powered by data.table | John Mount
+[2018.04](https://www.daeconomist.com/post/2018-04-08-an-r-vlookup-not-so-silly-idea/) | An R vlookup? Not so silly idea | Hanjo Oden
 [2018.04](https://opremicsolutions.de/index.php/benchmarking-the-six-most-used-manipulations-for-data-tables-in-r/#Blog) | Benchmarking the six most used manipulations for data.tables in R | Opremic
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-2-6bae2fd26ebc) | Down the AUC Rabbit Hole and into Open Source: Part 2 | Michael Frasco
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-1-42c47e90e357) | Down the AUC Rabbit Hole and into Open Source: Part 1 | Michael Frasco
