@@ -7,10 +7,11 @@ Date | Title | Author
 [2018.06](https://www.r-exercises.com/2018/06/22/melt-and-cast-the-shape-of-your-data-frame-exercises/) | Melt and Cast The Shape of Your Data-Frame: Exercises | sindri
 [**2018.06**](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/) | Sharpening The Knives in The data.table Toolbox: [[Exercises](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/)] [[Solutions](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-solutions/)] | sindri
 [**2018.06**](http://www.win-vector.com/blog/2018/06/rqdatatable-rquery-powered-by-data-table/) | rqdatatable: rquery Powered by data.table | John Mount
-[2018.04](https://twitter.com/Rbloggers/status/990535007289643009) | pandas vs. data.table – A study of data-frames | Christian Moreau
 [2018.04](https://opremicsolutions.de/index.php/benchmarking-the-six-most-used-manipulations-for-data-tables-in-r/#Blog) | Benchmarking the six most used manipulations for data.tables in R | Opremic
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-2-6bae2fd26ebc) | Down the AUC Rabbit Hole and into Open Source: Part 2 | Michael Frasco
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-1-42c47e90e357) | Down the AUC Rabbit Hole and into Open Source: Part 1 | Michael Frasco
+[2018.03](https://www.statworx.com/de/blog/pandas-vs-data-table-a-study-of-data-frames-part-2/) | pandas vs. data.table – A study of data-frames – Part 2 | Tobias Krabel
+[2018.02](https://www.statworx.com/de/blog/pandas-vs-data-table-a-study-of-data-frames/) | pandas vs. data.table – A study of data-frames | Christian Moreau
 [2018.02](https://www.codementor.io/zhuojiadai/julia-vs-r-vs-python-string-sort-performance-an-unfinished-journey-to-optimizing-julia-s-performance-f57tf9f8s) | Julia vs R vs Python: string-sort performance + an unfinished journey to optimizing Julia's performance | ZJ
 [2018.02](https://scottishsnow.wordpress.com/2018/02/18/dplyr-lapply-for-loop/) | dplyr, (mc)lapply, for-loop and speed | Mike Spencer
 [2018.02](https://lbusettspatialr.blogspot.it/2018/02/speeding-up-spatial-analyses-by.html) | Speeding up spatial analyses by integrating `sf` and `data.table`: a test case | Lorenzo Busetto
