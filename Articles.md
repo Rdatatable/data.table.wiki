@@ -3,7 +3,11 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 Date | Title | Author
 ---- | ----- | ------
 [2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
+[2018.07](https://www.mango-solutions.com/blog/earl-london-interviews-patrik-punco-noz-medien) | EARL London interviews – Patrik Punco, NOZ Medien | Mango Solutions
 [2018.07](http://www.win-vector.com/blog/2018/07/speed-up-your-r-work/) | Speed up your R Work | John Mount
+[2018.06](https://intellixus.com/2018/06/29/r-and-data-when-should-we-use-relational-databases/) | R and Data – When Should we Use Relational Databases? | Claude Seidman
+[2018.06](https://www.rdatagen.net/post/re-referencing-to-estimate-effects-when-there-is-interaction/) | Re-referencing factor levels to estimate standard errors when there is interaction turns out to be a really simple solution | Keith Goldfeld
+[2018.06](https://stevenmortimer.com/most-starred-r-packages-on-github/) | Most Starred R Packages on GitHub | Steven Mortimer
 [2018.06](https://www.r-exercises.com/2018/06/22/melt-and-cast-the-shape-of-your-data-frame-exercises/) | Melt and Cast The Shape of Your Data-Frame: Exercises | sindri
 [**2018.06**](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/) | Sharpening The Knives in The data.table Toolbox: [[Exercises](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-exercises/)] [[Solutions](https://www.r-exercises.com/2018/06/08/sharpening-the-knives-in-the-data-table-toolbox-solutions/)] | sindri
 [**2018.06**](http://www.win-vector.com/blog/2018/06/rqdatatable-rquery-powered-by-data-table/) | rqdatatable: rquery Powered by data.table | John Mount
