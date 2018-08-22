@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.08](https://www.thoughtworks.com/insights/blog/retail-analytics-hours-seconds-using-r) | Retail analytics: from hours to seconds using R | Bharani Subramaniam
 [2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
 [2018.07](https://www.mango-solutions.com/blog/earl-london-interviews-patrik-punco-noz-medien) | EARL London interviews – Patrik Punco, NOZ Medien | Mango Solutions
 [2018.07](http://www.win-vector.com/blog/2018/07/speed-up-your-r-work/) | Speed up your R Work | John Mount
