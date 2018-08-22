@@ -2,7 +2,6 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
-[2018.08](https://www.thoughtworks.com/insights/blog/retail-analytics-hours-seconds-using-r) | Retail analytics: from hours to seconds using R | Bharani Subramaniam
 [2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
 [2018.07](https://www.mango-solutions.com/blog/earl-london-interviews-patrik-punco-noz-medien) | EARL London interviews – Patrik Punco, NOZ Medien | Mango Solutions
 [2018.07](http://www.win-vector.com/blog/2018/07/speed-up-your-r-work/) | Speed up your R Work | John Mount
@@ -17,6 +16,7 @@ Date | Title | Author
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-2-6bae2fd26ebc) | Down the AUC Rabbit Hole and into Open Source: Part 2 | Michael Frasco
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-1-42c47e90e357) | Down the AUC Rabbit Hole and into Open Source: Part 1 | Michael Frasco
 [2018.03](https://www.statworx.com/de/blog/pandas-vs-data-table-a-study-of-data-frames-part-2/) | pandas vs. data.table – A study of data-frames – Part 2 | Tobias Krabel
+[2018.02](https://www.thoughtworks.com/insights/blog/retail-analytics-hours-seconds-using-r) | Retail analytics: from hours to seconds using R | Bharani Subramaniam
 [2018.02](https://www.statworx.com/de/blog/pandas-vs-data-table-a-study-of-data-frames/) | pandas vs. data.table – A study of data-frames | Christian Moreau
 [2018.02](https://www.codementor.io/zhuojiadai/julia-vs-r-vs-python-string-sort-performance-an-unfinished-journey-to-optimizing-julia-s-performance-f57tf9f8s) | Julia vs R vs Python: string-sort performance + an unfinished journey to optimizing Julia's performance | ZJ
 [2018.02](https://scottishsnow.wordpress.com/2018/02/18/dplyr-lapply-for-loop/) | dplyr, (mc)lapply, for-loop and speed | Mike Spencer
