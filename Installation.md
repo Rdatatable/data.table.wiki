@@ -26,9 +26,9 @@ On Windows, when upgrading any package that uses compiled code, it appears to be
 
 We run Windows builds on GitLab CI where windows binaries are published in a more R-native way, thus you can use below commands.
 ```r
-install.packages("data.table", repos="https://gitlab.com/Rdatatable/data.table")
+install.packages("data.table", repos="https://Rdatatable.gitlab.io/data.table")
 # or, which install only if newer version (by git commit hash) is available
-data.table::update.dev.pkg(repo="https://gitlab.com/Rdatatable/data.table")
+data.table::update.dev.pkg(repo="https://Rdatatable.gitlab.io/data.table")
 ```
 
 * Install from AppVeyor
