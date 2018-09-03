@@ -4,6 +4,18 @@ Or, in other words, a problem shared is a problem halved.
 
 ---
 
+[1 Sep 2018 Dorothy Bishop](https://twitter.com/deevybee/status/1035932321650823168)
+> the way R defaults to treating variables as factors causes me endless problems. just converted a numeric matrix to dataframe & all cols became factor. Are there any benefits of this, or is it just perversity of developers?
+
+[1 Sep 2018 Dorothy Bishop](https://twitter.com/deevybee/status/1035937874250792960)
+> There's also the way the default is to create the levels in alphabetic order. Whose bright idea was that?
+
+I have things to say in this thread, but the derogatory language "perversity of developers" and "whose bright idea was that?" causes me to check-out. This kind of spear-throwing language works, though. It sways a community and people like it. Quietly choosing a better default (`stringsAsFactors=FALSE`) and having respect for the authors of R (as I did and do) does not work.
+
+She is a professor of Oxford with 30k followers. Is she using the adjective "perverse" and "bright idea" with respect to Prof Brian Ripley also at Oxford, or would she change her language if she either i) knew the people she was referring to, and/or ii) subsequently discovered the reasons. I put my tin hat on and went with [this reply](https://twitter.com/MattDowle/status/1036676404262232065).
+
+---
+
 [11 May 2018 Matt Cowgill on Twitter](https://twitter.com/MattCowgill/status/994541449076097024)
 > or do it in a slower, but more readable way with dplyr
 
