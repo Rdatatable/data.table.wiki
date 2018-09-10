@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.09](https://github.com/jaapwalhout/data.table-tutorial-uros2018/blob/master/data.table_tutorial_uRos2018.pdf?raw=true) | Tutorial: Fast and efficient data manipulation with data.table | Jaap Walhout
 [2018.08](http://www.win-vector.com/blog/2018/08/r-tip-use-radix-sort/) | R Tip: Consider Radix Sort | John Mount
 [2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
 [2018.07](https://www.mango-solutions.com/blog/earl-london-interviews-patrik-punco-noz-medien) | EARL London interviews – Patrik Punco, NOZ Medien | Mango Solutions
