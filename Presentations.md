@@ -1,6 +1,6 @@
 *2018.09.17* : ALTREP from a data.table perspective, Matt Dowle, DSC Stanford
 
-*2018.09.12* : Tutorial: fast and efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)<br>
+*2018.09.12* : Tutorial: efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)<br>
 [![](/Rdatatable/data.table/wiki/pictures/uRos2018_Jaap.jpg)](https://github.com/jaapwalhout/data.table-tutorial-uros2018)
 
 ---
