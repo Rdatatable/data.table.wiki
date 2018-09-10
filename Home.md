@@ -54,7 +54,7 @@ See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.co
 DT[2]                                       # 2nd row
 DT[2:3]                                     # 2nd and 3rd row
 w=2:3; DT[w]                                # same
-DT[order(x)]                                # no need for DT$ prefix; use the column name x as a variable
+DT[order(x)]                                # no need for DT$ prefix before column x
 DT[order(x), ]                              # same; the ',' is optional
 DT[y>2]                                     # all rows where DT$y > 2
 DT[y>2 & v>5]                               # compound logical expressions
