@@ -64,28 +64,28 @@ DT[-(2:4)]                                  # same
 # select|compute columns
 DT[, v]                                     # v column (as vector)
 DT[, list(v)]                               # v column (as data.table)
-DT[, .(v)]                                  # same; .() is a shorthand alias to list()
+DT[, .(v)]                                  # same; .() is an alias for list()
 DT[, sum(v)]                                # sum of column v, returned as vector
-DT[, .(sum(v))]                             # same, but return data.table (column autonamed V1)
-DT[, .(sv=sum(v))]                          # same, but column named "sv"
-DT[, .(v, v*2)]                             # return two column data.table, v and v*2
-
+DT[, .(sum(v))]                             # same but return data.table
+DT[, .(sv=sum(v))]                          # same but name column "sv"
+DT[, .(v, v*2)]                             # return two column data.table
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
 # subset rows and select|compute
-DT[2:3, sum(v)]                             # sum(v) over rows 2 and 3, return vector
-DT[2:3, .(sum(v))]                          # same, but return data.table with column V1
-DT[2:3, .(sv=sum(v))]                       # same, but return data.table with column sv
+DT[2:3, sum(v)]                             # sum(v) over rows 2 and 3
+DT[2:3, .(sum(v))]                          # same, but return data.table
+DT[2:3, .(sv=sum(v))]                       # same, but name column "sv"
 DT[2:5, cat(v, "\n")]                       # just for j's side effect
 
 # select columns the data.frame way
-DT[, 2]                                     # 2nd column, returns a data.table always
+DT[, 2]                                     # 2nd column, a data.table always
 colNum = 2                                  
-DT[, ..colNum]                              # same as DT[, 2] even if colNum is a column name; ..=>one-up
-DT[["v"]]                                   # same as DT[, v] but much lower call overhead
+DT[, ..colNum]                              # same as DT[,2]; ..var => var is one-up
+DT[["v"]]                                   # same as DT[,v] but lower call overhead
 
 # grouping operations - j and by
-DT[, sum(v), by=x]                          # ad hoc by, order of groups preserved in result
-DT[, sum(v), keyby=x]                       # same, but order the result on by cols
-DT[, sum(v), by=x][order(x)]                # same but by chaining expressions together
+DT[, sum(v), by=x]                          # ad hoc by and order of groups preserved
+DT[, sum(v), keyby=x]                       # order the result by group
+DT[, sum(v), by=x][order(x)]                # same by chaining expressions together
 
 # fast ad hoc row subsets (subsets as joins)
 DT["a", on="x"]                             # same as x == "a" but uses binary search (fast)
