@@ -69,7 +69,7 @@ DT[, sum(v)]                                # sum of column v, returned as vecto
 DT[, .(sum(v))]                             # same but return data.table
 DT[, .(sv=sum(v))]                          # same but name column "sv"
 DT[, .(v, v*2)]                             # return two column data.table
-12345678901234567890123456789012345678901234567890123456789012345678901234567890
+
 # subset rows and select|compute
 DT[2:3, sum(v)]                             # sum(v) over rows 2 and 3
 DT[2:3, .(sum(v))]                          # same, but return data.table
