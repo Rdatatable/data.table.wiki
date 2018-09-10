@@ -34,7 +34,10 @@ v1.11.5 (dev) =>
 </td>
 </table>
 
-`data.table` is one of the 9,800 add-on packages for the programming language [R](https://www.r-project.org/about.html) which is popular in [these fields](http://www.maths.lancs.ac.uk/~rowlings/R/TaskViews/). It provides a high-performance version of base R's `data.frame` with syntax and feature enhancements for ease of use, convenience and programming speed.
+`data.table` is one of the 13,000 add-on packages for the programming language [R](https://www.r-project.org/about.html) which is popular in [these fields](http://www.maths.lancs.ac.uk/~rowlings/R/TaskViews/). It provides a high-performance version of base R's `data.frame` with syntax and feature enhancements for ease of use, convenience and programming speed. As of Sep 2018, data.table was the 4th largest Stack Overflow tag about an R package with over [7,000 questions](http://stackoverflow.com/questions/tagged/data.table), the 10th [most starred](http://www.r-pkg.org/starred) R package on GitHub and had over 650 CRAN and Bioconductor packages using it.<br>
+
+We have updated the 2014 grouping benchmarks comparing data.table to pandas and dplyr, and now included Spark and pydatatable. The benchmark is automated and runs regularly against the latest versions of these packages. It is a work in progress.<br>
+[![](/Rdatatable/data.table/wiki/pictures/bench.png)](https://h2oai.github.io/db-benchmark/)
 
 [![](/Rdatatable/data.table/wiki/pictures/USTV.png)](http://blog.revolutionanalytics.com/2016/12/food-inspection-forecasting.html) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
 [![](/Rdatatable/data.table/wiki/pictures/origins.png)](http://datascience.la/matt-dowles-data-table-talk-from-user-2014/)<br>
@@ -75,19 +78,3 @@ Version 1.0 was released to CRAN in 2006. In June 2014 we moved from R-Forge to 
 [![](/Rdatatable/data.table/wiki/pictures/birthday.png)](https://twitter.com/MattDowle/status/720872742933831680)
 
 Guidelines for filing issues / pull requests: [Contribution Guidelines](https://github.com/Rdatatable/data.table/wiki/Contributing).
-
-As of 30 Dec 2016, data.table was the **3rd** largest [Stack Overflow](http://stackoverflow.com/questions/tagged/data.table) tag about an R package, the **8th** [most starred](http://www.r-pkg.org/starred) R package on GitHub, had **321** [CRAN](http://www.maths.lancs.ac.uk/~rowlings/R/TaskViews/) and [Bioconductor](http://www.bioconductor.org/) packages using it and was the **#1** [most directly downloaded](https://www.rdocumentation.org/trends) R package on RStudio's CRAN mirror.<br>
-<table>
-<td valign="top">
-  <a   href="http://stackoverflow.com/questions/tagged/data.table">
-  <img  src="https://github.com/Rdatatable/data.table/wiki/pictures/DTtag.png"></a>
-</td>
-<td valign="top">
-  <a   href="http://www.r-pkg.org/starred">
-  <img  src="https://github.com/Rdatatable/data.table/wiki/pictures/moststarred.png"></a>
-</td>
-<td>
-  <a   href="https://www.rdocumentation.org/trends">
-  <img  src="https://github.com/Rdatatable/data.table/wiki/pictures/mostdirectlydownloaded.png"></a>
-</td>
-</table>
