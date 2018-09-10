@@ -115,7 +115,7 @@ DT[X, on="x"]                               # right join
 X[DT, on="x"]                               # left join
 DT[X, on="x", nomatch=0]                    # inner join
 DT[!X, on="x"]                              # not join
-DT[X, on=c(y="v")]                          # join using column "y" of DT with column "v" of X
+DT[X, on=c(y="v")]                          # join DT$y to X$v
 DT[X, on="y==v"]                            # same
 
 DT[X, on=.(y<=foo)]                         # non-equi join
@@ -134,7 +134,7 @@ DT[X, on=.(x, v>=v), sum(y)*foo, by=.EACHI] # non-equi join with by=.EACHI
 
 # setting keys
 kDT = copy(DT)                              # (deep) copy DT to kDT to work with it.
-setkey(kDT,x)                               # set a 1-column key. No quotes, for convenience.
+setkey(kDT,x)                               # set a 1-column key.
 setkeyv(kDT,"x")                            # same (v in setkeyv stands for vector)
 v="x"
 setkeyv(kDT,v)                              # same
@@ -143,7 +143,7 @@ key(kDT)                                    # "x"
 
 # fast *keyed* subsets
 kDT["a"]                                    # subset-as-join on *key* column 'x'
-kDT["a", on="x"]                            # same, being explicit using 'on=' (preferred)
+kDT["a", on="x"]                            # same, being explicit using 'on='
 
 # all together
 kDT[!"a", sum(v), by=.EACHI]                # get sum(v) for each i != "a"
@@ -154,8 +154,8 @@ setkeyv(kDT,c("x","y"))                     # same
 
 # fast *keyed* subsets on multi-column key
 kDT["a"]                                    # join to 1st column of key
-kDT["a", on="x"]                            # on= is optional, but is preferred
-kDT[.("a")]                                 # same, .() is an alias for list()
+kDT["a", on="x"]                            # on= is optional but preferred
+kDT[.("a")]                                 # same; .() is an alias for list()
 kDT[list("a")]                              # same
 kDT[.("a", 3)]                              # join to 2 columns
 kDT[.("a", 3:6)]                            # join 4 rows (2 missing)
@@ -171,17 +171,17 @@ DT[.N]                                      # last row
 DT[, .N]                                    # total number of rows in DT
 DT[, .N, by=x]                              # number of rows in each group
 DT[, .SD, .SDcols=x:y]                      # select columns 'x' and 'y'
-DT[, .SD[1]]                                # first row of all columns
-DT[, .SD[1], by=x]                          # first row of 'y' and 'v' for each group in 'x'
-DT[, c(.N, lapply(.SD, sum)), by=x]         # get rows *and* sum columns 'v' and 'y' by group
-DT[, .I[1], by=x]                           # row number in DT corresponding to each group
+DT[, .SD[1]]                                # first row; same as DT[1,]
+DT[, .SD[1], by=x]                          # first row of each group
+DT[, c(.N, lapply(.SD, sum)), by=x]         # number of rows in group alongside sum
+DT[, .I[1], by=x]                           # row number of first row of each group
 DT[, grp := .GRP, by=x]                     # add a group counter column
 X[, DT[.BY, y, on="x"], by=x]               # join within each group to use less ram
 
 # add/update/delete by reference (see ?assign)
 print(DT[, z:=42L])                         # add new column by reference
 print(DT[, z:=NULL])                        # remove column by reference
-print(DT["a", v:=42L, on="x"])              # subassign to existing v column by reference
+print(DT["a", v:=42L, on="x"])              # subassign to existing column by reference
 print(DT["b", v2:=84L, on="x"])             # subassign to new column by reference (NA padded)
 
 DT[, m:=mean(v), by=x][]                    # add new column by reference by group
