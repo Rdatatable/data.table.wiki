@@ -54,7 +54,7 @@ See **data.table compared to dplyr** on [Stack Overflow](http://stackoverflow.co
 DT[2]                                       # 2nd row
 DT[2:3]                                     # 2nd and 3rd row
 w=2:3; DT[w]                                # same
-DT[order(x)]                                # no need for DT$ prefix before column x
+DT[order(x)]                                # no need for DT$ prefix on column x
 DT[order(x), ]                              # same; the ',' is optional
 DT[y>2]                                     # all rows where DT$y > 2
 DT[y>2 & v>5]                               # compound logical expressions
@@ -79,8 +79,8 @@ DT[2:5, cat(v, "\n")]                       # just for j's side effect
 # select columns the data.frame way
 DT[, 2]                                     # 2nd column, a data.table always
 colNum = 2                                  
-DT[, ..colNum]                              # same as DT[,2]; ..var => var is one-up
-DT[["v"]]                                   # same as DT[,v] but lower call overhead
+DT[, ..colNum]                              # same as DT[,2]; ..var => one-up
+DT[["v"]]                                   # same as DT[,v] but lower overhead
 
 # grouping operations - j and by
 DT[, sum(v), by=x]                          # appearance order of groups preserved
@@ -133,7 +133,7 @@ DT[X, sum(v)*i.v, by=.EACHI, on="x"]        # 'i,v' refers to X's v column
 DT[X, on=.(x, v>=v), sum(y)*foo, by=.EACHI] # non-equi join with by=.EACHI
 
 # setting keys
-kDT = copy(DT)                              # (deep) copy DT to kDT to work with it.
+kDT = copy(DT)                              # copy DT to kDT to work with it
 setkey(kDT,x)                               # set a 1-column key.
 setkeyv(kDT,"x")                            # same (v in setkeyv stands for vector)
 v="x"
