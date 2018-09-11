@@ -83,7 +83,7 @@ DT[, ..colNum]                              # same as DT[,2]; ..var => var is on
 DT[["v"]]                                   # same as DT[,v] but lower call overhead
 
 # grouping operations - j and by
-DT[, sum(v), by=x]                          # ad hoc by and order of groups preserved
+DT[, sum(v), by=x]                          # appearance order of groups preserved
 DT[, sum(v), keyby=x]                       # order the result by group
 DT[, sum(v), by=x][order(x)]                # same by chaining expressions together
 
