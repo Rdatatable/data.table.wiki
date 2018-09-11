@@ -88,18 +88,18 @@ DT[, sum(v), keyby=x]                       # order the result by group
 DT[, sum(v), by=x][order(x)]                # same by chaining expressions together
 
 # fast ad hoc row subsets (subsets as joins)
-DT["a", on="x"]                             # same as x == "a" but uses binary search (fast)
-DT["a", on=.(x)]                            # same, for convenience, no need to quote every column
+DT["a", on="x"]                             # same as x == "a" but uses key (fast)
+DT["a", on=.(x)]                            # same
 DT[.("a"), on="x"]                          # same
-DT[x=="a"]                                  # same, single "==" internally optimised to use binary search (fast)
-DT[x!="b" | y!=3]                           # not yet optimized, currently vector scan subset
-DT[.("b", 3), on=c("x", "y")]               # join on columns x,y of DT; uses binary search (fast)
-DT[.("b", 3), on=.(x, y)]                   # same, but using on=.()
+DT[x=="a"]                                  # same, == internally optimized
+DT[x!="b" | y!=3]                           # not yet optimized
+DT[.("b", 3), on=c("x", "y")]               # same as DT[x=="b" & y==3]
+DT[.("b", 3), on=.(x, y)]                   # same
 DT[.("b", 1:2), on=c("x", "y")]             # no match returns NA
 DT[.("b", 1:2), on=.(x, y), nomatch=0]      # no match row is not returned
-DT[.("b", 1:2), on=c("x", "y"), roll=Inf]   # locf, nomatch row gets rolled by previous row
-DT[.("b", 1:2), on=.(x, y), roll=-Inf]      # nocb, nomatch row gets rolled by next row
-DT["b", sum(v*y), on="x"]                   # on rows where DT$x=="b", calculate sum(v*y)
+DT[.("b", 1:2), on=c("x", "y"), roll=Inf]   # locf, previous row rolls forward
+DT[.("b", 1:2), on=.(x, y), roll=-Inf]      # nocb, next row rolls backward
+DT["b", sum(v*y), on="x"]                   # same as DT[x=="b", sum(v*y)]
 
 # all together
 DT[x!="a", sum(v), by=x]                    # get sum(v) by "x" for each i != "a"
@@ -173,27 +173,25 @@ DT[, .N, by=x]                              # number of rows in each group
 DT[, .SD, .SDcols=x:y]                      # select columns 'x' and 'y'
 DT[, .SD[1]]                                # first row; same as DT[1,]
 DT[, .SD[1], by=x]                          # first row of each group
-DT[, c(.N, lapply(.SD, sum)), by=x]         # number of rows in group alongside sum
+DT[, c(.N, lapply(.SD, sum)), by=x]         # group size alongside sum
 DT[, .I[1], by=x]                           # row number of first row of each group
 DT[, grp := .GRP, by=x]                     # add a group counter column
-X[, DT[.BY, y, on="x"], by=x]               # join within each group to use less ram
+X[, DT[.BY, y, on="x"], by=x]               # join within group to use less ram
 
 # add/update/delete by reference (see ?assign)
 print(DT[, z:=42L])                         # add new column by reference
 print(DT[, z:=NULL])                        # remove column by reference
-print(DT["a", v:=42L, on="x"])              # subassign to existing column by reference
-print(DT["b", v2:=84L, on="x"])             # subassign to new column by reference (NA padded)
+print(DT["a", v:=42L, on="x"])              # subassign to column
+print(DT["b", v2:=84L, on="x"])             # subassign to new column (NA padded)
 
 DT[, m:=mean(v), by=x][]                    # add new column by reference by group
-                                            # NB: postfix [] is shortcut to print()
+                                            # postfix [] is shortcut to print()
 # advanced usage
-DT = data.table(x=rep(c("b","a","c"),each=3), v=c(1,1,1,2,2,1,1,2,2), y=c(1,3,6), a=1:9, b=9:1)
-
 DT[, sum(v), by=.(y%%2)]                    # expressions in by
-DT[, sum(v), by=.(bool = y%%2)]             # same, using a named list to change by column name
+DT[, sum(v), by=.(bool = y%%2)]             # same with name for group expression
 DT[, .SD[2], by=x]                          # get 2nd row of each group
 DT[, tail(.SD,2), by=x]                     # last 2 rows of each group
-DT[, lapply(.SD, sum), by=x]                # sum of all (other) columns for each group
+DT[, lapply(.SD, sum), by=x]                # sum of all columns for each group
 DT[, .SD[which.min(v)], by=x]               # nested query by group
 
 DT[, list(MySum=sum(v),
@@ -205,12 +203,11 @@ DT[, .(a = .(a), b = .(b)), by=x]           # list columns
 DT[, .(seq = min(a):max(b)), by=x]          # j is not limited to just aggregations
 DT[, sum(v), by=x][V1<20]                   # compound query
 DT[, sum(v), by=x][order(-V1)]              # ordering results
-DT[, c(.N, lapply(.SD,sum)), by=x]          # get number of observations and sum per group
-DT[, {tmp <- mean(y);
-      .(a = a-tmp, b = b-tmp)
-      }, by=x]                              # anonymous lambda in 'j', j accepts any valid
-                                            # expression. TO REMEMBER: every element of
-                                            # the list becomes a column in result.
+DT[, c(.N, lapply(.SD,sum)), by=x]          # group size and sums by group
+DT[, {tmp <- mean(y);                       # anonymous lambda in 'j'; j any valid
+      .(a = a-tmp, b = b-tmp)               #   expression where every element
+      }, by=x]                              #   becomes a column in result
+
 pdf("new.pdf")
 DT[, plot(a,b), by=x]                       # can also plot in 'j'
 dev.off()
