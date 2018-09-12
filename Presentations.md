@@ -2,10 +2,10 @@
 
 *2018.09.17* : Life in the Fast Lane: data.table Intro and Best Practices, Bill Gold, [New York OSPM](https://www.meetup.com/nyhackr/events/253855279/)
 
-*2018.09.12* : Tutorial: efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)<br>
-[![](/Rdatatable/data.table/wiki/pictures/uRos2018_Jaap.jpg)](https://github.com/jaapwalhout/data.table-tutorial-uros2018)
-
 ---
+
+*2018.09* : Tutorial: efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)<br>
+[![](/Rdatatable/data.table/wiki/pictures/uRos2018_Jaap.jpg)](https://github.com/jaapwalhout/data.table-tutorial-uros2018)
 
 *2018.08* : Success with OpenMP in R package data.table, Matt Dowle, [JSM Vancouver](http://ww2.amstat.org/meetings/jsm/2018/onlineprogram/ActivityDetails.cfm?SessionID=215097)<br>
 [![](/Rdatatable/data.table/wiki/pictures/JSM2018_slides.png)](talks/JSM2018_Matt.pdf)
