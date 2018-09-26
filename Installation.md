@@ -77,6 +77,8 @@ This way you fetch the last version pushed to master which also passed the full 
 ### **OpenMP enabled compiler for Mac**
 Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not.
 
+#### Step 1
+
 First, ensure that you have command line tools installed. **Do NOT skip** this step. It is essential. See https://github.com/Rdatatable/data.table/issues/1692. From the terminal, type:
 
 ```bash
@@ -84,6 +86,8 @@ xcode-select --install
 ```
 
 If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first.
+
+#### Step 2
 
 **Option 1**
 Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` from the terminal by typing:
@@ -94,14 +98,16 @@ Then, install [homebrew](http://brew.sh/) if you have not already. After that, w
 brew update && brew install llvm
 ```
 
-**Option 2** brew _less_ install
+**Option 2** brew-_less_ install
 ```bash
 wget http://releases.llvm.org/5.0.1/clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
 sudo tar -xzvf clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz -C/usr/local --strip-components 1
 sudo rm clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
 ```
 
-Following that add these lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
+#### Step 3
+
+Add the following lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
 
 ```bash
 # if you downloaded llvm manually above, replace with your chosen NEW_PATH/clang
@@ -117,7 +123,10 @@ CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
 
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` and `CXX` lines might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp or comment `#` after compiling `data.table`.*
 
-Installing R via homebrew might cause additional problems during installation and is not recommended. However, if you want to install it using Homebrew you can find extended instructions to install R and `data.table` in [this blog post](http://luisspuerto.net/2018/01/install-r-100-homebrew-edition-with-openblas-openmp-my-version/). 
+Installing R via homebrew might cause additional problems during installation and is not recommended. However, if you want to install it using Homebrew you can find extended instructions to install R and `data.table` in [this blog post](http://luisspuerto.net/2018/01/install-r-100-homebrew-edition-with-openblas-openmp-my-version/).
+
+#### Step 4 (only if installation error persists)
 
 It has been reported that `gettext` is needed to be installed too. There are several posts online on how to do that, and it may depend on which version of MacOS you have.
- 
+
+If you encounter a `stdio.h file not found` error after following the above instructions, install the package at `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg` so as to create a `/usr/include` directory.
