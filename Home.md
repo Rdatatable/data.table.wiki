@@ -19,17 +19,19 @@
   <a   href="http://depsy.org/package/r/data.table">
   <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"></a>
 <br>
-v1.11.9 (dev) =>
-  &nbsp; Linux/Mac:
+  Linux/Mac:
   <a   href="https://travis-ci.org/Rdatatable/data.table">
   <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
-  &nbsp; Windows:
+  Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
+  Extended CI:
+  <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
+  <img  src="https://user-images.githubusercontent.com/3627377/46255431-7b83da80-c4ba-11e8-8fcf-cfade6a08afe.png"></a>
 <br>
   <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
-  <strong>New presentations July 2018. Click Videos&Slides in sidebar =></strong>
+  <strong>New presentations in 2018. Click "Videos & Slides" in sidebar</strong>
 <br>
 </td>
 </table>
