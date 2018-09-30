@@ -1,7 +1,7 @@
 **[[Home]]**<br>
 **[[Getting started]]**<br>
-**[[Articles]]**<br>
 **[[Videos & Slides | Presentations]]**<br>
+**[[Articles]]**<br>
 **[[Installation]]**<br>
 **[[Support]]**<br>
 **[[Contributing]]**<br>
