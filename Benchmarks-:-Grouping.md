@@ -1,3 +1,7 @@
+**Updated version of Grouping Benchmark, extended for more solutions, is published at [h2oai.github.io/db-benchmark](https://h2oai.github.io/db-benchmark)**
+
+---
+
 * The input data is randomly ordered. No pre-sort. No indexes. No key.
 * 5 simple queries are run: large groups and small groups on different columns of different types.  Similar to what a data analyst might do in practice; i.e., various ad hoc aggregations as the data is explored and investigated.
 * Each package is tested separately in its own fresh session.
