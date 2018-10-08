@@ -2,7 +2,8 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
-[2018.09](http://www.win-vector.com/blog/2018/09/r-tip-give-data-table-a-try/) | R Tip: Give data.table a try | John Mount
+[2018.10](https://recology.info/2018/10/limiting-dependencies/) | limiting dependencies in R package development | Scott Chamberlain
+[**2018.09**](http://www.win-vector.com/blog/2018/09/r-tip-give-data-table-a-try/) | R Tip: Give data.table a try | John Mount
 [2018.08](http://www.win-vector.com/blog/2018/08/timings-of-a-grouped-rank-filter-task/) | Timings of a Grouped Rank Filter Task | John Mount
 [2018.08](http://www.win-vector.com/blog/2018/08/r-tip-use-radix-sort/) | R Tip: Consider Radix Sort | John Mount
 [2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
