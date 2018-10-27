@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.10](https://jozefhajnala.gitlab.io/r/r006-merge/) | How to perform merges (joins) on two or more data frames with base R, tidyverse and data.table | Jozef Hajnala
 [2018.10](https://jozefhajnala.gitlab.io/r/r005-import-csvs/) | How to import a directory of csvs at once with base R and data.table. Can you guess which way is the fastest? | Jozef Hajnala
 [2018.10](http://www.win-vector.com/blog/2018/10/some-r-guides-tidyverse-and-data-table-versions/) | Some R Guides: tidyverse and data.table Versions | John Mount
 [2018.10](http://www.win-vector.com/blog/2018/10/running-the-same-task-in-python-and-r/) | Running the Same Task in Python and R | John Mount
