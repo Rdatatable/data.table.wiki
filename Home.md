@@ -25,9 +25,9 @@
   Windows:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
-  Extended CI:
+  Extended:
   <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
-  <img  src="https://user-images.githubusercontent.com/3627377/46255431-7b83da80-c4ba-11e8-8fcf-cfade6a08afe.png"></a>
+  <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/build.svg"></a>
 <br>
   <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
