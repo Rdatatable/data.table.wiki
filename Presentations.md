@@ -1,3 +1,6 @@
+*2018.10* : data.table for R and Python, Matt Dowle, [H2OWorld London](http://h2oworld.h2o.ai/h2o-world-london/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/H2OLondon2018_video.png)](https://youtu.be/Ddr8N9STSuI)
+![](/Rdatatable/data.table/wiki/pictures/H2OLondon2018_Matt.jpg)
 
 *2018.09* : Life in the Fast Lane: data.table Intro and Best Practices, Bill Gold, [New York OSPM](https://www.meetup.com/nyhackr/events/253855279/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/NYR2018_Bill.png)](https://youtu.be/ztTDLefpPVY?t=1m54s)
