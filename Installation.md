@@ -130,3 +130,9 @@ Installing R via homebrew might cause additional problems during installation an
 It has been reported that `gettext` is needed to be installed too. There are several posts online on how to do that, and it may depend on which version of MacOS you have.
 
 If you encounter a `stdio.h file not found` error after following the above instructions, install the package at `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg` so as to create a `/usr/include` directory.
+
+To install this package, you can either double click the file or run
+
+```bash
+sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
+```
