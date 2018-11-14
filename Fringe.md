@@ -4,6 +4,11 @@ Or, in other words, a problem shared is a problem halved.
 
 ---
 
+[12 Oct 2018](https://twitter.com/data_datum/status/1050999623106613248)
+> What option is your favourite for data manipulation? Why? #R #data #rstats #rstatses #dplyr #datatable
+
+data.table lost this poll of 82 votes by a large margin: 74% dplyr, 21% data.table. I retweeted it [here](https://twitter.com/MattDowle/status/1060607353509208065) to be fair not to ignore it. Polls like this work. They sway a community. The data.table project simply doesn't have the amount of sustained public support that dplyr does. Popularity is _the_ most important metric for _most_ people when choosing which project to support. Which is why popularity polls are done. Whereas creators, contributors and users of data.table tend to be independently minded, perhaps. I point to the Stack Overflow comparison [here](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) where data.table currently has 415 votes vs dplyr 318.
+
 [1 Sep 2018 Dorothy Bishop](https://twitter.com/deevybee/status/1035932321650823168)
 > the way R defaults to treating variables as factors causes me endless problems. just converted a numeric matrix to dataframe & all cols became factor. Are there any benefits of this, or is it just perversity of developers?
 
