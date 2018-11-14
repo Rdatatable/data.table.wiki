@@ -22,10 +22,10 @@
   Linux/Mac:
   <a   href="https://travis-ci.org/Rdatatable/data.table">
   <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
-  Windows:
+  Win:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
-  Extended:
+  Extra:
   <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
   <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/build.svg"></a>
 <br>
