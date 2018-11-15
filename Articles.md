@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.11](https://amateurdatasci.rbind.io/post/wrangling-manipulation-ph-cpi-data-table/) | Wrangling and Manipulation of Monthly Philippine Consumer Price Index | Recle Vibal
 [2018.10](https://www.r-bloggers.com/now-fread-from-data-table-can-read-gz-and-bz2-files-directly/) | Now "fread" from data.table can read "gz" and "bz2" files directly | Pradeep Mavuluri
 [2018.10](https://jozefhajnala.gitlab.io/r/r006-merge/) | How to perform merges (joins) on two or more data frames with base R, tidyverse and data.table | Jozef Hajnala
 [2018.10](https://jozefhajnala.gitlab.io/r/r005-import-csvs/) | How to import a directory of csvs at once with base R and data.table. Can you guess which way is the fastest? | Jozef Hajnala
