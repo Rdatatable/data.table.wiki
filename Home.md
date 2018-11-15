@@ -27,7 +27,7 @@
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
   Extra:
   <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
-  <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/build.svg"></a>
+  <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/pipeline.svg"></a>
 <br>
   <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
