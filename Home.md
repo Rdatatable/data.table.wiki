@@ -31,7 +31,7 @@
 <br>
   <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
-  <strong>New presentations in 2018. Click "Videos & Slides" in sidebar</strong>
+  <strong>New presentations in 2018. Click "Events" in sidebar</strong>
 <br>
 </td>
 </table>
