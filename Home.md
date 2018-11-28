@@ -29,9 +29,9 @@
   <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
   <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/pipeline.svg"></a>
 <br>
-  <strong>Latest news: <a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
+  Latest news from dev: <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
-  <strong>New presentations in 2018. Click "Events" in sidebar</strong>
+  New presentations in 2018. Click <strong><a href="https://github.com/Rdatatable/data.table/wiki/Presentations">Events</a></strong> in sidebar menu.
 <br>
 </td>
 </table>
