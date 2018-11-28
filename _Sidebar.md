@@ -1,6 +1,6 @@
 **[[Home]]**<br>
 **[[Getting started]]**<br>
-**[[Videos & Slides | Presentations]]**<br>
+**[[Events: Videos & Slides | Presentations]]**<br>
 **[[Articles]]**<br>
 **[[Installation]]**<br>
 **[[Support]]**<br>
