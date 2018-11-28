@@ -1,3 +1,7 @@
+*2018.12.01* : Workshop: Getting Started in R and data.table, Saghir Bashir, [Data Science Unplugged Lisbon](https://www.meetup.com/Data-Science-Unplugged/events/256569446/)
+
+---
+
 *2018.10* : data.table for R, Python and updated-daily benchmarks, Matt Dowle, [H2OWorld London](http://h2oworld.h2o.ai/h2o-world-london/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2OLondon2018_video.png)](https://youtu.be/Ddr8N9STSuI)
 ![](/Rdatatable/data.table/wiki/pictures/H2OLondon2018_Matt.jpg)
