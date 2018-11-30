@@ -10,7 +10,8 @@
 [![](/Rdatatable/data.table/wiki/pictures/NYR2018_Bill.png)](https://youtu.be/ztTDLefpPVY?t=1m54s)
 [![](/Rdatatable/data.table/wiki/pictures/NYR2018_Bill_slides.png)](https://github.com/billcgold/presentations/tree/master/data.table-nyhackr_2018-09-17)
 
-*2018.09* : ALTREP from a data.table perspective, Matt Dowle, DSC Stanford
+*2018.09* : ALTREP from a data.table perspective, Matt Dowle, DSC Stanford<br>
+I didn't use slides. I talked ad-lib and showed code on screen.
 
 *2018.09* : Tutorial: efficient data manipulation with data.table, Jaap Walhout, [uRos The Hague](https://www.aanmelder.nl/uros2018)<br>
 [![](/Rdatatable/data.table/wiki/pictures/uRos2018_Jaap.jpg)](https://github.com/jaapwalhout/data.table-tutorial-uros2018)
