@@ -8,7 +8,7 @@
 
 ---
 
-**UPDATED RESULTS USING LATEST VERSIONS ARE NOW AVAILABLE HERE: [h2oai.github.io/db-benchmark](https://h2oai.github.io/db-benchmark)**<br>
+**UPDATED RESULTS USING LATEST VERSIONS: [h2oai.github.io/db-benchmark](https://h2oai.github.io/db-benchmark)**<br>
 **RESULTS BELOW FROM 2014 ARE KEPT HERE FOR REFERENCE**<br>
 **SCROLL DOWN FOR REPRODUCIBLE CODE AND FAQ** 
 
