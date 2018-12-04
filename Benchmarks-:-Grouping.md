@@ -1,7 +1,3 @@
-**Updated version of Grouping Benchmark, extended for more solutions, is published at [h2oai.github.io/db-benchmark](https://h2oai.github.io/db-benchmark)**
-
----
-
 * The input data is randomly ordered. No pre-sort. No indexes. No key.
 * 5 simple queries are run: large groups and small groups on different columns of different types.  Similar to what a data analyst might do in practice; i.e., various ad hoc aggregations as the data is explored and investigated.
 * Each package is tested separately in its own fresh session.
@@ -9,7 +5,14 @@
 * The results are compared and checked allowing for numeric tolerance and column name differences.
 * It is the toughest test we can think of but happens to be realistic and very common. Your mileage may of course vary.
 
-Scroll down to find reproducible code, system info and FAQ.
+
+---
+
+**UPDATED RESULTS USING LATEST VERSIONS ARE NOW AVAILABLE HERE: [h2oai.github.io/db-benchmark](https://h2oai.github.io/db-benchmark)**<br>
+**RESULTS BELOW FROM 2014 ARE KEPT HERE FOR REFERENCE**<br>
+**SCROLL FURTHER DOWN FOR THE REPRODUCIBLE CODE AND FAQ WHICH IS STILL RELEVANT** 
+
+---
 
 [[bench/grouping.1E9.png]]
 ***
