@@ -29,6 +29,9 @@ I talked ad-lib and showed code on screen; no slides.<br>
 *2018.06* : Data munging in driverless.ai with datatable, Pasha Stetsenko, [H2OWorld New York](http://h2oworld.h2o.ai/newyork/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2ONY2018_Pasha.png)](https://youtu.be/vVsNDOPjtWI)
 
+*2018.05* : Top 10 reasons to use data.table; Océane Jossome, Titouan Robert and Fanny Meyer, [dreamRs 2018](https://www.dreamrs.fr/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/dreamR2018.png)](https://github.com/dreamRs/talks/blob/master/20180528_RAddicts_datatable.pdf)
+
 *2018.05* : The beauty of data manipulation with data.table, János Divényi, [eRum Budapest](http://2018.erum.io/#workshops)<br>
 ![](/Rdatatable/data.table/wiki/pictures/eRum2018_Janos.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/eRum2018_slides.png)]( http://divenyijanos.github.io/documents/erum_workshop_datatable.html)
