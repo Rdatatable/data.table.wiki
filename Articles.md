@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2018.12](https://r-some-blog.blogspot.com/2018/12/smartly-select-and-mutate-data-frame_9.html) | Smartly select and mutate data frame columns, using dict | Roman Pahl
 [2018.11](http://www.deeplytrivial.com/2018/11/statistics-sunday-reading-and-creating.html) | Statistics Sunday: Reading and Creating a Data Frame with Multiple Text Files | Sara Locatelli
 [2018.11](https://amateurdatasci.rbind.io/post/wrangling-manipulation-ph-cpi-data-table/) | Wrangling and Manipulation of Monthly Philippine Consumer Price Index | Recle Vibal
 [2018.10](https://www.r-bloggers.com/now-fread-from-data-table-can-read-gz-and-bz2-files-directly/) | Now "fread" from data.table can read "gz" and "bz2" files directly | Pradeep Mavuluri
