@@ -1,3 +1,7 @@
+2019.01.10 : Introduction to Automatic and Scalable Machine Learning with H2O and R (afternoon session data.table), Dmytro Perepolkin and Raoul Wolf, [University of Oslo Library](https://www.ub.uio.no/english/courses-events/events/all-libraries/2019/research-bazaar/190110_MachineLearning.html)
+
+---
+
 *2018.12.01* : Workshop: Getting Started in R and data.table, Saghir Bashir, [Data Science Unplugged Lisbon](https://www.meetup.com/Data-Science-Unplugged/events/256569446/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/Lisbon2018_Saghir.jpg)
 
