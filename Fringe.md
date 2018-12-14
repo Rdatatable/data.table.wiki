@@ -7,7 +7,7 @@ Or, in other words, a problem shared is a problem halved.
 [13 Dec 2018 Oleksiy Anokhin](https://twitter.com/OleksiyAnokhin/status/1073387856100503555)
 > Dear @MattDowle , thanks for your attention. Again with all FULL RESPECT and ZERO INTENTION to undermine your great work! For many R users syntax is the key. IMHO data.table without more simple syntax reminds me a fantastic research report without good visualization. Warmly, OA
 
-No comment really. Just logging it here as that's the point of this fringe page to collect negative opinions. He also made this interesting meme :<br>
+No comment really. Just logging it here as that's the point of this fringe page to collect negative opinions. He also made this interesting meme which I think captures quite well the situation.<br>
 [![](/Rdatatable/data.table/wiki/pictures/meme.png)](https://twitter.com/MattDowle/status/1073308777368055808)
 
 ---
