@@ -4,7 +4,15 @@ Or, in other words, a problem shared is a problem halved.
 
 ---
 
-[12 Oct 2018](https://twitter.com/data_datum/status/1050999623106613248)
+[13 Dec 2018 Oleksiy Anokhin](https://twitter.com/OleksiyAnokhin/status/1073387856100503555)
+> Dear @MattDowle , thanks for your attention. Again with all FULL RESPECT and ZERO INTENTION to undermine your great work! For many R users syntax is the key. IMHO data.table without more simple syntax reminds me a fantastic research report without good visualization. Warmly, OA
+
+No comment really. Just logging it here as that's the point of this fringe page to collect negative opinions. He also made this interesting meme :<br>
+[![](/Rdatatable/data.table/wiki/pictures/meme.png)](https://twitter.com/MattDowle/status/1073308777368055808)
+
+---
+
+[12 Oct 2018 Roxana Noelia](https://twitter.com/data_datum/status/1050999623106613248)
 > What option is your favourite for data manipulation? Why? #R #data #rstats #rstatses #dplyr #datatable
 
 data.table lost this poll of 82 votes by a large margin: 74% dplyr, 21% data.table. I retweeted it [here](https://twitter.com/MattDowle/status/1060607353509208065) to be fair not to ignore it. Note that the wrong data.table tag was used (#datatable should be #rdatatable). But polls like this work. They sway a community. The data.table project simply doesn't have the amount of sustained public support that dplyr does. Popularity is _the_ most important metric for _most_ people when choosing which project to support. Which is why popularity receives so much attention. Whereas creators, contributors and users of data.table tend to be independently minded, perhaps. I point to the Stack Overflow comparison [here](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) where data.table currently has 415 votes vs dplyr 318.
