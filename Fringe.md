@@ -7,7 +7,7 @@ Or, in other words, a problem shared is a problem halved.
 [18 Dec 2018](https://twitter.com/dzj_evalparse/status/1074982478211735553)
 > TFW when you first use 'bind_rows' instead of 'rbind' and the heavens open up and cherubs sing #rstats #tidyverse
 
-Another example of RStudio/tidyverse getting the credit for a something I did first. Why can't they credit data.table? I am known for speaking up on the question of lack of credit, and I [replied](https://twitter.com/MattDowle/status/1075134262473646082) anyway expecting criticism :  
+Another example of RStudio/tidyverse getting the credit for a something I did first. Why can't they credit data.table? I am known for speaking up on the question of lack of credit, but I [replied](https://twitter.com/MattDowle/status/1075134262473646082) anyway expecting criticism :  
 
 > [data.table::rbindlist] pre-dated bind_rows by years. But it's not in RStudio's interests to tell people that, is it. Most users don't care. I wasted my time.
 
