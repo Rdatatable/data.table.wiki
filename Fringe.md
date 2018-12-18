@@ -4,6 +4,17 @@ Or, in other words, a problem shared is a problem halved.
 
 ---
 
+[18 Dec 2018](https://twitter.com/dzj_evalparse/status/1074982478211735553)
+> TFW when you first use 'bind_rows' instead of 'rbind' and the heavens open up and cherubs sing #rstats #tidyverse
+
+Another example of RStudio/tidyverse getting the credit for a something I did first. Why can't they credit data.table? I am known for speaking up on the question of lack of credit, and I [replied](https://twitter.com/MattDowle/status/1075134262473646082) anyway expecting criticism :  
+
+> [data.table::rbindlist] pre-dated bind_rows by years. But it's not in RStudio's interests to tell people that, is it. Most users don't care. I wasted my time.
+
+This issue has built up over many years. It's continuing a pattern; a marketing strategy by tidyverse/RStudio which most users like and want.
+
+---
+
 [13 Dec 2018 Oleksiy Anokhin](https://twitter.com/OleksiyAnokhin/status/1073387856100503555)
 > Dear @MattDowle , thanks for your attention. Again with all FULL RESPECT and ZERO INTENTION to undermine your great work! For many R users syntax is the key. IMHO data.table without more simple syntax reminds me a fantastic research report without good visualization. Warmly, OA
 
