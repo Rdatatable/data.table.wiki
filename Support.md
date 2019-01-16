@@ -10,7 +10,7 @@ When asking for free support please keep in mind that this software is written a
 
 5. If you don't know how to do something, state what you've tried already; e.g., which search strings precisely did you try, what is your input and what is your desired output.
 
-6. Be sure to tag the question both [r] and [data.table] otherwise it won't be seen by those watching the tag.
+6. On StackOverflow, be sure to tag the question both [r] and [data.table] otherwise it won't be seen by those watching the tag.
 
 Please DO NOT contact a project member directly (e.g. using email or twitter), UNLESS : 
 * you have already raised a **[question on Stack Overflow](http://stackoverflow.com/questions/tagged/data.table)** or raised an **[issue on Github](https://github.com/Rdatatable/data.table/issues)** and the solution or progress is unsatisfactory. In this case include a link to the question or issue and why you are bringing it to our attention. We welcome such emails or tweets.
