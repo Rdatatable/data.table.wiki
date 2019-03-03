@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.03](https://jozefhajnala.gitlab.io/r/r912-datatable-grouping-sets/) | Creating blazing fast pivot tables from R with data.table - now with subtotals using grouping sets | Jozef Hajnala
 [2019.02](https://jozefhajnala.gitlab.io/r/r911-datatable-cedta/) | Verbose data.table and uncovering hidden cedta's data table awareness decisions | Jozef Hajnala
 [2018.12](http://www.win-vector.com/blog/2018/12/timing-grouped-means/) | Timing Grouped Mean Calculation in R | John Mount
 [2018.12](https://jozefhajnala.gitlab.io/r/r008-sorting-data/) | R:case4base - Sorting data with base R | Jozef Hajnala
