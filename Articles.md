@@ -2,7 +2,8 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
-[2019.03](https://jozefhajnala.gitlab.io/r/r912-datatable-grouping-sets/) | Creating blazing fast pivot tables from R with data.table - now with subtotals using grouping sets | Jozef Hajnala
+[2019.03](http://www.win-vector.com/blog/2019/03/unit-tests-in-r/) | Unit Tests in R | John Mount
+[**2019.03**](https://jozefhajnala.gitlab.io/r/r912-datatable-grouping-sets/) | Creating blazing fast pivot tables from R with data.table - now with subtotals using grouping sets | Jozef Hajnala
 [2019.02](https://www.brodieg.com/2019/02/24/a-strategy-for-faster-group-statisitics/) | A strategy for faster group statistics | Brodie Gaslam
 [2019.02](https://jozefhajnala.gitlab.io/r/r911-datatable-cedta/) | Verbose data.table and uncovering hidden cedta's data table awareness decisions | Jozef Hajnala
 [2018.12](http://www.win-vector.com/blog/2018/12/timing-grouped-means/) | Timing Grouped Mean Calculation in R | John Mount
