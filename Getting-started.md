@@ -14,7 +14,7 @@
 * [pdf manual](https://cloud.r-project.org/web/packages/data.table/data.table.pdf)
 * [devel html manual](https://rdatatable.gitlab.io/data.table/library/data.table/html/00Index.html)
 * [cheat sheet](https://s3.amazonaws.com/assets.datacamp.com/img/blog/data+table+cheat+sheet.pdf)
-* [in-depth tables in R](https://franknarf1.github.io/r-tutorial/_book/tables.html)
+* [in-depth tables tutorial](https://franknarf1.github.io/r-tutorial/_book/tables.html)
 
 ### Questions & Answers
 
