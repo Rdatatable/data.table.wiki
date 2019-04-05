@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.04](http://www.win-vector.com/blog/2019/04/what-are-the-popular-r-packages/) | What are the Popular R Packages? | John Mount
 [2019.03](http://dirk.eddelbuettel.com/blog/2019/03/14/#020_dependency_badges) | Dependencies. Now with badges! | Dirk Eddelbuettel
 [2019.03](http://www.win-vector.com/blog/2019/03/unit-tests-in-r/) | Unit Tests in R | John Mount
 [**2019.03**](https://jozefhajnala.gitlab.io/r/r912-datatable-grouping-sets/) | Creating blazing fast pivot tables from R with data.table - now with subtotals using grouping sets | Jozef Hajnala
