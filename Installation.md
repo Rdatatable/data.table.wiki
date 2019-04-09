@@ -1,4 +1,4 @@
-## v1.12.0 on CRAN 13 Jan 2019  (v1.12.2 submitted 28 Mar 2019)
+## v1.12.2 on CRAN 07 Apr 2019
 
 Linux, Mac and Windows
 
