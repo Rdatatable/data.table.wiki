@@ -7,8 +7,7 @@
 </td>
 <td>
   <a   href="https://cran.r-project.org/web/checks/check_results_data.table.html">
-  <img  src="https://cranchecks.info/badges/flavor/windows/data.table"></a>
-<!-- 'windows' until 3494 has cleared (that problem does not warrant putting users off); then 'release' -->
+  <img  src="https://cranchecks.info/badges/flavor/release/data.table"></a>
 <!-- see: https://github.com/ropensci/cchecksapi#badges. -->
 
   <a   href="http://codecov.io/github/Rdatatable/data.table?branch=master">
