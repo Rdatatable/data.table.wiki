@@ -14,6 +14,5 @@
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@arun_sriniv**](https://twitter.com/arun_sriniv)<br>
 ![](/Rdatatable/data.table/wiki/icons/so-icon.png)[![](/Rdatatable/data.table/wiki/icons/so-tag.png)](http://stackoverflow.com/questions/tagged/data.table)
 
-<a href="https://www.datacamp.com/courses/data-manipulation-in-r-with-datatable"><img src="/Rdatatable/data.table/wiki/icons/DataCamp.png"></a>
 <a href="https://github.com/h2oai"><img src="/Rdatatable/data.table/wiki/icons/H2O.png"></a>
 
