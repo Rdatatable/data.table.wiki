@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.05](https://datascienceplus.com/using-data-cubes-with-r/) | Using Data Cubes with R | Kristian Larsen
 [2019.04](http://www.win-vector.com/blog/2019/04/what-are-the-popular-r-packages/) | What are the Popular R Packages? | John Mount
 [2019.04](https://r-posts.com/coke-vs-pepsi-data-table-vs-tidy-examining-consumption-preferences-for-data-scientists/) | Coke vs. Pepsi? data.table vs. tidy? Examining Consumption Preferences for Data Scientists | Audris Mockus
 [**2019.03**](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) | A data.table and dplyr tour | Atrebas
