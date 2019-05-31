@@ -13,7 +13,7 @@ Date | Title | Author
 [2019.02](https://www.brodieg.com/2019/02/24/a-strategy-for-faster-group-statisitics/) | A strategy for faster group statistics | Brodie Gaslam
 [2019.02](https://jozefhajnala.gitlab.io/r/r911-datatable-cedta/) | Verbose data.table and uncovering hidden cedta's data table awareness decisions | Jozef Hajnala
 [2018.12](http://www.win-vector.com/blog/2018/12/timing-grouped-means/) | Timing Grouped Mean Calculation in R | John Mount
-[2018.12](https://jozefhajnala.gitlab.io/r/r008-sorting-data/) | R:case4base - Sorting data with base R | Jozef Hajnala
+[2018.12](https://jozefhajnala.gitlab.io/r/r008-sorting-data/) | How to sort data by one or more columns with base R, dplyr and data.table | Jozef Hajnala
 [2018.12](https://r-some-blog.blogspot.com/2018/12/smartly-select-and-mutate-data-frame_9.html) | Smartly select and mutate data frame columns, using dict | Roman Pahl
 [2018.11](http://www.deeplytrivial.com/2018/11/statistics-sunday-reading-and-creating.html) | Statistics Sunday: Reading and Creating a Data Frame with Multiple Text Files | Sara Locatelli
 [2018.11](https://amateurdatasci.rbind.io/post/wrangling-manipulation-ph-cpi-data-table/) | Wrangling and Manipulation of Monthly Philippine Consumer Price Index | Recle Vibal
