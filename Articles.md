@@ -6,6 +6,7 @@ Date | Title | Author
 [**2019.05**](https://twitter.com/MeganStodel/status/1134014383615565826) | Three reasons why I use data.table | Megan Stodel
 [2019.05](https://datascienceplus.com/using-data-cubes-with-r/) | Using Data Cubes with R | Kristian Larsen
 [2019.05](https://blog.r-hub.io/2019/05/02/cranlogs-2-1-1/) | cranlogs 2.1.1 is on CRAN! | R-hub blog
+[2019.05](https://tdhock.github.io/blog/2019/windows-dll/) | R package installation on windows considered harmful | Toby Dylan Hocking
 [**2019.04**](https://martinctc.github.io/blog/using-data.table-with-magrittr-pipes-best-of-both-worlds/) | Using data.table with magrittr pipes: best of both worlds | Martin Chan
 [2019.04](http://www.win-vector.com/blog/2019/04/what-are-the-popular-r-packages/) | What are the Popular R Packages? | John Mount
 [2019.04](https://r-posts.com/coke-vs-pepsi-data-table-vs-tidy-examining-consumption-preferences-for-data-scientists/) | Coke vs. Pepsi? data.table vs. tidy? Examining Consumption Preferences for Data Scientists | Audris Mockus
