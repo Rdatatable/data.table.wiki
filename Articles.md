@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.06](https://www.brodieg.com/2019/06/10/base-vs-data-table/) | Hydra Cronciles, part II: beating data.table at its own game* | Brodie Gaslam
 [2019.06](https://towardsdatascience.com/an-overview-of-pythons-datatable-package-5d3a97394ee9) | An Overview of Python's Datatable package | Parul Pandey
 [**2019.05**](https://twitter.com/MeganStodel/status/1134014383615565826) | Three reasons why I use data.table | Megan Stodel
 [2019.05](https://datascienceplus.com/using-data-cubes-with-r/) | Using Data Cubes with R | Kristian Larsen
