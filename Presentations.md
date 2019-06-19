@@ -2,6 +2,9 @@
 
 ---
 
+*2019.06.18* : why data.table?, Jan Gorecki, [Poznan R User Group](https://www.meetup.com/Poznan-R-User-Group-PAZUR/events/261733766/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/pazur-2019-slides-resized.png)](/Rdatatable/data.table/wiki/talks/PAZUR_2019_why-data.table.pdf)
+
 *2018.12.01* : Workshop: Getting Started in R and data.table, Saghir Bashir, [Data Science Unplugged Lisbon](https://www.meetup.com/Data-Science-Unplugged/events/256569446/) - [Workshop Materials](https://github.com/saghirb/R-datatable-Intro)<br>
 ![](/Rdatatable/data.table/wiki/pictures/Lisbon2018_Saghir.jpg)
 
