@@ -25,7 +25,7 @@ Read [[Support]] wiki on how to properly ask questions and additional informatio
 ### Notices/discussion
 
 * Follow [#rdatatable](https://twitter.com/hashtag/rdatatable)
-* Click watch button at the very top and right of this GitHub repo page
+* Click the 'watch' button at the top and right of this page (next to star and fork)
 
 ### User reviews
 
