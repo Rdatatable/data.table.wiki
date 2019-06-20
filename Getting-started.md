@@ -24,8 +24,8 @@ Read [[Support]] wiki on how to properly ask questions and additional informatio
 
 ### Notices/discussion
 
-* [Use **watch** on github repo](https://github.com/Rdatatable/data.table)
-* [HTML Archive](http://lists.r-forge.r-project.org/pipermail/datatable-help)
+* Follow [#rdatatable](https://twitter.com/hashtag/rdatatable)
+* Click watch button at the top right of [github repo](https://github.com/Rdatatable/data.table)
 
 ### User reviews
 
