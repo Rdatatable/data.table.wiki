@@ -44,6 +44,7 @@ Date | Title | Author
 [2018.04](https://opremicsolutions.de/index.php/benchmarking-the-six-most-used-manipulations-for-data-tables-in-r/#Blog) | Benchmarking the six most used manipulations for data.tables in R | Opremic
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-2-6bae2fd26ebc) | Down the AUC Rabbit Hole and into Open Source: Part 2 | Michael Frasco
 [2018.04](https://medium.com/convoy-tech/down-the-auc-rabbit-hole-and-into-open-source-part-1-42c47e90e357) | Down the AUC Rabbit Hole and into Open Source: Part 1 | Michael Frasco
+[2018.04](franknarf1.github.io/r-tutorial/_book/tables.html) | Quick R Tutorial | Frank Erickson
 [2018.03](https://www.statworx.com/de/blog/pandas-vs-data-table-a-study-of-data-frames-part-2/) | pandas vs. data.table – A study of data-frames – Part 2 | Tobias Krabel
 [2018.02](https://www.thoughtworks.com/insights/blog/retail-analytics-hours-seconds-using-r) | Retail analytics: from hours to seconds using R | Bharani Subramaniam
 [2018.02](https://www.statworx.com/de/blog/pandas-vs-data-table-a-study-of-data-frames/) | pandas vs. data.table – A study of data-frames | Christian Moreau
