@@ -2,6 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[**2019.06**](http://rpubs.com/mfrasco6/i-love-data-table) | data.table is expressive and powerful | Michael Frasco
 [2019.06](https://jozef.io/r917-fread-comparisons/) | How data.table's fread can save you a lot of time and memory, and take input from shell commands | Jozef Hajnala
 [2019.06](https://www.brodieg.com/2019/06/10/base-vs-data-table/) | Hydra Chronicles, part II: beating data.table at its own game* | Brodie Gaslam
 [2019.06](https://towardsdatascience.com/an-overview-of-pythons-datatable-package-5d3a97394ee9) | An Overview of Python's Datatable package | Parul Pandey
