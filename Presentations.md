@@ -1,3 +1,5 @@
+2019.07.08 : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://www.meetup.com/Los-Angeles-R-Users-Group-Data-Science/events/262512372)
+
 2019.01.10 : Introduction to Automatic and Scalable Machine Learning with H2O and R (afternoon session data.table), Dmytro Perepolkin and Raoul Wolf, [University of Oslo Library](https://www.ub.uio.no/english/courses-events/events/all-libraries/2019/research-bazaar/190110_MachineLearning.html)
 
 ---
