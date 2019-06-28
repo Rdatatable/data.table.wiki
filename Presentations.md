@@ -3,7 +3,7 @@
 ---
 
 *2019.06* : why data.table?, Jan Gorecki, [Poznan R User Group](https://www.meetup.com/Poznan-R-User-Group-PAZUR/events/261733766/)<br>
-[![](/Rdatatable/data.table/wiki/pictures/pazur-2019-slides-resized.png)](/Rdatatable/data.table/wiki/talks/PAZUR_2019_why-data.table.pdf)
+[![](/Rdatatable/data.table/wiki/pictures/pazur-2019-slides.png)](/Rdatatable/data.table/wiki/talks/PAZUR_2019_why-data.table.pdf)
 
 *2019.04* : Pipes or Brackets: dplyr and data.table, Jeremy Guinta & Amy Linehan, [satRday LA](https://losangeles2019.satrdays.org/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/SaturdaysLA2019.png)](https://youtu.be/HyGG1H0ryfs)
