@@ -7,6 +7,9 @@
 *2019.06* : why data.table?, Jan Gorecki, [Poznan R User Group](https://www.meetup.com/Poznan-R-User-Group-PAZUR/events/261733766/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/pazur-2019-slides-resized.png)](/Rdatatable/data.table/wiki/talks/PAZUR_2019_why-data.table.pdf)
 
+*2019.04* : Pipes or Brackets: dplyr and data.table, J Guinta & A Linehan, [satRday LA 2019](https://losangeles2019.satrdays.org/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/SaturdaysLA2019.png)](https://youtu.be/HyGG1H0ryfs)
+
 *2018.12* : Workshop: Getting Started in R and data.table, Saghir Bashir, [Data Science Unplugged Lisbon](https://www.meetup.com/Data-Science-Unplugged/events/256569446/) - [Workshop Materials](https://github.com/saghirb/R-datatable-Intro)<br>
 ![](/Rdatatable/data.table/wiki/pictures/Lisbon2018_Saghir.jpg)
 
