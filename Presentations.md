@@ -1,3 +1,5 @@
+2019.07.12 @ 11:48 : Summary of developments in R's data.table package, Arun Srinivasan, [useR! Toulouse](http://www.user2019.fr/talk_schedule/)
+
 2019.07.08 : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://www.meetup.com/Los-Angeles-R-Users-Group-Data-Science/events/262512372)
 
 ---
