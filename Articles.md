@@ -5,6 +5,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 Date | Title | Author
 ---- | ----- | ------
 [2019.06](http://www.win-vector.com/blog/2019/06/my-favorite-data-table-feature/) | My Favorite data.table Feature | John Mount
+[2019.06](https://r-posts.com/coke-vs-pepsi-data-table-vs-tidy-part-2/) | Coke vs. Pepsi? data.table vs. tidy? Part 2) | Beth Milhollin, Russell Zaretzki, and Audris Mockus
 [2019.06](https://edwinth.github.io/blog/flamewars/) | The Psychology of Flame Wars | Edwin Thoen
 [2019.06](http://www.win-vector.com/blog/2019/06/data-table-is-much-better-than-you-have-been-told/) | data.table is Much Better Than You Have Been Told | John Mount
 [**2019.06**](http://rpubs.com/mfrasco6/i-love-data-table) | data.table is expressive and powerful | Michael Frasco
