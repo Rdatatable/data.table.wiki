@@ -31,7 +31,7 @@
 <br>
   Latest news from dev: <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
-  New presentations in 2018: click <strong><a href="https://github.com/Rdatatable/data.table/wiki/Presentations">Events</a></strong> in sidebar menu.
+  New presentations in 2019: click <strong><a href="https://github.com/Rdatatable/data.table/wiki/Presentations">Events</a></strong> in sidebar menu.
 <br>
 </td>
 </table>
