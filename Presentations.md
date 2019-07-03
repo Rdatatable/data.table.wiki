@@ -1,8 +1,12 @@
+### Future presentations
+
 2019.07.12 : Summary of developments in R's data.table package, Arun Srinivasan, [useR! Toulouse](http://www.user2019.fr/talk_schedule/) Fri 12th @ 11:48
 
 2019.07.08 : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://www.meetup.com/Los-Angeles-R-Users-Group-Data-Science/events/262512372)
 
 ---
+
+### Past presentations. Click the images => YouTube or PDF download
 
 *2019.07* : Wrangling 4.6M rows of Financial Data (Home Loans Time Series) in R with data.table, [Matt Dancho](https://twitter.com/mdancho84/status/1146152149266718722), [Business Science Learning Lab](https://www.business-science.io/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/MattDancho_201907.jpg)](/Rdatatable/data.table/wiki//talks/MattDancho_201907.pdf)
