@@ -4,11 +4,12 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
-[2019.06](https://www.johnmackintosh.com/2019-06-30-datatable-by-a-dummy/) | data.table by a dummy | John MacKintosh
-[2019.06](http://www.win-vector.com/blog/2019/06/my-favorite-data-table-feature/) | My Favorite data.table Feature | John Mount
+[**2019.07**](https://eliocamp.github.io/codigo-r/en/2019/07/why-i-love-data-table/) | Why I love data.table | Elio Campitelli
+[**2019.06**](https://www.johnmackintosh.com/2019-06-30-datatable-by-a-dummy/) | data.table by a dummy | John MacKintosh
+[**2019.06**](http://www.win-vector.com/blog/2019/06/my-favorite-data-table-feature/) | My Favorite data.table Feature | John Mount
 [2019.06](https://r-posts.com/coke-vs-pepsi-data-table-vs-tidy-part-2/) | Coke vs. Pepsi? data.table vs. tidy? Part 2) | Beth Milhollin, Russell Zaretzki, and Audris Mockus
 [2019.06](https://edwinth.github.io/blog/flamewars/) | The Psychology of Flame Wars | Edwin Thoen
-[2019.06](http://www.win-vector.com/blog/2019/06/data-table-is-much-better-than-you-have-been-told/) | data.table is Much Better Than You Have Been Told | John Mount
+[**2019.06**](http://www.win-vector.com/blog/2019/06/data-table-is-much-better-than-you-have-been-told/) | data.table is Much Better Than You Have Been Told | John Mount
 [**2019.06**](http://rpubs.com/mfrasco6/i-love-data-table) | data.table is expressive and powerful | Michael Frasco
 [2019.06](https://jozef.io/r917-fread-comparisons/) | How data.table's fread can save you a lot of time and memory, and take input from shell commands | Jozef Hajnala
 [2019.06](https://www.brodieg.com/2019/06/10/base-vs-data-table/) | Hydra Chronicles, part II: beating data.table at its own game | Brodie Gaslam
