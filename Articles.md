@@ -4,6 +4,8 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.07](https://tysonbarrett.com//jekyll/update/2019/07/06/textualanalysis_bible/) | data.table and Text Analysis: Analyzing the Four Gospels | Tyson Barrett
+[2019.07](https://gpavolini.netlify.com/2019/07/09/analizando-datos-con-data-table/)  | Analyzing data with data.table | Giovanni Pavolini
 [**2019.07**](https://eliocamp.github.io/codigo-r/en/2019/07/why-i-love-data-table/) | Why I love data.table | Elio Campitelli
 [**2019.06**](https://www.johnmackintosh.com/2019-06-30-datatable-by-a-dummy/) | data.table by a dummy | John MacKintosh
 [**2019.06**](http://www.win-vector.com/blog/2019/06/my-favorite-data-table-feature/) | My Favorite data.table Feature | John Mount
