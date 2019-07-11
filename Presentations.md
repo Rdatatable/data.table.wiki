@@ -8,6 +8,9 @@
 
 ### Past presentations. Click the images => YouTube or PDF download
 
+*2019.07* : Start using data.table, [Megan Stodel](https://twitter.com/MeganStodel/status/1148908031159222272), [Ministry of Justice Coffee and Coding](https://github.com/moj-analytical-services/coffee-and-coding-public)<br>
+[![](/Rdatatable/data.table/wiki/pictures/MeganStodel_201907.png)](/Rdatatable/data.table/wiki//talks/MeganStodel_201907.pdf)
+
 *2019.07* : Wrangling 4.6M rows of Financial Data (Home Loans Time Series) in R with data.table, [Matt Dancho](https://twitter.com/mdancho84/status/1146152149266718722), [Business Science Learning Lab](https://www.business-science.io/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/MattDancho_201907.jpg)](/Rdatatable/data.table/wiki//talks/MattDancho_201907.pdf)
 
