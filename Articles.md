@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.07](https://qz.com/1661872/what-rs-most-popular-tools-say-about-data-science/) | What R’s most popular tools say about the state of data science | Dan Kopf
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/06/textualanalysis_bible/) | data.table and Text Analysis: Analyzing the Four Gospels | Tyson Barrett
 [2019.07](https://gpavolini.netlify.com/2019/07/09/analizando-datos-con-data-table/)  | Analyzing data with data.table | Giovanni Pavolini
 [**2019.07**](https://eliocamp.github.io/codigo-r/en/2019/07/why-i-love-data-table/) | Why I love data.table | Elio Campitelli
