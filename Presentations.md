@@ -1,12 +1,14 @@
 ### Future presentations
 
-2019.07.12 : Summary of developments in R's data.table package, Arun Srinivasan, [useR! Toulouse](http://www.user2019.fr/talk_schedule/) Fri 12th @ 11:48
-
-2019.07.08 : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://www.meetup.com/Los-Angeles-R-Users-Group-Data-Science/events/262512372)
-
 ---
 
 ### Past presentations. Click the images => YouTube or PDF download
+
+*2019.07* : Summary of developments in R's data.table package, Arun Srinivasan, [useR! Toulouse](https://user2019.r-project.org/talk_schedule/)<br>
+![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun_slides.png)](/Rdatatable/data.table/wiki//talks/useR2019_Arun.pdf)
+
+*2019.07* : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://www.meetup.com/Los-Angeles-R-Users-Group-Data-Science/events/262512372)
 
 *2019.07* : Start using data.table, [Megan Stodel](https://twitter.com/MeganStodel/status/1148908031159222272), [Ministry of Justice Coffee and Coding](https://github.com/moj-analytical-services/coffee-and-coding-public)<br>
 [![](/Rdatatable/data.table/wiki/pictures/MeganStodel_201907.png)](/Rdatatable/data.table/wiki//talks/MeganStodel_201907.pdf)
