@@ -8,7 +8,7 @@
 ![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun.jpg)
 [![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun_slides.png)](/Rdatatable/data.table/wiki//talks/useR2019_Arun.pdf)
 
-*2019.07* : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://www.meetup.com/Los-Angeles-R-Users-Group-Data-Science/events/262512372)
+*2019.07* : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://github.com/laRusers/presentations)
 
 *2019.07* : Start using data.table, [Megan Stodel](https://twitter.com/MeganStodel/status/1148908031159222272), [Ministry of Justice Coffee and Coding](https://github.com/moj-analytical-services/coffee-and-coding-public)<br>
 [![](/Rdatatable/data.table/wiki/pictures/MeganStodel_201907.png)](/Rdatatable/data.table/wiki//talks/MeganStodel_201907.pdf)
