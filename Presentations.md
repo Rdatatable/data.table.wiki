@@ -1,8 +1,13 @@
 ### Future presentations
 
+Please add future talks here.
+
 ---
 
 ### Past presentations. Click the images => YouTube or PDF download
+
+*2019.07* : How to use .SD in the data.table package, Sharon Machlis, [IDG TECHtalk](https://www.infoworld.com/article/3408908/how-to-use-sd-in-the-r-datatable-package.html)<br>
+[![](/Rdatatable/data.table/wiki/pictures/techtalk_Sharon.png)](https://youtu.be/DwEzQuYfMsI)
 
 *2019.07* : Summary of developments in R's data.table package, Arun Srinivasan, [useR! Toulouse](https://user2019.r-project.org/talk_schedule/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun.jpg)
