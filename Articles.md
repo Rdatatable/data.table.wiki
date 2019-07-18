@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[**2019.07**](https://www.infoworld.com/article/3408908/how-to-use-sd-in-the-r-datatable-package.html) | How to use .SD in the R data.table package | Sharon Machlis
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/12/datatable/) | Why I Chose to Learn data.table (and such related things) | Tyson Barrett
 [2019.07](https://qz.com/1661872/what-rs-most-popular-tools-say-about-data-science/) | What R’s most popular tools say about the state of data science | Dan Kopf
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/06/textualanalysis_bible/) | data.table and Text Analysis: Analyzing the Four Gospels | Tyson Barrett
