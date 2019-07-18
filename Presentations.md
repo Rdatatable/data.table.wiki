@@ -1,6 +1,6 @@
 ### Future presentations
 
-Please add future talks here.
+Please advertise future talks here.
 
 ---
 
