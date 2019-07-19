@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[**2019.07**](http://rpubs.com/josemz/SDbf) | Making .SD your best friend | José Morales
 [**2019.07**](https://gpavolini.netlify.com/2019/07/19/data-table-s-cube-function/) | data.table's `cube` function | Giovanni Pavolini
 [**2019.07**](https://www.infoworld.com/article/3408908/how-to-use-sd-in-the-r-datatable-package.html) | How to use .SD in the data.table package | Sharon Machlis
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/12/datatable/) | Why I Chose to Learn data.table (and such related things) | Tyson Barrett
