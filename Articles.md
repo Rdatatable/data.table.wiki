@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.07](https://github.com/f0nzie/fread-benchmarks-rsuite/blob/master/README.md) | fread-benchmarks-rsuite | Alfonso R. Reyes
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/21/BayesianSims/) | Bayesian Power Analysis with `data.table`, `tidyverse`, and `brms` | Tyson Barrett
 [**2019.07**](http://rpubs.com/josemz/SDbf) | Making .SD your best friend | José Morales
 [**2019.07**](https://gpavolini.netlify.com/2019/07/19/data-table-s-cube-function/) | data.table's `cube` function | Giovanni Pavolini
