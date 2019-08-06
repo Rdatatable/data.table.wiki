@@ -6,6 +6,9 @@ Please advertise future talks here.
 
 ### Past presentations. Click the images => YouTube or PDF download
 
+*2019.07* : Not So Standard Deviations; 84 - All The Easy Issues, Hilary Parker and Roger Peng<br>
+[![](/Rdatatable/data.table/wiki/pictures/NSSD_84.png)](http://nssdeviations.com/84-all-the-easy-issues)
+
 *2019.07* : How to use .SD in the data.table package, Sharon Machlis, [IDG TECHtalk](https://www.infoworld.com/article/3408908/how-to-use-sd-in-the-r-datatable-package.html)<br>
 [![](/Rdatatable/data.table/wiki/pictures/techtalk_Sharon.png)](https://youtu.be/DwEzQuYfMsI)
 
