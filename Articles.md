@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.07](https://www.brodieg.com/2019/07/24/hydra-reformulate/) | Hydra Chronicles, Part IV: Reformulation of Statistics | Brodie Gaslam
 [**2019.07**](https://amateurdatasci.rbind.io/post/multiple-columns-data-table/) | Multiple Columns to Multiple Colums at Once | Recle Etino Vibal
 [2019.07](https://gpavolini.netlify.com/2019/07/22/long-to-wide-and-wide-to-long-format-conversion/) | Long to Wide and Wide to Long Format Conversion | Giovanni Pavolini
 [2019.07](https://github.com/f0nzie/fread-benchmarks-rsuite/blob/master/README.md) | fread-benchmarks-rsuite | Alfonso R. Reyes
