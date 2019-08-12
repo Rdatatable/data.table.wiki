@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.08](https://mlr-org.com/docs/mlr3-0-1-0/) | mlr3-0.1.0 | Patrick Schratz
 [2019.07](https://www.brodieg.com/2019/07/24/hydra-reformulate/) | Hydra Chronicles, Part IV: Reformulation of Statistics | Brodie Gaslam
 [**2019.07**](https://amateurdatasci.rbind.io/post/multiple-columns-data-table/) | Multiple Columns to Multiple Colums at Once | Recle Etino Vibal
 [2019.07](https://gpavolini.netlify.com/2019/07/22/long-to-wide-and-wide-to-long-format-conversion/) | Long to Wide and Wide to Long Format Conversion | Giovanni Pavolini
