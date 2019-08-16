@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.08](https://www.business-science.io/code-tools/2019/08/15/big-data-dtplyr.html) | Wrangling 4.6M Rows with dtplyr (the NEW data.table backend for dplyr) | Matt Dancho
 [2019.08](https://mlr-org.com/docs/mlr3-0-1-0/) | mlr3-0.1.0 | Patrick Schratz
 [2019.07](https://www.brodieg.com/2019/07/24/hydra-reformulate/) | Hydra Chronicles, Part IV: Reformulation of Statistics | Brodie Gaslam
 [**2019.07**](https://amateurdatasci.rbind.io/post/multiple-columns-data-table/) | Multiple Columns to Multiple Colums at Once | Recle Etino Vibal
