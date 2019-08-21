@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.08](https://www.remixinstitute.com/blog/why-machine-learning-is-more-practical-than-time-series-in-the-real-world/) | Why Machine Learning is more Practical than Econometrics in the Real World | Adrian Antico
 [2019.08](https://qz.com/1661487/hadley-wickham-on-the-future-of-r-python-and-the-tidyverse/) | What’s next for the popular programming language R? | Dan Kopf
 [2019.08](https://www.business-science.io/code-tools/2019/08/15/big-data-dtplyr.html) | Wrangling 4.6M Rows with dtplyr (the NEW data.table backend for dplyr) | Matt Dancho
 [2019.08](https://mlr-org.com/docs/mlr3-0-1-0/) | mlr3-0.1.0 | Patrick Schratz
