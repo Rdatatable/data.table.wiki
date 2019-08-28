@@ -15,9 +15,6 @@
 
   <a   href="https://www.rdocumentation.org/trends">
   <img  src="http://cranlogs.r-pkg.org/badges/data.table"></a>
-
-  <a   href="http://depsy.org/package/r/data.table">
-  <img  src="http://depsy.org/api/package/cran/data.table/badge.svg"></a>
 <br>
   Lin/Mac:
   <a   href="https://travis-ci.org/Rdatatable/data.table">
