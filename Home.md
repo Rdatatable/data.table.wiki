@@ -26,6 +26,20 @@
   <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
   <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/pipeline.svg"></a>
 <br>
+  <a   href="https://gitlab.com/jangorecki/rdeps">
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/rev_deps.svg?sanitize=true"></a>
+  <a   href="https://gitlab.com/jangorecki/rdeps">
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/CRAN_rev_deps.svg?sanitize=true"></a>
+  <a   href="https://gitlab.com/jangorecki/rdeps">
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/BioC_rev_deps.svg?sanitize=true"></a>
+<br>
+  <a   href="https://gitlab.com/jangorecki/rdeps">
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/Depends.svg?sanitize=true"></a>
+  <a   href="https://gitlab.com/jangorecki/rdeps">
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/Imports.svg?sanitize=true"></a>
+  <a   href="https://gitlab.com/jangorecki/rdeps">
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/Suggests.svg?sanitize=true"></a>
+<br>
   Latest news from dev: <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
   New presentations in 2019: click <strong><a href="https://github.com/Rdatatable/data.table/wiki/Presentations">Events</a></strong> in sidebar menu.
