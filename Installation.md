@@ -51,7 +51,7 @@ If `test.data.table()` fails then you know the installation has not worked prope
 
 ### **Linux and Mac**
 
-Linux users usually have all tools already installed by default. Mac users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Mavericks-and-later) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html), see [OpenMP below](#openmp-enabled-compiler-for-mac). 
+Linux users usually have all tools already installed by default. Mac users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#macOS-packages) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html), see [OpenMP below](#openmp-enabled-compiler-for-mac). 
 
 From a clean session (make sure data.table package isn't loaded):
 
