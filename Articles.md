@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.08](https://data.nozav.org/post/2019-r-data-frame-benchmark/) | A shallow benchmark of R data frame export/import methods | Julien Barnier
 [2019.08](https://www.mango-solutions.com/blog/the-r-factor) | The R Factor | Owen Jones
 [2019.08](https://www.brodieg.com/2019/08/22/hydra-loose-ends/) | Hydra Chronicles, Part V: Loose Ends | Brodie Gaslam
 [2019.08](https://nathaneastwood.github.io/2019/08/18/no-visible-binding-for-global-variable/) | No visible binding for global variable | Nathan Eastwood
