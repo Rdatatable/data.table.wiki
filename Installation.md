@@ -123,18 +123,6 @@ CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
 
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` and `CXX` lines might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp or comment `#` after compiling `data.table`.*
 
-Tips: you may find adding the below script to `~/.Rprofile` useful if you need to enable / disable `fopenmp` regularly.
-
-```r
-if (interactive()) {
-  set_dt_makevars <- function(x = TRUE) {
-    txt <- '#Replace with the above bash lines#'
-    path <- '~/.R/Makevars'
-    writeLines(if (x) txt else '', con = path)
-  }
-}
-```
-
 Installing R via homebrew might cause additional problems during installation and is not recommended. However, if you want to install it using Homebrew you can find extended instructions to install R and `data.table` in [this blog post](http://luisspuerto.net/2018/01/install-r-100-homebrew-edition-with-openblas-openmp-my-version/).
 
 #### Step 4 (only if installation error persists)
