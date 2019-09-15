@@ -13,7 +13,7 @@ Please advertise future talks here.
 [![](/Rdatatable/data.table/wiki/pictures/techtalk_Sharon.png)](https://youtu.be/DwEzQuYfMsI)
 
 *2019.07* : Summary of developments in R's data.table package, Arun Srinivasan, [useR! Toulouse](https://user2019.r-project.org/talk_schedule/)<br>
-![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun.jpg)](https://www.youtube.com/watch?v=tWx1ooBSxFc)
 [![](/Rdatatable/data.table/wiki/pictures/useR2019_Arun_slides.png)](/Rdatatable/data.table/wiki//talks/useR2019_Arun.pdf)
 
 *2019.07* : Bayesian analysis with Stan & Data manipulation with data.table, Jared Kai Swan, [Los Angeles East](https://github.com/laRusers/presentations)
