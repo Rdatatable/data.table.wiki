@@ -121,7 +121,7 @@ LDFLAGS=-L/usr/local/opt/gettext/lib -L$(LLVM_LOC)/lib -Wl,-rpath,$(LLVM_LOC)/li
 CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
 ```
 
-For macOS 10.14.5+ you may need to supplement the last line as follows (see #3698) :
+For macOS 10.14.5+ you may need to supplement the last line as follows (see [#3698](https://github.com/Rdatatable/data.table/issues/3698)) :
 ```bash
 CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
 ```
