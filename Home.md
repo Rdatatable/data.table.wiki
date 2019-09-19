@@ -33,7 +33,7 @@
   <a   href="https://gitlab.com/jangorecki/rdeps">
   <img  src="https://jangorecki.gitlab.io/rdeps/data.table/BioC_usage.svg?sanitize=true"></a>
   <a   href="https://gitlab.com/jangorecki/rdeps">
-  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/indirect_depends.svg?sanitize=true"></a>
+  <img  src="https://jangorecki.gitlab.io/rdeps/data.table/indirect_usage.svg?sanitize=true"></a>
 <br>
   Latest news from dev: <strong><a href="https://github.com/Rdatatable/data.table/blob/master/NEWS.md">NEWS</a></strong>
 <br>
