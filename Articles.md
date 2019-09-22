@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.09](https://www.meganstodel.com/posts/fringe-sentiment-1/) | Sentiment analysis at the Fringe, part 1 |  Megan Stodel
 [2019.09](https://www.brodrigues.co/blog/2019-09-03-disk_frame/) | {disk.frame} is epic |  Bruno Rodrigues
 [2019.08](https://data.nozav.org/post/2019-r-data-frame-benchmark/) | A shallow benchmark of R data frame export/import methods | Julien Barnier
 [2019.08](https://www.mango-solutions.com/blog/the-r-factor) | The R Factor | Owen Jones
