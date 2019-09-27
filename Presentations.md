@@ -6,6 +6,9 @@ Please advertise future talks here.
 
 ### Past presentations. Click the images => YouTube or PDF download
 
+*2019.09* : Introduction to data.table, [whyR? 2019](http://whyr.pl/2019/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/whyR2019_jangorecki_small.png)](https://jangorecki.gitlab.io/r-talks/2019-09-27_Warsaw_data.table-workshops/data.table-workshops.pdf)
+
 *2019.07* : Not So Standard Deviations; 84 - All The Easy Issues, Hilary Parker and Roger Peng<br>
 [![](/Rdatatable/data.table/wiki/pictures/NSSD_84.png)](http://nssdeviations.com/84-all-the-easy-issues)
 
