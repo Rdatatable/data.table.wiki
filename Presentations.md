@@ -2,6 +2,8 @@
 
 Please advertise future talks here.
 
+*2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
+
 ---
 
 ### Past presentations. Click the images => YouTube or PDF download
