@@ -4,6 +4,8 @@ Please advertise future talks here.
 
 *2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
 
+*2019.10.22* : data.table for R and Python - Matt Dowle, [H2O World New York](https://www.h2o.ai/h2oworldnewyork/)
+
 ---
 
 ### Past presentations. Click the images => YouTube or PDF download
