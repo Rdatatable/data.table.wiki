@@ -4,13 +4,13 @@ Please advertise future talks here.
 
 *2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
 
-*2019.10.22* : data.table for R and Python - Matt Dowle, [H2O World New York](https://www.h2o.ai/h2oworldnewyork/)
+*2019.10.22* : data.table for R and Python - Matt Dowle, [H2OWorld New York](https://www.h2o.ai/h2oworldnewyork/)
 
 ---
 
 ### Past presentations. Click the images => YouTube or PDF download
 
-*2019.09* : Introduction to data.table, Jan Gorecki, [whyR? 2019](http://whyr.pl/2019/)<br>
+*2019.09* : Introduction to data.table, Jan Gorecki, [whyR? Warsaw](http://whyr.pl/2019/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/whyR2019_jangorecki_small.png)](https://jangorecki.gitlab.io/r-talks/2019-09-27_Warsaw_data.table-workshops/data.table-workshops.pdf)
 
 *2019.07* : Not So Standard Deviations; 84 - All The Easy Issues, Hilary Parker and Roger Peng<br>
