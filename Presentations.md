@@ -34,14 +34,18 @@ Please advertise future talks here.
 *2019.06* : why data.table?, Jan Gorecki, [Poznan R User Group](https://www.meetup.com/Poznan-R-User-Group-PAZUR/events/261733766/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/pazur-2019-slides.png)](https://jangorecki.gitlab.io/r-talks/2019-06-18_Poznan_why-data.table/why-data.table.pdf)
 
+*2019.05* : Workshop: Getting Started in R and data.table - Saghir Bashir, [ilustat.com](https://ilustat.com/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/getting_started_2019.png)](https://github.com/saghirb/R-datatable-Intro)
+
 *2019.04* : Pipes or Brackets: dplyr and data.table, Jeremy Guinta & Amy Linehan, [satRday LA](https://losangeles2019.satrdays.org/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/SaturdaysLA2019.png)](https://youtu.be/HyGG1H0ryfs)
 [![](/Rdatatable/data.table/wiki/pictures/SaturdaysLA2019_slides.png)](/Rdatatable/data.table/wiki/talks/SatRdayLA2019_DataTablevDplyr.pdf)
 
 *2019.01* : Introduction to Automatic and Scalable Machine Learning with H2O and R (afternoon session data.table), Dmytro Perepolkin and Raoul Wolf, [University of Oslo Library](https://www.ub.uio.no/english/courses-events/events/all-libraries/2019/research-bazaar/190110_MachineLearning.html)
 
-*2018.12* : Workshop: Getting Started in R and data.table, Saghir Bashir, [Data Science Unplugged Lisbon](https://www.meetup.com/Data-Science-Unplugged/events/256569446/) - [Workshop Materials](https://github.com/saghirb/R-datatable-Intro)<br>
+*2018.12* : Workshop: Getting Started in R and data.table, Saghir Bashir, [Data Science Unplugged Lisbon](https://www.meetup.com/Data-Science-Unplugged/events/256569446/)<br>
 ![](/Rdatatable/data.table/wiki/pictures/Lisbon2018_Saghir.jpg)
+[![](/Rdatatable/data.table/wiki/pictures/getting_started_2019.png)](https://github.com/saghirb/R-datatable-Intro)
 
 *2018.10* : data.table for R, Python and updated-daily benchmarks, Matt Dowle, [H2OWorld London](http://h2oworld.h2o.ai/h2o-world-london/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2OLondon2018_video.png)](https://youtu.be/Ddr8N9STSuI)
