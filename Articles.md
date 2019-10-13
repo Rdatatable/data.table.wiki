@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2019.10](https://tysonbarrett.com//jekyll/update/2019/10/06/datatable_memory/) | Comparing Efficiency and Speed of `data.table`: Adding variables, filtering rows, and summarizing by group | Tysson Barrett
 [2019.10](https://ursalabs.org/blog/2019-10-columnar-perf/) | Columnar File Performance Check-in for Python and R: Parquet, Feather, and FST | Wes McKinney
 [2019.09](https://www.meganstodel.com/posts/fringe-sentiment-1/) | Sentiment analysis at the Fringe, part 1 |  Megan Stodel
 [2019.09](https://www.brodrigues.co/blog/2019-09-03-disk_frame/) | {disk.frame} is epic |  Bruno Rodrigues
