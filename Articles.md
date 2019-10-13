@@ -11,6 +11,7 @@ Date | Title | Author
 [2019.08](https://data.nozav.org/post/2019-r-data-frame-benchmark/) | A shallow benchmark of R data frame export/import methods | Julien Barnier
 [2019.08](https://www.mango-solutions.com/blog/the-r-factor) | The R Factor | Owen Jones
 [2019.08](https://www.brodieg.com/2019/08/22/hydra-loose-ends/) | Hydra Chronicles, Part V: Loose Ends | Brodie Gaslam
+[2019.08](https://quinnj.home.blog/2019/08/24/everyones-favorite-blogpost-csv-benchmarks/) | Everyone’s Favorite Blogpost: CSV Benchmarks | Jacob Quinn
 [2019.08](https://nathaneastwood.github.io/2019/08/18/no-visible-binding-for-global-variable/) | No visible binding for global variable | Nathan Eastwood
 [2019.08](https://www.remixinstitute.com/blog/why-machine-learning-is-more-practical-than-time-series-in-the-real-world/) | Why Machine Learning is more Practical than Econometrics in the Real World | Adrian Antico
 [2019.08](https://qz.com/1661487/hadley-wickham-on-the-future-of-r-python-and-the-tidyverse/) | What’s next for the popular programming language R? | Dan Kopf
