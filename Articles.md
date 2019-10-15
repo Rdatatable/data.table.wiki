@@ -6,6 +6,7 @@ Date | Title | Author
 ---- | ----- | ------
 [2019.10](https://tysonbarrett.com//jekyll/update/2019/10/06/datatable_memory/) | Comparing Efficiency and Speed of `data.table`: Adding variables, filtering rows, and summarizing by group | Tysson Barrett
 [2019.10](https://ursalabs.org/blog/2019-10-columnar-perf/) | Columnar File Performance Check-in for Python and R: Parquet, Feather, and FST | Wes McKinney
+[2019.09](https://nathaneastwood.github.io/2019/09/14/selecting-the-max-value-from-each-group-a-case-study-data.table/) | Selecting the max value from each group, a case study: data.table |  Nathan Eastwood
 [2019.09](https://www.meganstodel.com/posts/fringe-sentiment-1/) | Sentiment analysis at the Fringe, part 1 |  Megan Stodel
 [2019.09](https://www.brodrigues.co/blog/2019-09-03-disk_frame/) | {disk.frame} is epic |  Bruno Rodrigues
 [2019.08](https://data.nozav.org/post/2019-r-data-frame-benchmark/) | A shallow benchmark of R data frame export/import methods | Julien Barnier
