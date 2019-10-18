@@ -2,9 +2,11 @@
 
 Please advertise future talks here.
 
-*2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
-
 *2019.10.22* : data.table for R and Python - Matt Dowle, [H2OWorld New York](https://www.h2o.ai/h2oworldnewyork/)
+
+> Please Ask-Me-Anything starting now: click http://sli.do and enter event code #askmattdowle. I'll answer the most voted questions during my session: https://www.h2o.ai/h2oworldny-livestream-reg/
+
+*2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
 
 ---
 
