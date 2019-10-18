@@ -4,7 +4,6 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
-
 [2019.10](https://tysonbarrett.com//jekyll/update/2019/10/16/filter_mutate_keep/) | Fast and Readable 'If Else' in R | Tysson Barrett
 [2019.10](https://tysonbarrett.com//jekyll/update/2019/10/11/speed_of_joins/) | Data Joins: Speed and Efficiency of `dplyr` and `data.table` | Tysson Barrett
 [2019.10](https://tysonbarrett.com//jekyll/update/2019/10/06/datatable_memory/) | Comparing Efficiency and Speed of `data.table`: Adding variables, filtering rows, and summarizing by group | Tysson Barrett
