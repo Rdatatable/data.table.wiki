@@ -12,6 +12,10 @@ Please advertise future talks here.
 
 ### Past presentations. Click the images => YouTube or PDF download
 
+*2019.09* : Why I love data.table, Chris Mainey, [Warwick R User Group](https://warwick.ac.uk/fac/sci/wdsi/events/wrug/)<br>
+[![](https://github.com/chrismainey/Why_I_love_datatable/blob/master/Why_i_love_datatable.PNG)](https://chrismainey.github.io/Why_I_love_datatable/Why_I_love_datatable.html)
+
+
 *2019.09* : Introduction to data.table, Jan Gorecki, [whyR? Warsaw](http://whyr.pl/2019/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/whyR2019_jangorecki_small.png)](https://jangorecki.gitlab.io/r-talks/2019-09-27_Warsaw_data.table-workshops/data.table-workshops.pdf)
 
