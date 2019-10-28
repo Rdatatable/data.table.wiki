@@ -1,16 +1,13 @@
-### Future presentations
-
-Please advertise future talks here.
-
-*2019.10.22* : data.table for R and Python - Matt Dowle, [H2OWorld New York](https://www.h2o.ai/h2oworldnewyork/)
-
-> Please Ask-Me-Anything starting now: click http://sli.do and enter event code #askmattdowle. I'll answer the most voted questions during my session: https://www.h2o.ai/h2oworldny-livestream-reg/
+## Future talks
 
 *2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
 
 ---
 
-### Past presentations. Click the images => YouTube or PDF download
+## Past talks
+
+*2019.10* : data.table for R and Python, Matt Dowle, [H2OWorld New York](https://www.h2o.ai/h2oworldnewyork/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/H2ONY_2019_Matt.png)](https://www.youtube.com/watch?v=fZpA_cU0SPg)
 
 *2019.10* : Why I love data.table, Chris Mainey, [Warwick R User Group](https://warwick.ac.uk/fac/sci/wdsi/events/wrug/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/WarwickRUG_ChrisMainey.png)](https://chrismainey.github.io/Why_I_love_datatable/Why_I_love_datatable.html)
