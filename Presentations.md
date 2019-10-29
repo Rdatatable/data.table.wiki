@@ -8,6 +8,8 @@
 
 *2019.10* : data.table for R and Python, Matt Dowle, [H2OWorld New York](https://www.h2o.ai/h2oworldnewyork/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2ONY_2019_Matt.png)](https://www.youtube.com/watch?v=fZpA_cU0SPg)
+![](/Rdatatable/data.table/wiki/pictures/H2ONY_2019_billboard.jpg)
+![](/Rdatatable/data.table/wiki/pictures/H2ONY_2019_room.jpg)
 
 *2019.10* : Why I love data.table, Chris Mainey, [Warwick R User Group](https://warwick.ac.uk/fac/sci/wdsi/events/wrug/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/WarwickRUG_ChrisMainey.png)](https://chrismainey.github.io/Why_I_love_datatable/Why_I_love_datatable.html)
