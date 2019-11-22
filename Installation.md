@@ -138,7 +138,7 @@ It has been reported that `gettext` is needed to be installed too. There are sev
 
 ##### `<stdlib.h>` or `<stdio.h>` file not found
 
-If you encounter a `stdio.h file not found` error after following the above instructions, install the package at `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg` so as to create a `/usr/include` directory.
+If you encounter a `stdio.h file not found` error after following the above instructions, install the package at `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg` so as to create a `/usr/include` directory (this no longer works for MacOS 10.15+, see [here](https://stackoverflow.com/questions/58278260/cant-compile-a-c-program-on-a-mac-after-upgrading-to-catalina-10-15/58349403#58349403)).
 
 To install this package, you can either double click the file or run
 
