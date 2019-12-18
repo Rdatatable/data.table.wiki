@@ -1,5 +1,7 @@
 ## Future talks
 
+*2020.01.30*: List-columns in data.table - Tyson Barrett, [rstudio::conf](https://rstudio.com/conference/)
+
 *2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
 
 ---
