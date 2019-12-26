@@ -2,11 +2,12 @@
 
 *2020.01.30*: List-columns in data.table - Tyson Barrett, [rstudio::conf](https://rstudio.com/conference/)
 
-*2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)
-
 ---
 
 ## Past talks
+
+*2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)<br>
+[![](/Rdatatable/data.table/wiki/pictures/RIISA2019_jangorecki.jpg)](https://jangorecki.gitlab.io/r-talks/2019-12-26_Mumbai_Efficiency-in-data-processing/Efficiency-in-data-processing.pdf)
 
 *2019.10* : data.table for R and Python, Matt Dowle, [H2OWorld New York](https://www.h2o.ai/h2oworldnewyork/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/H2ONY_2019_Matt.png)](https://www.youtube.com/watch?v=fZpA_cU0SPg)
