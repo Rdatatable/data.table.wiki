@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2020.01](https://towardsdatascience.com/blazing-fast-data-wrangling-with-r-data-table-de5045cc4b4d) | Blazing Fast Data Wrangling With R data.table | Thu Vu
 [2019.12](https://blog.ephorie.de/why-i-dont-use-the-tidyverse#comment-9072) | Why I don’t use the Tidyverse | Holger K. von Jouanne-Diedrich
 [2019.11](https://www.tidyverse.org/blog/2019/11/dtplyr-1-0-0/) | dtplyr 1.0.0 | Hadley Wickham
 [2019.10](http://lashl.ee/post/using-ggplot2-inside-data-table/) | Using ggplot2 Inside data.table | John Lashlee
