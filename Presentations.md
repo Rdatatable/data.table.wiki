@@ -1,5 +1,7 @@
 ## Future talks
 
+*2020.02.01*: Machine Learning and Data Munging in H2O Driverless AI with (python) datatable - [Parul Pandey](https://github.com/parulnith), [Hyderabad AI & DL meetup](https://www.meetup.com/Hyderabad-Artificial-Intelligence-Deep-Learning/events/267902184/)
+
 *2020.01.30*: List-columns in data.table - Tyson Barrett, [rstudio::conf](https://rstudio.com/conference/)
 
 ---
