@@ -1,12 +1,14 @@
 ## Future talks
 
-*2020.02.01*: Machine Learning and Data Munging in H2O Driverless AI with (python) datatable - [Parul Pandey](https://github.com/parulnith), [Hyderabad AI & DL meetup](https://www.meetup.com/Hyderabad-Artificial-Intelligence-Deep-Learning/events/267902184/)
-
 *2020.01.30*: List-columns in data.table - Tyson Barrett, [rstudio::conf](https://rstudio.com/conference/)
 
 ---
 
 ## Past talks
+
+*2020.02.01*: Machine Learning and Data Munging in H2O Driverless AI with (python) datatable - [Parul Pandey](https://github.com/parulnith), [Hyderabad AI & DL meetup](https://www.meetup.com/Hyderabad-Artificial-Intelligence-Deep-Learning/events/267902184/)
+[![](/Rdatatable/data.table/wiki/pictures/Parul_Hyderabad2020_pydt_slides.png)](https://github.com/parulnith/H2O.ai-Meetup-Repository/raw/master/An-Overview-of-Python-Datatable-package-master/pydatatble.pdf)
+![](/Rdatatable/data.table/wiki/pictures/Parul_Hyderabad2020_pydt.jpg)
 
 *2019.12.26*: Efficiency in data processing. data.table basics - Jan Gorecki, [R@IISA 2019](https://r-iisa2019.rbind.io/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/RIISA2019_jangorecki.png)](https://jangorecki.gitlab.io/r-talks/2019-12-26_Mumbai_Efficiency-in-data-processing/Efficiency-in-data-processing.pdf)
