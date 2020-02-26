@@ -122,7 +122,7 @@ Date | Title | Author
 [2017.09](http://r-statistics.co/Strategies-To-Improve-And-Speedup-R-Code.html) | Strategies to Speed-up R Code | Selva Prabhakaran
 [**2017.08**](https://billyfung.com/writing/2017/08/r-dplyr-vs-data-table/) | Is the Hadleyverse the only option? | Billy Fung
 [**2017.08**](http://www.r-exercises.com/2017/08/23/basics-of-data-table-smooth-data-exploration/) | Basics of data.table: Smooth data exploration | Sindri
-[**2017.08**](http://sahirbhatnagar.com/blog/2017/polygenic_risk_scores/) | Polygenic Risks Scores with data.table in R | Sahir Rai Bhatnagar
+[**2017.08**](https://sahirbhatnagar.com/blog/2017/08/11/polygenic-risks-scores-with-data.table-in-r/) | Polygenic Risks Scores with data.table in R | Sahir Rai Bhatnagar
 [2017.08](http://johnmackintosh.com/2017-07-27-July_Roundup/) | July(ish) Update | John MacKintosh
 [2017.08](http://dirk.eddelbuettel.com/blog/2017/08/03/#r_for_system_administration) | R for System Adminstration | Dirk Eddelbuettel
 [**2017.07**](https://www.gl-li.com/2017/07/25/compare-data.table-pipes-and-magrittr-pipes/) | Compare data.table pipes and magrittr pipes | Guanglai Li
