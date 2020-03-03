@@ -81,6 +81,7 @@ Date | Title | Author
 [2018.08](http://www.win-vector.com/blog/2018/08/meta-packages-nails-in-crans-coffin/) | Meta-packages, nails in CRAN’s coffin | John Mount
 [2018.07](https://www.mango-solutions.com/blog/earl-london-interviews-patrik-punco-noz-medien) | EARL London interviews – Patrik Punco, NOZ Medien | Mango Solutions
 [2018.07](http://www.win-vector.com/blog/2018/07/speed-up-your-r-work/) | Speed up your R Work | John Mount
+[2018.06](https://www.linkedin.com/pulse/python-data-analysis-really-simple-ferenc-bodon-ph-d-) | Python for data analysis… is it really simple?!? | Ferenc Bodon
 [2018.06](https://intellixus.com/2018/06/29/r-and-data-when-should-we-use-relational-databases/) | R and Data – When Should we Use Relational Databases? | Claude Seidman
 [2018.06](https://www.rdatagen.net/post/re-referencing-to-estimate-effects-when-there-is-interaction/) | Re-referencing factor levels to estimate standard errors when there is interaction turns out to be a really simple solution | Keith Goldfeld
 [2018.06](https://stevenmortimer.com/most-starred-r-packages-on-github/) | Most Starred R Packages on GitHub | Steven Mortimer
