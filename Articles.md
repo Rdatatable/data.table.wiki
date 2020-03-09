@@ -29,16 +29,16 @@ Date | Title | Author
 [2019.08](https://mlr-org.com/docs/mlr3-0-1-0/) | mlr3-0.1.0 | Patrick Schratz
 [2019.07](https://www.brodieg.com/2019/07/24/hydra-reformulate/) | Hydra Chronicles, Part IV: Reformulation of Statistics | Brodie Gaslam
 [**2019.07**](https://amateurdatasci.rbind.io/post/multiple-columns-data-table/) | Multiple Columns to Multiple Colums at Once | Recle Etino Vibal
-[2019.07](https://gpavolini.netlify.com/2019/07/22/long-to-wide-and-wide-to-long-format-conversion/) | Long to Wide and Wide to Long Format Conversion | Giovanni Pavolini
+[2019.07](https://pavolini.net/2019/07/22/long-to-wide-and-wide-to-long-format-conversion/) | Long to Wide and Wide to Long Format Conversion | Giovanni Pavolini
 [2019.07](https://github.com/f0nzie/fread-benchmarks-rsuite/blob/master/README.md) | fread-benchmarks-rsuite | Alfonso R. Reyes
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/21/BayesianSims/) | Bayesian Power Analysis with `data.table`, `tidyverse`, and `brms` | Tyson Barrett
 [**2019.07**](http://rpubs.com/josemz/SDbf) | Making .SD your best friend | José Morales
-[**2019.07**](https://gpavolini.netlify.com/2019/07/19/data-table-s-cube-function/) | data.table's `cube` function | Giovanni Pavolini
+[**2019.07**](https://pavolini.net/2019/07/19/data-table-s-cube-function/) | data.table's `cube` function | Giovanni Pavolini
 [**2019.07**](https://www.infoworld.com/article/3408908/how-to-use-sd-in-the-r-datatable-package.html) | How to use .SD in the data.table package | Sharon Machlis
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/12/datatable/) | Why I Chose to Learn data.table (and such related things) | Tyson Barrett
 [2019.07](https://qz.com/1661872/what-rs-most-popular-tools-say-about-data-science/) | What R’s most popular tools say about the state of data science | Dan Kopf
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/06/textualanalysis_bible/) | data.table and Text Analysis: Analyzing the Four Gospels | Tyson Barrett
-[2019.07](https://gpavolini.netlify.com/2019/07/09/analizando-datos-con-data-table/)  | Analyzing data with data.table | Giovanni Pavolini
+[2019.07](https://pavolini.net/2019/07/09/analizando-datos-con-data-table/)  | Analyzing data with data.table | Giovanni Pavolini
 [**2019.07**](https://eliocamp.github.io/codigo-r/en/2019/07/why-i-love-data-table/) | Why I love data.table | Elio Campitelli
 [**2019.06**](https://atrebas.github.io/post/2019-06-16-learning-japanese/) | Learning Japanese with data.table and ggplot2 | Atrebas
 [**2019.06**](https://www.johnmackintosh.com/2019-06-30-datatable-by-a-dummy/) | data.table by a dummy | John MacKintosh
