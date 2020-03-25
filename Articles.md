@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2020.03](https://hope-data-science.github.io/tidyfst/articles/english_tutorial.html) | Use data.table the tidy way: An ultimate tutorial of tidyfst | Tian-Yuan Huang
 [2020.03](https://www.infoworld.com/article/3530348/r-datatable-symbols-and-operators-you-should-know.html) | R data.table symbols and operators you should know | Sharon Machlis
 [2020.02](https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/) | stringsAsFactors | Kurt Hornik
 [2020.01](https://johnmackintosh.com/2020-01-27-flexible-datatable-functions/) | Programming with data.table | John Mackintosh
