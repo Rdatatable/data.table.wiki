@@ -26,3 +26,9 @@ Very good example is the code contributed in `fcaseR` by @2005m, related lines a
 ### when should I NOT use `restrict` when declaring C pointer? (by @mattdowle)
 
 We should not use restrict when two threads update a shared variable, for example from within an atomic or critical, iiuc. I even found something online somewhere that even const together with restrict is beneficial too.
+
+### printing and raising exceptions from openmp parallel region (by @jangorecki)
+
+We use OpenMP for making many routines parallelized. Special care has to be taken inside the regions that uses OpenMP. One of the restrictions is that you must not print to console, or raise exceptions. One way to deal with it is to defer those, and emit outside of parallel region. If the exception is happening then you can set own flag variable, then based on that flag escape all further computations (from all threads). Once outside of parallel region, raise the exception, or emit print.
+
+In data.table we have a dedicated structure, that meant to carry results of the computation together with console output, messages, warnings, errors. Then it is easy to pass all those informations between functions, as a single object. This structure, named `ans_t`, defined in `src/types.h`, has been used in rolling function, and NA fill function. If you would like to use `ans_t` please see usage of it in those functions.
