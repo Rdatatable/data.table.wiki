@@ -48,3 +48,24 @@ if (verbose)
 if (verbose)
   Rprintf("My processing took %.3fs\n", toc - tic);
 ```
+
+### code coverage
+
+We use `codecov` R package for code coverage. It works for a C code as well, but not that precisely as for the R code. Because of that to have a proper code coverage, the `if` branches should have their body in a new line.
+
+```c
+if (verbose) Rprintf("this message will never be properly checked");
+if (verbose)
+  Rprintf("but this message will");
+```
+
+It is because `if (verbose)` already marks the first line as covered.
+
+#### using `nocov` in C code
+
+If there is an internal error, so the error that should not be reachable by the normal use of the package, we are likely to be unable to test such error. Then `nocov` keyword should be used to exclude specific line from the codecoverage report. To make it work in C we have to still keep the R's comment sign `#` before the `nocov` keyword.
+
+```c
+error("the comment of the right is not the proper one"); // nocov
+error("this is the proper way to use nocov in C"); // # nocov
+```
