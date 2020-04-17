@@ -27,6 +27,12 @@ Very good example is the code contributed in `fcaseR` by @2005m, related lines a
 
 We should not use restrict when two threads update a shared variable, for example from within an atomic or critical, iiuc. I even found something online somewhere that even const together with restrict is beneficial too.
 
+### `[x]length` vs `[x]LENGTH` (by @mattdowle)
+
+`LENGTH` only when you're sure it's a vector.
+`xlength` not `length` to support long vectors as intended by the int64_t type.
+`xlength` returns `R_xlen_t`, `length` returns `R_len_t`.
+
 ### printing and raising exceptions from openmp parallel region (by @jangorecki)
 
 We use OpenMP for making many routines parallelized. Special care has to be taken inside the regions that uses OpenMP. One of the restrictions is that you must not print to console, or raise exceptions. One way to deal with it is to defer those, and emit outside of parallel region. If the exception is happening then you can set own flag variable, then based on that flag escape all further computations (from all threads). Once outside of parallel region, raise the exception, or emit print.
