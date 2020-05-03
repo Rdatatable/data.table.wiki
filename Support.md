@@ -30,9 +30,7 @@ Please DO NOT contact a project member directly (e.g. using email or twitter), U
 10. Look at [closed issues](https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aclosed). Observe the good and the bad.
 11. Type `?data.table` and look at all the arguments. Do you know them all? For example, do you know `which=` and others? Make sure you do. It is likely that one of them is there for your task. If some seem like they could help, search Stack Overflow for that argument name within the [data.table] tag and see how people have used it. Many _answers_ use data.table but the _question_ was not about data.table, so in this situation search in the [r] tag (not [data.table]) for the "data.table" and the argument name.
 12. Read all the [vignettes](https://github.com/Rdatatable/data.table/wiki/Getting-started).
-13. Read all the questions in the [data.table FAQ](https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-faq.html) even if you don't have those questions yet.
+13. Read all the questions in the [data.table FAQ](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-faq.html) even if you don't have those questions yet.
 14. Take the [Datacamp course](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
 
 **Best wishes!**
-
-<!-- **TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious. -->
