@@ -145,3 +145,9 @@ To install this package, you can either double click the file or run
 ```bash
 sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
 ```
+#### Error "linker command failed"
+```
+clang-10: error: linker command failed with exit code 1 (use -v to see invocation)
+make: *** [data.table.so] Error 1
+```
+[Check the solution described in this issue.](https://github.com/Rdatatable/data.table/issues/4410#issuecomment-622527708)
