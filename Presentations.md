@@ -7,7 +7,7 @@
 ## Past talks
 
 *2020.04*: Data wrangling and cleaning with data.table - [Grant McDermott](https://github.com/grantmcdermott), [Big Data in Economics (UOregon)](https://github.com/uo-ec510-2020-spring/lectures#big-data-in-economics-ec-410510)<br>
-<a href="https://github.com/uo-ec510-2020-spring/lectures#big-data-in-economics-ec-410510"><img src="https://i.imgur.com/RHqSu0M.png" height="25%" width="25%"></a>
+<a href="https://raw.githack.com/uo-ec510-2020-spring/lectures/master/05-datatable/05-datatable.html"><img src="https://i.imgur.com/RHqSu0M.png" height="25%" width="25%"></a>
 
 *2020.02.01*: Machine Learning and Data Munging in H2O Driverless AI with (python) datatable - [Parul Pandey](https://github.com/parulnith), [Hyderabad AI & DL meetup](https://www.meetup.com/Hyderabad-Artificial-Intelligence-Deep-Learning/events/267902184/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/Parul_Hyderabad2020_pydt_slides_small.png)](https://github.com/parulnith/H2O.ai-Meetup-Repository/raw/master/An-Overview-of-Python-Datatable-package-master/pydatatble.pdf)
