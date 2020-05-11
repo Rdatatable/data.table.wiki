@@ -51,7 +51,7 @@ install.packages("data.table", type = "source",
     repos = "https://Rdatatable.gitlab.io/data.table")
 ```
 
-If you would like to revert back to CRAN version, from a clean session, do:
+If you would like to revert to CRAN version, from a clean session, do:
 
 ```R
 remove.packages("data.table")
@@ -63,6 +63,16 @@ install.packages("data.table")
 This way you fetch the last version pushed to master which also passed the full test suite. This protects you from pulling master if it happens to be in a broken state. `devtools` always pulls master even if a recent push is failing tests. To do that for some reason (e.g. if we've just pushed a fix and you can't wait 15 mins for tests to complete, or if Travis or AppVeyor themselves are not running) :<br>
  `library(devtools)`<br>`install_github("Rdatatable/data.table", build_vignettes=FALSE)`
 
+**`data.table` not detecting OpenMP on Linux**
+
+Sometimes (this has been observed on Amazon Linux AMIs), it might happen that installation of `data.table` will be without any issue, but while loading the package, you may be told the OpenMP support does not exist. This could be because `data.table` might not be able to make use of the latest version of `gcc` installed on these machines to detect OpenMP, so you will need to create a `Makevars` file in ~/.R (in your home directory) with the following contents to refer to an older version of `gcc`, as so:
+
+```
+CC = /usr/bin/gcc64
+CXX = /usr/bin/g++
+SHLIB_OPENMP_CFLAGS = -fopenmp
+```
+Prior to this, make sure that `gcc64` and `libgomp` (or equivalent) are present on your system.
 
 ### **OpenMP enabled compiler for Mac**
 Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not.
