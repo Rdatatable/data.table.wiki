@@ -20,12 +20,13 @@ Please click and read [**latest news**](https://github.com/Rdatatable/data.table
 
 ### **Windows**
 
-A compiled Windows binary `.zip` file is published. If you are using recent R version you can install package from binaries, then Rtools are not needed. 
+A compiled Windows binary `.zip` file is published. If you are using a recent R version (your major version / first digit number of R matches the current latest major version of R) you can install the package from from a pre-compiled binary file.  If you are using an older version of R, then you will need to compile the development version from source, which will require [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
 
 > On Windows, when upgrading any package that uses compiled code, it appears to be important to close all R sessions before upgrading. This releases all locks that Windows holds on dlls. To be really sure, reboot too. Then open a new fresh R session. Some users have an `.Rprofile` file that automatically loads `data.table` whenever any R sessions starts. You probably do not have an `.Rprofile` file but *if* you do, *and* it loads any packages (which themselves might load `data.table`), either temporarily rename `.Rprofile` or pass `--vanilla` when starting R to prevent it from running `.Rprofile`.  Once you have a single fresh R session without data.table loaded proceed to installation.
 
 ```r
-install.packages("data.table", repos="https://Rdatatable.gitlab.io/data.table")
+install.packages("data.table", repos="https://Rdatatable.gitlab.io/data.table") ## defaults to binary version and only works if you are using a recent version of R
+install.packages("data.table", type="source", repos="https://Rdatatable.gitlab.io/data.table") ## installs from source, which requires Rtools; use this for older versions of R
 # or, which install only if newer version (by git commit hash) is available
 data.table::update.dev.pkg()
 ```
