@@ -152,3 +152,12 @@ clang-10: error: linker command failed with exit code 1 (use -v to see invocatio
 make: *** [data.table.so] Error 1
 ```
 [Check the solution described in this issue.](https://github.com/Rdatatable/data.table/issues/4410#issuecomment-622527708)
+
+##### Object `datatable.so` not found
+
+If you encounter a `shared object ‘datatable.so’ not found` error after following the above instructions, you may try installing `pkg-config` using homebrew:
+
+```bash
+brew install pkg-config
+```
+and then re-attempting the installation from a clean R-session (see [#4574](https://github.com/Rdatatable/data.table/issues/4574)).
