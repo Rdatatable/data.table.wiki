@@ -5,6 +5,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 Date | Title | Author
 ---- | ----- | ------
 [2020.07](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
+[2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
 [2020.03](https://hope-data-science.github.io/tidyfst/articles/english_tutorial.html) | Use data.table the tidy way: An ultimate tutorial of tidyfst | Tian-Yuan Huang
 [2020.03](https://www.infoworld.com/article/3530348/r-datatable-symbols-and-operators-you-should-know.html) | R data.table symbols and operators you should know | Sharon Machlis
