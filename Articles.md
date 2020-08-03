@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2020.08](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
 [2020.07](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
 [2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
