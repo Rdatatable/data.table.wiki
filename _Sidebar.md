@@ -1,4 +1,4 @@
-**[[Home]]**<br>
+**[[Wiki Home|Home]]**<br>
 **[[Getting started]]**<br>
 **[[Events: Videos & Slides | Presentations]]**<br>
 **[[Articles]]**<br>
