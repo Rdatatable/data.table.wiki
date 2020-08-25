@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2020.08](https://samukweku.github.io/data-wrangling-blog/python/datatable/pydatatable/h20ai/.sd/rdatatable/2020/08/13/Replicating-.SD-within-pydatatable.html) | Replicating .SD in Python Datatable | Samuel Oranyeli
 [2020.08](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
 [2020.07](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
 [2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
