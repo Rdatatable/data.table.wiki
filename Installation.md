@@ -106,6 +106,13 @@ sudo tar -xzvf clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz -C/usr/local --strip-
 sudo rm clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
 ```
 
+**Option 3** Macports install (tested on macOS 10.15.6)
+```bash
+sudo port install clang-10 pkgconfig
+sudo port select clang mp-clang-10
+## if you get: Object `datatable.so` not found
+# sudo ln -s /opt/local/bin/pkg-config /usr/local/bin/pkg-config
+```
 #### Step 3
 
 Add the following lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
@@ -125,6 +132,18 @@ CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
 For macOS 10.14.5+ you may need to supplement the last line as follows (see [#3698](https://github.com/Rdatatable/data.table/issues/3698)) :
 ```bash
 CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+```
+
+**Variant for Macports users**
+```bash
+CC=/opt/local/bin/clang -fopenmp
+CXX=/opt/local/bin/clang++ -fopenmp
+# -O3 should be faster than -O2 (default) level optimisation ..
+CFLAGS=-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
+CCFLAGS=-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+CXXFLAGS=-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
+LDFLAGS=-L/opt/local/lib -Wl,-rpath,/opt/local/lib
+CPPFLAGS=-I/opt/local/include
 ```
 
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` and `CXX` lines might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp or comment `#` after compiling `data.table`.* *RStudio IDE reads those flags thus its definition jump functionality for C or C++ codes may get affected. Remove the above added lines if you need that.*
