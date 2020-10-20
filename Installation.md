@@ -1,4 +1,4 @@
-## v1.13.0 on CRAN 24 Jul 2020
+## v1.13.2 on CRAN 19 Oct 2020
 
 Linux, Mac and Windows
 
@@ -14,7 +14,7 @@ update.packages()                     # keep up to date
 ---
 ---
 
-## **v1.13.1 in development** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) <br>
+## **v1.13.3 in development** [![Build Status](https://travis-ci.org/Rdatatable/data.table.svg?branch=master)](https://travis-ci.org/Rdatatable/data.table) <br>
 
 Please click and read [**latest news**](https://github.com/Rdatatable/data.table/blob/master/NEWS.md) and keep up to date. That page is updated live as we push changes in development. When we release to CRAN we are saying that we are happy with the changes and in general you can rely on them being there in future. It is safe to simply upgrade to development version and give it a go. If it doesn't work out, you can very easily revert back to the CRAN version by removing the package and reinstalling using the commands above.
 
