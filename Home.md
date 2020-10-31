@@ -22,7 +22,7 @@
   Win:
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
-  Extra:
+  GitLab CI:
   <a   href="https://gitlab.com/Rdatatable/data.table/pipelines">
   <img  src="https://gitlab.com/Rdatatable/data.table/badges/master/pipeline.svg"></a>
 <br>
