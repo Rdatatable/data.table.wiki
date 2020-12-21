@@ -118,7 +118,8 @@ sudo port select clang mp-clang-10
 
 Download and install GNU Fortran complier from CRAN, which contains full GCC. [CRAN recommends official GNU Fortran 8.2 from F.X.Coudert.](https://mac.r-project.org/tools/)
 Then add GCC version Makevars presented below to the file `~/.R/Makevars`.
-This options requires less disk storage (<300MB) than llvm (1.4GB) installation.
+
+This options requires less disk storage (<300MB) than llvm (1.4GB).
 
 
 #### Step 3
