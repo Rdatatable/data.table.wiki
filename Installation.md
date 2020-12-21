@@ -113,6 +113,13 @@ sudo port select clang mp-clang-10
 ## if you get: Object `datatable.so` not found
 # sudo ln -s /opt/local/bin/pkg-config /usr/local/bin/pkg-config
 ```
+
+**Option 4** GCC install with GNU Fortran complier (tested on macOS Big Sur 11.1)
+
+Download and install GNU Fortran complier from CRAN, which contains full GCC. [CRAN recommends official GNU Fortran 8.2 from F.X.Coudert.](https://mac.r-project.org/tools/)
+Then add GCC version Makevars presented below to the file `~/.R/Makevars`. 
+
+
 #### Step 3
 
 Add the following lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
@@ -145,6 +152,20 @@ CXXFLAGS=-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -g -O3 -W
 LDFLAGS=-L/opt/local/lib -Wl,-rpath,/opt/local/lib
 CPPFLAGS=-I/opt/local/include
 ```
+
+**GCC (Official GNU fortran) ver**
+```bash
+LOC = /usr/local/gfortran
+CC=$(LOC)/bin/gcc -fopenmp
+CXX=$(LOC)/bin/g++ -fopenmp
+CXX11 = $(LOC)/bin/g++ -fopenmp # for fst package
+
+CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
+CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
+LDFLAGS=-L$(LOC)/lib -Wl,-rpath,$(LOC)/lib
+CPPFLAGS=-I$(LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+```
+
 
 Save and close the file. Then you should be all set on Mac. *The `-fopenmp` tag on `CC` and `CXX` lines might cause compile problems for other packages, notably `stringi`. Simply remove -fopenmp or comment `#` after compiling `data.table`.* *RStudio IDE reads those flags thus its definition jump functionality for C or C++ codes may get affected. Remove the above added lines if you need that.*
 
