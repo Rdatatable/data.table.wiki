@@ -114,10 +114,11 @@ sudo port select clang mp-clang-10
 # sudo ln -s /opt/local/bin/pkg-config /usr/local/bin/pkg-config
 ```
 
-**Option 4** GCC install with GNU Fortran complier (tested on macOS Big Sur 11.1)
+**Option 4** GCC install from GNU Fortran complier (tested on macOS Big Sur 11.1)
 
 Download and install GNU Fortran complier from CRAN, which contains full GCC. [CRAN recommends official GNU Fortran 8.2 from F.X.Coudert.](https://mac.r-project.org/tools/)
-Then add GCC version Makevars presented below to the file `~/.R/Makevars`. 
+Then add GCC version Makevars presented below to the file `~/.R/Makevars`.
+This options requires less disk storage (<300MB) than llvm (1.4GB) installation.
 
 
 #### Step 3
