@@ -12,6 +12,7 @@ Date | Title | Author
 [2020.08](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
 [2020.07](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
 [2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
+[2020.06](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
 [2020.06](https://grantmcdermott.com/reshape-benchmarks/) | Reshape benchmarks | Grant McDermott
 [2020.06](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/06/25/Selecting-and-Grouping-Data-with-Python-Datatable.html) | Selecting and Grouping Data with Python Datatable | Samuel Oranyeli
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
