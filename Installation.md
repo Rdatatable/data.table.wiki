@@ -203,3 +203,7 @@ If you encounter a `shared object ‘datatable.so’ not found` error after foll
 brew install pkg-config
 ```
 and then re-attempting the installation from a clean R-session (see [#4574](https://github.com/Rdatatable/data.table/issues/4574)).
+
+#####  error: 'TARGET_OS_IPHONE' is not defined
+
+On macOS 15 you might encounter this error while compiling stdio.h and/or stdlib.h. This is due to the fact that LLVM/Clang 11 automatically adds -Werror,-Wundef-prefix=TARGET_OS_ as default compiler. Apparently TARGET_OS_MAC isn't defined in this compilation environment. Adding -Wno-undef-prefix to the last line of your Makevars file solves the issue.
