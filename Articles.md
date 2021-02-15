@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2021.02](https://themockup.blog/posts/2021-02-13-joins-vs-casewhen-speed-and-memory-tradeoffs/) | Joins vs case whens - speed and memory tradeoffs | Thomas Mock
 [2021.02](https://rstudio.com/resources/rstudioglobal-2021/bigger-data-with-ease-using-apache-arrow/) | Bigger Data With Ease Using Apache Arrow, [response](https://twitter.com/MattDowle/status/1357866080220422144) | Neal Richardson
 [2021.01](http://www.mbel.io/2021/01/18/how-to-create-a-stock-screener/) | How to create a stock screener | Martin Bel
 [**2020.11**](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
