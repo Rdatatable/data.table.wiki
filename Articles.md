@@ -5,6 +5,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 Date | Title | Author
 ---- | ----- | ------
 [2021.02](https://themockup.blog/posts/2021-02-13-joins-vs-casewhen-speed-and-memory-tradeoffs/) | Joins vs case whens - speed and memory tradeoffs | Thomas Mock
+[2021.02](https://selbydavid.com/2021/02/13/joins/) | The unequalled joy of non-equi joins | David Selby
 [2021.02](https://ursalabs.org/blog/2021-r-benchmarks-part-1/) | Measuring and Monitoring Arrow's Performance: Some Updated R Benchmarks [(response)](https://twitter.com/MattDowle/status/1360624656168976386) | Jonathan Keane & Neal Richardson
 [2021.02](https://rstudio.com/resources/rstudioglobal-2021/bigger-data-with-ease-using-apache-arrow/) | Bigger Data With Ease Using Apache Arrow, [(response)](https://twitter.com/MattDowle/status/1357866080220422144) [(rebuttal)](https://twitter.com/MattDowle/status/1360073970498875394) | Neal Richardson
 [2021.01](http://www.mbel.io/2021/01/18/how-to-create-a-stock-screener/) | How to create a stock screener | Martin Bel
