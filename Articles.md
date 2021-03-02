@@ -12,6 +12,7 @@ Date | Title | Author
 [**2020.11**](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
 [**2020.10**](https://www.infoworld.com/article/3575086/the-ultimate-r-datatable-cheat-sheet.html) | The ultimate R data.table cheat sheet | Sharon Machlis
 [**2020.10**](https://rfriend.tistory.com/557) | What is R data.table and Why is R data.table? (In Korean, 한국어) | HongDon Lee
+[**2020.10**](https://johnmackintosh.net/blog/2020-08-11-quick-hit/) | Solving small problems with data.table | John MacKintosh
 [2020.08](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/08/13/Replicating-.SD-within-pydatatable.html) | Replicating .SD in Python Datatable | Samuel Oranyeli
 [**2020.08**](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
 [**2020.07**](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
@@ -19,6 +20,7 @@ Date | Title | Author
 [**2020.06**](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
 [2020.06](https://grantmcdermott.com/reshape-benchmarks/) | Reshape benchmarks | Grant McDermott
 [2020.06](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/06/25/Selecting-and-Grouping-Data-with-Python-Datatable.html) | Selecting and Grouping Data with Python Datatable | Samuel Oranyeli
+[2020.04](https://johnmackintosh.net/blog/2020-04-04-fast-flexible-census-tables/) | patientcounter | John MacKintosh
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
 [2020.03](https://hope-data-science.github.io/tidyfst/articles/english_tutorial.html) | Use data.table the tidy way: An ultimate tutorial of tidyfst | Tian-Yuan Huang
 [**2020.03**](https://www.infoworld.com/article/3530348/r-datatable-symbols-and-operators-you-should-know.html) | R data.table symbols and operators you should know | Sharon Machlis
