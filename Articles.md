@@ -4,7 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
-[2021.02](https://www.ritchievink.com/blog/2021/02/28/i-wrote-one-of-the-fastest-dataframe-libraries/) | I wrote one of the fastest DataFrame libraries | Ritchie Vink
+[2021.02](https://www.ritchievink.com/blog/2021/02/28/i-wrote-one-of-the-fastest-dataframe-libraries/) | I wrote one of the fastest DataFrame libraries [(hacker news)](https://news.ycombinator.com/item?id=26451894) | Ritchie Vink
 [2021.02](https://themockup.blog/posts/2021-02-13-joins-vs-casewhen-speed-and-memory-tradeoffs/) | Joins vs case whens - speed and memory tradeoffs | Thomas Mock
 [2021.02](https://selbydavid.com/2021/02/13/joins/) | The unequalled joy of non-equi joins | David Selby
 [2021.02](https://ursalabs.org/blog/2021-r-benchmarks-part-1/) | Measuring and Monitoring Arrow's Performance: Some Updated R Benchmarks [(response)](https://twitter.com/MattDowle/status/1360624656168976386) | Jonathan Keane & Neal Richardson
