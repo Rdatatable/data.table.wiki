@@ -164,7 +164,7 @@ CXX11 = $(LOC)/bin/g++ -fopenmp # for fst package
 
 CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
 CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
-LDFLAGS=-L$(LOC)/lib -Wl,-rpath,-I$(LOC)/lib
+LDFLAGS=-L$(LOC)/lib -Wl,-rpath,$(LOC)/lib
 CPPFLAGS=-I$(LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
 ```
 
