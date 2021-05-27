@@ -121,6 +121,13 @@ Then add GCC version Makevars presented below to the file `~/.R/Makevars`.
 
 This options requires less disk storage (<300MB) than llvm (1.4GB).
 
+**Option 5**
+Same as option 1, but install `gcc` instead of llvm:
+
+```bash
+brew install gcc
+```
+
 
 #### Step 3
 
@@ -166,6 +173,16 @@ CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
 CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
 LDFLAGS=-L$(LOC)/lib -Wl,-rpath,$(LOC)/lib
 CPPFLAGS=-I$(LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+```
+
+**GCC Brew (Option 5 above)**
+
+```bash
+VER=9  # set the version of brew gcc. (as of today: 11)
+CC=gcc-$(VER) -fopenmp   # brew gcc nicely creates gcc-9 as symlink 
+CXX=g++-$(VER) -fopenmp
+CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
+CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
 ```
 
 
