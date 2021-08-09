@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Date | Title | Author
 ---- | ----- | ------
+[2021.08](https://johnmackintosh.net/blog/2021-08-09-code-redux-with-dplyr-and-datatable/) | Cutting down code in dplyr and data.table | John MacKintosh
 [2021.05](https://www.youtube.com/watch?v=_zu2GfDZqYo) | Hamburg RUG: A professional trading research system in R | Daniel Brandt
 [2021.02](https://www.ritchievink.com/blog/2021/02/28/i-wrote-one-of-the-fastest-dataframe-libraries/) | I wrote one of the fastest DataFrame libraries [(hacker news)](https://news.ycombinator.com/item?id=26451894) | Ritchie Vink
 [2021.02](https://themockup.blog/posts/2021-02-13-joins-vs-casewhen-speed-and-memory-tradeoffs/) | Joins vs case whens - speed and memory tradeoffs | Thomas Mock
