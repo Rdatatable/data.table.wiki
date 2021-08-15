@@ -7,16 +7,23 @@ Date | Title | Author
 [2021.08](https://johnmackintosh.net/blog/2021-08-09-code-redux-with-dplyr-and-datatable/) | Cutting down code in dplyr and data.table | John MacKintosh
 [2021.06](https://journal.r-project.org/archive/2021/RJ-2021-029/RJ-2021-029.pdf) | Wide-to-tall Data Reshaping Using Regular Expressions and the nc Package | Toby Dylan Hocking
 [2021.05](https://www.youtube.com/watch?v=_zu2GfDZqYo) | Hamburg RUG: A professional trading research system in R | Daniel Brandt
+[2021.04](https://predictivehacks.com/10-tips-and-tricks-for-data-scientists-vol-6/) | 10 Tips And Tricks For Data Scientists Vol.6 | George Pipis
+[2021.04](https://www.business-science.io/code-tools/2021/04/13/dtplyr-datatable-dplyr-backend.html) | Not data.table vs dplyr... data.table + dplyr! | Matt Dancho
+[2021.03](https://johnmackintosh.com/2021-03-22-some-data-table-tips/) | Some data.table tips | John MacKintosh
+[2021.03](https://hutsons-hacks.info/data-table-everything-you-need-to-know-to-get-you-started-in-r) | Data.Table – everything you need to know to get you started in R | Gary Hutson
 [2021.02](https://www.ritchievink.com/blog/2021/02/28/i-wrote-one-of-the-fastest-dataframe-libraries/) | I wrote one of the fastest DataFrame libraries [(hacker news)](https://news.ycombinator.com/item?id=26451894) | Ritchie Vink
 [2021.02](https://themockup.blog/posts/2021-02-13-joins-vs-casewhen-speed-and-memory-tradeoffs/) | Joins vs case whens - speed and memory tradeoffs | Thomas Mock
 [2021.02](https://selbydavid.com/2021/02/13/joins/) | The unequalled joy of non-equi joins | David Selby
 [2021.02](https://ursalabs.org/blog/2021-r-benchmarks-part-1/) | Measuring and Monitoring Arrow's Performance: Some Updated R Benchmarks [(response)](https://twitter.com/MattDowle/status/1360624656168976386) | Jonathan Keane & Neal Richardson
 [2021.02](https://rstudio.com/resources/rstudioglobal-2021/bigger-data-with-ease-using-apache-arrow/) | Bigger Data With Ease Using Apache Arrow, [(response)](https://twitter.com/MattDowle/status/1357866080220422144) [(rebuttal)](https://twitter.com/MattDowle/status/1360073970498875394) | Neal Richardson
+[2021.01](https://sebkrantz.github.io/Rblog/2021/01/09/advanced-data-aggregation/) | Fast and Easy Aggregation of Multi-Type and Survey Data in R | Sebastian Krantz
 [2021.01](http://www.mbel.io/2021/01/18/how-to-create-a-stock-screener/) | How to create a stock screener | Martin Bel
+[2020.11](https://martinctc.github.io/blog/comparing-common-operations-in-dplyr-and-data.table/) | Comparing Common Operations in dplyr and data.table | Martin Chan
 [**2020.11**](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
 [**2020.10**](https://www.infoworld.com/article/3575086/the-ultimate-r-datatable-cheat-sheet.html) | The ultimate R data.table cheat sheet | Sharon Machlis
 [**2020.10**](https://rfriend.tistory.com/557) | What is R data.table and Why is R data.table? (In Korean, 한국어) | HongDon Lee
 [**2020.10**](https://johnmackintosh.net/blog/2020-08-11-quick-hit/) | Solving small problems with data.table | John MacKintosh
+[2020.10](https://www.business-science.io/code-tools/2020/10/30/python-and-r-exploring-data.html) | Python and R – Part 1: Exploring Data with Datatable | David Lucey
 [2020.08](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/08/13/Replicating-.SD-within-pydatatable.html) | Replicating .SD in Python Datatable | Samuel Oranyeli
 [**2020.08**](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
 [**2020.07**](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
