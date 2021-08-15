@@ -5,8 +5,12 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 Date | Title | Author
 ---- | ----- | ------
 [2021.08](https://johnmackintosh.net/blog/2021-08-09-code-redux-with-dplyr-and-datatable/) | Cutting down code in dplyr and data.table | John MacKintosh
+[2021.08](https://www.inwt-statistics.com/read-blog/code-performance-in-r-working-with-large-datasets.html) | Code performance in R: Working with large datasets | Mira Céline Klein
+[2021.07](https://novyden.blogspot.com/2021/07/time-travel-with-py-datatable-10.html) | Time Travel with py datatable 1.0 | Gregory Kanevsky
+[2021.06](https://hutsons-hacks.info/dtplyr-easier-data-table-for-dplyr-users) | DTPlyr – easier data.table for DPLYR users | Gary Hutson
 [2021.06](https://journal.r-project.org/archive/2021/RJ-2021-029/RJ-2021-029.pdf) | Wide-to-tall Data Reshaping Using Regular Expressions and the nc Package | Toby Dylan Hocking
 [2021.05](https://www.youtube.com/watch?v=_zu2GfDZqYo) | Hamburg RUG: A professional trading research system in R | Daniel Brandt
+[2021.05](https://eliocamp.github.io/codigo-r/en/2021/05/r-pipa-nativa/) | The new R pipe | Elio Campitelli
 [2021.04](https://predictivehacks.com/10-tips-and-tricks-for-data-scientists-vol-6/) | 10 Tips And Tricks For Data Scientists Vol.6 | George Pipis
 [2021.04](https://www.business-science.io/code-tools/2021/04/13/dtplyr-datatable-dplyr-backend.html) | Not data.table vs dplyr... data.table + dplyr! | Matt Dancho
 [2021.03](https://johnmackintosh.com/2021-03-22-some-data-table-tips/) | Some data.table tips | John MacKintosh
@@ -50,6 +54,8 @@ Date | Title | Author
 [2020.02](https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/) | stringsAsFactors | Kurt Hornik
 [**2020.01**](https://johnmackintosh.com/2020-01-27-flexible-datatable-functions/) | Programming with data.table | John MacKintosh
 [**2020.01**](https://towardsdatascience.com/blazing-fast-data-wrangling-with-r-data-table-de5045cc4b4d) | Blazing Fast Data Wrangling With R data.table | Thu Vu
+[2020.01](https://win-vector.com/2020/01/02/new-timings-for-a-grouped-in-place-aggregation-task/) | New Timings for a Grouped In-Place Aggregation Task | John Mount
+[2019.12](https://jozef.io/r920-christmas-praise-2019/) | 4 great free tools that can make your R work more efficient, reproducible and robust | Jozef Hajnala
 [2019.12](https://blog.ephorie.de/why-i-dont-use-the-tidyverse#comment-9072) | Why I don’t use the Tidyverse | Holger K. von Jouanne-Diedrich
 [2019.11](https://www.tidyverse.org/blog/2019/11/dtplyr-1-0-0/) | dtplyr 1.0.0 | Hadley Wickham
 [2019.10](http://lashl.ee/post/using-ggplot2-inside-data-table/) | Using ggplot2 Inside data.table | John Lashlee
