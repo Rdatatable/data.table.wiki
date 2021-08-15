@@ -35,13 +35,18 @@ Date | Title | Author
 [2020.08](https://ryo-n7.github.io/2020-08-03-tokyoR-87-roundup/) | 87th TokyoR Meetup Roundup: {data.table}, Bioconductor, & more! | Ryo Nakagawara
 [**2020.07**](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
 [2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
+[2020.07](https://bensstats.wordpress.com/2020/07/20/rvspython-2-pivoting-data-from-long-to-wide-form/) | RvsPython #2: Pivoting Data From Long to Wide Form | Benjamin Smith
 [**2020.06**](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
 [2020.06](https://grantmcdermott.com/reshape-benchmarks/) | Reshape benchmarks | Grant McDermott
 [2020.06](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/06/25/Selecting-and-Grouping-Data-with-Python-Datatable.html) | Selecting and Grouping Data with Python Datatable | Samuel Oranyeli
+[2020.05](https://iyarlin.github.io/2020/05/26/dtplyr_benchmarks/) | dtplyr speed benchmarks | Iyar Lin
+[2020.05](https://gallery.rcpp.org//articles/creating-a-datatable-in-rcpp/) | Creating a data.table from C++ | David Zimmermann, Leonardo Silvestri, Dirk Eddelbuettel
 [2020.04](https://johnmackintosh.net/blog/2020-04-04-fast-flexible-census-tables/) | patientcounter | John MacKintosh
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
+[2020.04](http://www.deeplytrivial.com/2020/04/w-is-for-write-and-read-data-fast.html) | W is for Write and Read Data – Fast | Sara Locatelli
 [2020.03](https://hope-data-science.github.io/tidyfst/articles/english_tutorial.html) | Use data.table the tidy way: An ultimate tutorial of tidyfst | Tian-Yuan Huang
 [**2020.03**](https://www.infoworld.com/article/3530348/r-datatable-symbols-and-operators-you-should-know.html) | R data.table symbols and operators you should know | Sharon Machlis
+[2020.03](https://linogaliana.netlify.app/post/datatable/datatable-nse/) | Variable name in functions, it's easy with datatable | Lino Galiana
 [2020.02](https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/) | stringsAsFactors | Kurt Hornik
 [**2020.01**](https://johnmackintosh.com/2020-01-27-flexible-datatable-functions/) | Programming with data.table | John MacKintosh
 [**2020.01**](https://towardsdatascience.com/blazing-fast-data-wrangling-with-r-data-table-de5045cc4b4d) | Blazing Fast Data Wrangling With R data.table | Thu Vu
