@@ -24,8 +24,15 @@ Date | Title | Author
 [**2020.10**](https://rfriend.tistory.com/557) | What is R data.table and Why is R data.table? (In Korean, 한국어) | HongDon Lee
 [**2020.10**](https://johnmackintosh.net/blog/2020-08-11-quick-hit/) | Solving small problems with data.table | John MacKintosh
 [2020.10](https://www.business-science.io/code-tools/2020/10/30/python-and-r-exploring-data.html) | Python and R – Part 1: Exploring Data with Datatable | David Lucey
+[2020.10](https://tonyelhabr.rbind.io/post/decomposition-smoothing-soccer/) | Decomposition and Smoothing with data.table, reticulate, and spatstat | Tony ElHabr
+[2020.09](https://predictivehacks.com/the-fastest-way-to-read-and-write-file-in-r/) | The Fastest Way To Read And Write Files In R | George Pipis
+[2020.09](https://ropensci.org/blog/2020/09/22/treedata.table/) | The treedata.table Package | April Wright, Cristian Román-Palacios, Josef Uyeda
+[2020.09](https://www.brodrigues.co/blog/2020-09-05-tidytable/) | Gotta go fast with "{tidytable}" | Bruno Rodrigues
+[2020.09](https://shrishtivaish-rblogs.netlify.app/2020/09/task-1-retail-strategy-and-analytics/) | Task 2 - Retail Strategy and Analytics | Shrishti Vaish
+[2020.08](https://johnmackintosh.com/2020-08-11-short-problems/) | Solving small data problems with data.table | John MacKintosh
 [2020.08](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/08/13/Replicating-.SD-within-pydatatable.html) | Replicating .SD in Python Datatable | Samuel Oranyeli
 [**2020.08**](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
+[2020.08](https://ryo-n7.github.io/2020-08-03-tokyoR-87-roundup/) | 87th TokyoR Meetup Roundup: {data.table}, Bioconductor, & more! | Ryo Nakagawara
 [**2020.07**](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
 [2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
 [**2020.06**](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
@@ -36,7 +43,7 @@ Date | Title | Author
 [2020.03](https://hope-data-science.github.io/tidyfst/articles/english_tutorial.html) | Use data.table the tidy way: An ultimate tutorial of tidyfst | Tian-Yuan Huang
 [**2020.03**](https://www.infoworld.com/article/3530348/r-datatable-symbols-and-operators-you-should-know.html) | R data.table symbols and operators you should know | Sharon Machlis
 [2020.02](https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/) | stringsAsFactors | Kurt Hornik
-[**2020.01**](https://johnmackintosh.com/2020-01-27-flexible-datatable-functions/) | Programming with data.table | John Mackintosh
+[**2020.01**](https://johnmackintosh.com/2020-01-27-flexible-datatable-functions/) | Programming with data.table | John MacKintosh
 [**2020.01**](https://towardsdatascience.com/blazing-fast-data-wrangling-with-r-data-table-de5045cc4b4d) | Blazing Fast Data Wrangling With R data.table | Thu Vu
 [2019.12](https://blog.ephorie.de/why-i-dont-use-the-tidyverse#comment-9072) | Why I don’t use the Tidyverse | Holger K. von Jouanne-Diedrich
 [2019.11](https://www.tidyverse.org/blog/2019/11/dtplyr-1-0-0/) | dtplyr 1.0.0 | Hadley Wickham
