@@ -16,10 +16,8 @@
   <a   href="https://www.rdocumentation.org/trends">
   <img  src="http://cranlogs.r-pkg.org/badges/data.table"></a>
 <br>
-  Lin/Mac:
-  <a   href="https://travis-ci.org/Rdatatable/data.table">
-  <img  src="https://travis-ci.org/Rdatatable/data.table.svg?branch=master"></a>
-  Win:
+  <a   href="https://github.com/Rdatatable/data.table/actions">
+  <img  src="https://github.com/Rdatatable/data.table/workflows/R-CMD-check/badge.svg"></a>
   <a   href="https://ci.appveyor.com/project/Rdatatable/data-table">
   <img  src="https://ci.appveyor.com/api/projects/status/kayjdh5qtgymhoxr/branch/master?svg=true"></a>
   GitLab CI:
