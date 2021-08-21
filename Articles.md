@@ -2,7 +2,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 (**) all pages on this wiki have no permissions. You are encouraged to change content in this wiki yourself as you see fit. Changes will go live immediately with no oversight by any project member. If you spot any abuse, please check the edit history to see who made the edit and please inform us.
 
-Date | Title | Author
+Link | Title | Author
 ---- | ----- | ------
 [2021.08](https://sebkrantz.github.io/Rblog/2021/08/13/fastverse/) | Introducing the fastverse: An Extensible Suite of High-Performance and Low-Dependency Packages for Statistical Computing and Data Manipulation | Sebastian Krantz
 [2021.08](https://johnmackintosh.net/blog/2021-08-09-code-redux-with-dplyr-and-datatable/) | Cutting down code in dplyr and data.table | John MacKintosh
