@@ -4,7 +4,7 @@ Linux, Mac and Windows
 
 ```R
 install.packages("data.table")        # install it
-library(data.table)                   # load it
+library(data.table)                   # attach it
 example(data.table)                   # run the examples section of ?data.table
 ?data.table                           # read
 ?fread                                # read
