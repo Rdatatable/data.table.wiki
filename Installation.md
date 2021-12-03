@@ -86,7 +86,9 @@ First, ensure that you have command line tools installed. **Do NOT skip** this s
 xcode-select --install
 ```
 
-If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first.
+If you get an error message: `xcode-select: error: command line tools are already installed, use "Software Update" to install updates`, then you already have command line tools and can proceed to the next step. Else please follow the onscreen instructions and install it first. 
+
+NOTE: Some Big Sur updates may cause a condition where xcode command line tools may need to be updated but are not showing as updateable in Software Updater. To check and correct this condition, see the following from [Macports](https://trac.macports.org/wiki/ProblemHotlist#reinstall-clt)
 
 #### Step 2
 
