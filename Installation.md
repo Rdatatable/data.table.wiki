@@ -93,12 +93,10 @@ NOTE: Some Big Sur updates may cause a condition where xcode command line tools 
 #### Step 2
 
 **Option 1**
-Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` from the terminal by typing:
+Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` (see [#1817](https://github.com/Rdatatable/data.table/issues/1817)) along with `gettext` from the terminal by typing:
 
 ```bash
-# update: seems like this installs clang with openmp support, 
-# as pointed out by @botanize in #1817
-brew update && brew install llvm
+brew update && brew install llvm gettext
 ```
 
 **Option 2** brew-_less_ install
@@ -133,23 +131,27 @@ brew install gcc
 
 #### Step 3
 
-Add the following lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. 
+Add the following lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. Note that the path to homebrew can vary depending on your Mac's architecture (see also [#5271](https://github.com/Rdatatable/data.table/issues/5271)).
 
 ```bash
-# if you downloaded llvm manually above, replace with your chosen NEW_PATH/clang
-LLVM_LOC = /usr/local/opt/llvm
+# Newly installed Homebrew is located in
+#  - /opt/homebrew for ARM Macs (M1 and its successors)
+#  - /usr/local for Intel Macs
+HOMEBREW_LOC=/opt/homebrew
+# If you downloaded llvm manually above, replace with your chosen NEW_PATH/clang
+LLVM_LOC=$(HOMEBREW_LOC)/opt/llvm
 CC=$(LLVM_LOC)/bin/clang -fopenmp
 CXX=$(LLVM_LOC)/bin/clang++ -fopenmp
 # -O3 should be faster than -O2 (default) level optimisation ..
 CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
 CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
-LDFLAGS=-L/usr/local/opt/gettext/lib -L$(LLVM_LOC)/lib -Wl,-rpath,$(LLVM_LOC)/lib
-CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include
+LDFLAGS=-L$(HOMEBREW_LOC)/opt/gettext/lib -L$(LLVM_LOC)/lib -Wl,-rpath,$(LLVM_LOC)/lib
+CPPFLAGS=-I$(HOMEBREW_LOC)/opt/gettext/include -I$(LLVM_LOC)/include
 ```
 
 For macOS 10.14.5+ you may need to supplement the last line as follows (see [#3698](https://github.com/Rdatatable/data.table/issues/3698)) :
 ```bash
-CPPFLAGS=-I/usr/local/opt/gettext/include -I$(LLVM_LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+CPPFLAGS=-I$(HOMEBREW_LOC)/opt/gettext/include -I$(LLVM_LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
 ```
 
 **Variant for Macports users**
