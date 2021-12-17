@@ -154,6 +154,8 @@ For macOS 10.14.5+ you may need to supplement the last line as follows (see [#36
 CPPFLAGS=-I$(HOMEBREW_LOC)/opt/gettext/include -I$(LLVM_LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
 ```
 
+If you also intend to use the `fst` package, please refer to [this issue](https://github.com/fstpackage/fst/issues/263#issuecomment-996324626).
+
 **Variant for Macports users**
 ```bash
 CC=/opt/local/bin/clang -fopenmp
