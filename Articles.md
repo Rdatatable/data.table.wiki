@@ -24,6 +24,7 @@ Link | Title | Author
 [2021.02](https://rstudio.com/resources/rstudioglobal-2021/bigger-data-with-ease-using-apache-arrow/) | Bigger Data With Ease Using Apache Arrow, [(response)](https://twitter.com/MattDowle/status/1357866080220422144) [(rebuttal)](https://twitter.com/MattDowle/status/1360073970498875394) | Neal Richardson
 [2021.01](https://sebkrantz.github.io/Rblog/2021/01/09/advanced-data-aggregation/) | Fast and Easy Aggregation of Multi-Type and Survey Data in R | Sebastian Krantz
 [2021.01](http://www.mbel.io/2021/01/18/how-to-create-a-stock-screener/) | How to create a stock screener | Martin Bel
+[2020.12](https://github.com/shrektan/you-only-need-library-data.table/raw/main/你只需要library(data.table).pdf) |  You only need `library(data.table)` / 你只需要`library(data.table)` (in Chinese) | Xianying Tan (@shrektan)
 [2020.11](https://martinctc.github.io/blog/comparing-common-operations-in-dplyr-and-data.table/) | Comparing Common Operations in dplyr and data.table | Martin Chan
 [**2020.11**](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
 [**2020.10**](https://www.infoworld.com/article/3575086/the-ultimate-r-datatable-cheat-sheet.html) | The ultimate R data.table cheat sheet | Sharon Machlis
