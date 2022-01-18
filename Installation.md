@@ -75,10 +75,18 @@ SHLIB_OPENMP_CFLAGS = -fopenmp
 ```
 Prior to this, make sure that `gcc64` and `libgomp` (or equivalent) are present on your system.
 
-### **OpenMP enabled compiler for Mac**
-Mac users will also additionally need OpenMP enabled compiler, but currently El Capitan v10.11.4 comes installed with *clang*, which is not.
+### **enable OpenMP for macOS**
+The *clang* compiler included in XCode and Command Line Tools does not include an OpenMP runtime. However, the OpenMP runtime can be installed with [homebrew](http://brew.sh/) or from <https://mac.r-project.org/openmp/>. Or, you can install an OpenMP enabled compiler like LLVM's clang or GCC.
 
-#### Step 1
+The basic steps are:
+
+1. Install Command Line Tools
+1. Install OpenMP support, either:
+   - install OpenMP runtime for clang (libomp), **recommended**
+   - or, install LLVM (clang), GFortran, or GCC
+1. Update ~/.R/Makevars with flags or the preferred compiler.
+
+#### Install Command Line Tools
 
 First, ensure that you have command line tools installed. **Do NOT skip** this step. It is essential. See https://github.com/Rdatatable/data.table/issues/1692. From the terminal, type:
 
@@ -90,23 +98,45 @@ If you get an error message: `xcode-select: error: command line tools are alread
 
 NOTE: Some Big Sur updates may cause a condition where xcode command line tools may need to be updated but are not showing as updateable in Software Updater. To check and correct this condition, see the following from [Macports](https://trac.macports.org/wiki/ProblemHotlist#reinstall-clt)
 
-#### Step 2
+#### Option 1: Add the OpenMP runtime for clang (preferred)
 
-**Option 1**
-Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` (see [#1817](https://github.com/Rdatatable/data.table/issues/1817)) along with `gettext` from the terminal by typing:
+Tested on Big Sur & Monterey.
+
+##### Install `libomp`
+**Option 1.1** Install libomp with brew
+
+Install [homebrew](http://brew.sh/) if you have not already. After that install the OpenMP runtime (`libomp`):
 
 ```bash
-brew update && brew install llvm gettext
+brew update && brew install libomp
 ```
 
-**Option 2** brew-_less_ install
+**Option 1.2** brew-_less_ install
+
+Follow instructions here: <https://mac.r-project.org/openmp/>. Option 1 may be preferable if you already use *brew*.
+
+##### Update Makevars
+add the following lines to `~/.R/Makevars`.
 ```bash
-wget http://releases.llvm.org/5.0.1/clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
-sudo tar -xzvf clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz -C/usr/local --strip-components 1
-sudo rm clang+llvm-5.0.1-x86_64-apple-darwin.tar.xz
+CPPFLAGS += -Xclang -fopenmp
+LDFLAGS += -lomp
 ```
 
-**Option 3** Macports install (tested on macOS 10.15.6)
+or simply compile *data.table* directly from the command line with:
+```bash
+PKG_CPPFLAGS='-Xclang -fopenmp' PKG_LIBS=-lomp R CMD INSTALL path/to/data.table_<VERSION>.tar.gz
+```
+
+#### Option 2: Use an OpenMP enabled compiler
+Choose one of the following OpenMP enabled compiler installs:
+
+**brew LLVM/clang**
+```bash
+brew update && brew install llvm
+```
+
+**Macports clang** (tested on macOS 10.15.6)
+
 ```bash
 sudo port install clang-10 pkgconfig
 sudo port select clang mp-clang-10
@@ -114,25 +144,25 @@ sudo port select clang mp-clang-10
 # sudo ln -s /opt/local/bin/pkg-config /usr/local/bin/pkg-config
 ```
 
-**Option 4** GCC install from GNU Fortran complier (tested on macOS Big Sur 11.1)
+**GNU Fortran** complier (tested on macOS Big Sur 11.1)
 
 Download and install GNU Fortran complier from CRAN, which contains full GCC. [CRAN recommends official GNU Fortran 8.2 from F.X.Coudert.](https://mac.r-project.org/tools/)
 Then add GCC version Makevars presented below to the file `~/.R/Makevars`.
 
 This options requires less disk storage (<300MB) than llvm (1.4GB).
 
-**Option 5**
-Same as option 1, but install `gcc` instead of llvm:
+**GCC**
 
 ```bash
 brew install gcc
 ```
 
 
-#### Step 3
+##### Update Makevars with compiler path and flags
 
 Add the following lines to the file `~/.R/Makevars` using your favourite text editor. It's likely you need to create the `.R` directory and the file `Makevars` in it if it doesn't already exist. Note that the path to homebrew can vary depending on your Mac's architecture (see also [#5271](https://github.com/Rdatatable/data.table/issues/5271)).
 
+**LLVM clang**
 ```bash
 # Newly installed Homebrew is located in
 #  - /opt/homebrew for ARM Macs (M1 and its successors)
