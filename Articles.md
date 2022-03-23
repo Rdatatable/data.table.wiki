@@ -4,7 +4,11 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2021.12](https://nhsrcommunity.com/blog/optimising-dplyr/) | Optimising dplyr | Tom Jemmett
+[2021.11](https://blog.rmhogervorst.nl/blog/2021/11/08/should-i-move-to-a-database/) | Should I Move to a Database? | Roel M. Hogervorst
+[2021.10](https://www.johnmackintosh.net/blog/2021-10-05-fwf/) | fwf without the faff | John MacKintosh
 [2021.10](https://www.jhelvy.com/posts/2021-10-19-monte-carlo-bridge-game/) | Simulating the Squid Game bridge scene in R | John Paul Helveston
+[2021.08](https://redwallanalytics.com/2021/08/29/exploring-stock-market-listing-mortality-since-1986/) | Exploring Stock Market Listing Mortality since 1986 | David Lucey
 [2021.08](https://sebkrantz.github.io/Rblog/2021/08/13/fastverse/) | Introducing the fastverse: An Extensible Suite of High-Performance and Low-Dependency Packages for Statistical Computing and Data Manipulation | Sebastian Krantz
 [2021.08](https://johnmackintosh.net/blog/2021-08-09-code-redux-with-dplyr-and-datatable/) | Cutting down code in dplyr and data.table | John MacKintosh
 [2021.08](https://www.inwt-statistics.com/read-blog/code-performance-in-r-working-with-large-datasets.html) | Code performance in R: Working with large datasets | Mira Céline Klein
