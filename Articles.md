@@ -5,6 +5,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 Link | Title | Author
 ---- | ----- | ------
 [2022.04](https://redwallanalytics.com/2022/04/21/loading-a-large-messy-csv-using-data-table-fread-with-cli-tools/) | Loading a large, messy csv using data.table fread with cli tools | David Lucey
+[2022.04](https://matloff.wordpress.com/2022/04/02/greatly-revised-edition-of-tidyverse-skeptic/) | Greatly revised edition of tidyverse skeptic | Norm Matloff
 [2022.03](https://philipppro.github.io/shiny_fast/) | Shiny: Fast Data Loading with fst | Philipp Probst
 [2021.12](https://nhsrcommunity.com/blog/optimising-dplyr/) | Optimising dplyr | Tom Jemmett
 [2021.11](https://blog.rmhogervorst.nl/blog/2021/11/08/should-i-move-to-a-database/) | Should I Move to a Database? | Roel M. Hogervorst
