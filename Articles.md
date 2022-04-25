@@ -99,6 +99,8 @@ Link | Title | Author
 [2019.07](https://tysonbarrett.com//jekyll/update/2019/07/06/textualanalysis_bible/) | data.table and Text Analysis: Analyzing the Four Gospels | Tyson Barrett
 [2019.07](https://pavolini.net/2019/07/09/analizando-datos-con-data-table/)  | Analyzing data with data.table | Giovanni Pavolini
 [**2019.07**](https://eliocamp.github.io/codigo-r/en/2019/07/why-i-love-data-table/) | Why I love data.table | Elio Campitelli
+[2019.07](https://cdmuir.netlify.app/post/2019-07-09-tidyverse/) | Why I like the Tidyverse | Chris Muir
+[2019.07](https://github.com/matloff/TidyverseSkeptic/tree/f7b99a0aea5770b273a3f1d9b6b4dfa500a0a917) | An opinionated view of the Tidyverse "dialect" of the R language, and its promotion by RStudio<br><sub>Circa this revision on GitHub was in effect at the time and widely shared; e.g. [HackerNews](https://news.ycombinator.com/item?id=20362626). Revised edition announced [2022.04](https://matloff.wordpress.com/2022/04/02/greatly-revised-edition-of-tidyverse-skeptic/).</sub> | Norm Matloff
 [**2019.06**](https://atrebas.github.io/post/2019-06-16-learning-japanese/) | Learning Japanese with data.table and ggplot2 | Atrebas
 [**2019.06**](https://www.johnmackintosh.com/2019-06-30-datatable-by-a-dummy/) | data.table by a dummy | John MacKintosh
 [**2019.06**](http://www.win-vector.com/blog/2019/06/my-favorite-data-table-feature/) | My Favorite data.table Feature | John Mount
