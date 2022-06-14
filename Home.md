@@ -1,7 +1,7 @@
 <table>
 <td>
   <a   href="http://r-datatable.com">
-<!–– was: https://www.stickermule.com/marketplace/16249-r-data-dot-table -->
+<!-- was: https://www.stickermule.com/marketplace/16249-r-data-dot-table -->
 <!-- StickerMule stopped their marketplace: https://twitter.com/stickermule/status/949453815228416001 -->
   <img  src="https://github.com/Rdatatable/data.table/wiki/icons/sticker.png"></a>
 </td>
