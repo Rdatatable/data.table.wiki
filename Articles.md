@@ -9,6 +9,7 @@ Link | Title | Author
 [2022.03](https://philipppro.github.io/shiny_fast/) | Shiny: Fast Data Loading with fst | Philipp Probst
 [2021.12](https://nhsrcommunity.com/blog/optimising-dplyr/) | Optimising dplyr | Tom Jemmett
 [2021.11](https://blog.rmhogervorst.nl/blog/2021/11/08/should-i-move-to-a-database/) | Should I Move to a Database? | Roel M. Hogervorst
+[2021.10](https://medium.datadriveninvestor.com/most-starred-and-forked-github-repos-for-r-in-data-science-fb87a54d2a6a) | Most Starred and Forked GitHub Repos for Data Science and R | Kenneth Leung
 [2021.10](https://www.johnmackintosh.net/blog/2021-10-05-fwf/) | fwf without the faff | John MacKintosh
 [2021.10](https://www.jhelvy.com/posts/2021-10-19-monte-carlo-bridge-game/) | Simulating the Squid Game bridge scene in R | John Paul Helveston
 [2021.08](https://redwallanalytics.com/2021/08/29/exploring-stock-market-listing-mortality-since-1986/) | Exploring Stock Market Listing Mortality since 1986 | David Lucey
