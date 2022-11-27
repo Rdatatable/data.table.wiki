@@ -1,0 +1,39 @@
+** Revdep checks
+
+Revdep (reverse dependency) checks are required by CRAN, to ensure that any new version of `data.table` does not break other CRAN packages that depend on it.
+
+*** Run on your local machine
+
+If you want to run revdep checks on your local machine, there is some code here: https://github.com/Rdatatable/data.table/blob/master/.dev/revdep.R but that may take a long time if not parallelized (10-20 days).
+
+*** Interpret results computed on NAU Monsoon
+
+Toby Dylan Hocking @tdhock maintains a revdep check system which publishes the results on web pages linked in this directory https://rcdata.nau.edu/genomic-ml/data.table-revdeps/analyze/
+This system runs each of the 1300+ revdep checks in parallel on the NAU Monsoon compute cluster, so we can get all results in only 3-4 hours.
+The top of a typical result web page is shown below. 
+It shows what versions of R and data.table were used for the checks.
+
+![image](https://user-images.githubusercontent.com/932850/204116671-dcd5e7a9-3ad6-4631-93ed-c444ad2bb665.png)
+
+
+For each version of R, each revdep is checked with data.table master and release. 
+If there are any differences found in the check results, then there will be a row in the "significant differences" table, example below:
+
+![image](https://user-images.githubusercontent.com/932850/204116761-535be5d2-71e5-45e6-a32b-6899a308dd92.png)
+
+The significant differences table is sorted by the first column, which is the first bad commit which git bisect found which causes the problem.
+So you can easily see if there are any revdeps which may have similar issues (resulting from the same data.table commit/pr).
+In the example above, there are three packages which each have a new WARNING upon installation.
+Links are:
+
+* first.bad.commit: commit on github -- this is useful for determining the commit/PR where the problem started.
+* Package: log file from running the revdep checks on monsoon -- search this log for the new bad check to see additional details.
+* CRAN: current check results on CRAN using data.table release on a linux machine, for comparison (hopefully should be same as release column which was computed on Monsoon).
+
+Steps to report a new revdep check problem:
+
+* First search for the package name in the data table issue tracker, https://github.com/Rdatatable/data.table/issues to make sure there is no existing issue already.
+* Create a new issue with at least (1) a brief description of the problem, (2) how to reproduce it, and (3) a link to the commit/PR where git bisect says the problem started happening (first.bad.commit column).
+* Optionally, add (4) @mentions to people who authored the commit/PR where the problem started happening, and (5) a minimal reproducible example. (sometimes it is not easy to create a MRE, but if you can then it would likely be useful as a test case for `data.table`)
+* Example with minimal info and a mention: https://github.com/Rdatatable/data.table/issues/5544
+* Example with more info/analysis and a minimal reproducible example: https://github.com/Rdatatable/data.table/issues/5536
