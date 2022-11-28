@@ -5,6 +5,7 @@
 **[[Installation]]**<br>
 **[[Support]]**<br>
 **[[Contributing]]**<br>
+**[[Release management and revdep checks]]**<br>
 **[?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread) [?fwrite](http://www.rdocumentation.org/packages/data.table/functions/fwrite)**<br>
 **[[fread for small data|Convenience features of fread]]**<br>
 **[[Benchmarks : Grouping]]**<br>
