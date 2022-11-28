@@ -10,6 +10,7 @@ If you want to run revdep checks on your local machine, there is some code here:
 
 Toby Dylan Hocking @tdhock maintains a revdep check system which publishes the results on web pages linked in this directory https://rcdata.nau.edu/genomic-ml/data.table-revdeps/analyze/
 This system runs each of the 1300+ revdep checks in parallel on the NAU Monsoon compute cluster, so we can get all results in only 3-4 hours.
+The code that is used is this git repo, https://github.com/tdhock/data.table-revdeps and as of 28 Nov 2022 the checks are on all dependencies ("Depends", "Imports", "LinkingTo", "Suggests", "Enhances").
 The top of a typical result web page is shown below. 
 It shows what versions of R and data.table were used for the checks.
 
