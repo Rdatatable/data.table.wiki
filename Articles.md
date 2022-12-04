@@ -4,6 +4,14 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2022.11](https://www.tidyverse.org/blog/2022/11/dplyr-1-1-0-is-coming-soon/) | dplyr 1.1.0 is coming soon | Davis Vaughan
+[2022.11](https://redwallanalytics.com/2022/11/27/setting-up-and-exploring-a-larger-than-memory-arrow-table/) | Handling larger than memory data with {arrow} and {duckdb} | David Lucey
+[2022.10](https://blog.rwhitedwarf.com/post/comparison_dplyr_vs_base_r/) | Efficiency comparison of dplyr and tidyr functions vs base R | Manuel Teodoro Tenango
+[2022.08](https://www.rdatagen.net/post/2022-08-09-simulating-data-from-a-non-linear-function-by-specifying-some-points-on-the-curve/) | Simulating data from a non-linear function by specifying a handful of points | Keith Goldfeld
+[2022.06](https://tshafer.com/blog/2022/06/timing-data-table-ops) | Timing data.table Operations | Thomas Shafer
+[2022.06](https://tshafer.com/blog/2022/06/shuffling-columns-data-table) | Shuffling Columns With data.table | Thomas Shafer
+[2022.06](https://statisticaloddsandends.wordpress.com/2022/06/04/a-quirk-when-using-data-table/) | A quirk when using data.table? | Kenneth Tay
+[2022.05](https://tomaztsql.wordpress.com/2022/05/08/comparing-performances-of-csv-to-rds-parquet-and-feather-data-types/) | Comparing performances of CSV to RDS, Parquet, and Feather file formats in R | Tomaž Kaštrun
 [2022.04](https://redwallanalytics.com/2022/04/21/loading-a-large-messy-csv-using-data-table-fread-with-cli-tools/) | Loading a large, messy csv using data.table fread with cli tools | David Lucey
 [2022.04](https://matloff.wordpress.com/2022/04/02/greatly-revised-edition-of-tidyverse-skeptic/) | Greatly revised edition of tidyverse skeptic<br><sub>Original 2019.07 below: Ctrl-F "matloff"</sub> | Norm Matloff
 [2022.03](https://philipppro.github.io/shiny_fast/) | Shiny: Fast Data Loading with fst | Philipp Probst
