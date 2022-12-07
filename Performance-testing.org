@@ -8,5 +8,5 @@ However it has been done in some cases:
 
 The discussions/code above use R package [[https://github.com/tdhock/atime][atime]]
 
-- Michael says that it is important to run perf tests on several platforms, 
+- Michael says that it is important to run perf tests on several platforms, [[https://github.com/Rdatatable/data.table/pull/5549#discussion_r1041855236]]
 - [[https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources says that win/mac/linux]] images are provided by github actions.
