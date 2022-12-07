@@ -3,10 +3,10 @@ This page describes the plan for performance testing.
 Currently performance testing is ad-hoc, meaning that it is not systematically done for each PR/release.
 However it has been done in some cases:
 
-- dcast issue plots https://github.com/Rdatatable/data.table/pull/5549#discussion_r1042563544 code https://github.com/tdhock/atime/blob/da2272a1f5e2b87e7f420644c6fe008ae33cec99/vignettes/data.table.Rmd
-- := issue plots https://github.com/Rdatatable/data.table/issues/5424#issuecomment-1197279832 code https://github.com/tdhock/atime/blob/c4d658af995badd6f1ceeedc4ca7edfb0dd7082f/vignettes/data.table.Rmd 
+- dcast issue plots [[https://github.com/Rdatatable/data.table/pull/5549#discussion_r1042563544]] code [[https://github.com/tdhock/atime/blob/da2272a1f5e2b87e7f420644c6fe008ae33cec99/vignettes/data.table.Rmd]]
+- := issue plots [[https://github.com/Rdatatable/data.table/issues/5424#issuecomment-1197279832]] code [[https://github.com/tdhock/atime/blob/c4d658af995badd6f1ceeedc4ca7edfb0dd7082f/vignettes/data.table.Rmd]]
 
 The discussions/code above use R package [[https://github.com/tdhock/atime][atime]]
 
 - Michael says that it is important to run perf tests on several platforms, 
-- https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources says that win/mac/linux images are provided by github actions.
+- [[https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources says that win/mac/linux]] images are provided by github actions.
