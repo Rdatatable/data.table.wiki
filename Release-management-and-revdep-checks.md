@@ -21,7 +21,7 @@ It shows what versions of R and data.table were used for the checks.
 For each version of R, each revdep is checked with data.table master and release. 
 If there are any differences found in the check results, then there will be a row in the "significant differences" table, example below:
 
-![image](https://user-images.githubusercontent.com/932850/204116761-535be5d2-71e5-45e6-a32b-6899a308dd92.png)
+![dt-revdeps-sig-diffs-top](https://user-images.githubusercontent.com/932850/206806886-92d8a2e0-11b3-4d49-8fba-bc29cbba6999.png)
 ![dt-revdeps-sig-diffs-new](https://user-images.githubusercontent.com/932850/206806581-0f71d93b-5fbe-4ac9-bc78-daa914e2fc62.png)
 
 The significant differences table is sorted by the first column, which is the first bad commit which git bisect found which causes the problem.
