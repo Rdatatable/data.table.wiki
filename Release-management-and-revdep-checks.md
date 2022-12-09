@@ -22,6 +22,7 @@ For each version of R, each revdep is checked with data.table master and release
 If there are any differences found in the check results, then there will be a row in the "significant differences" table, example below:
 
 ![image](https://user-images.githubusercontent.com/932850/204116761-535be5d2-71e5-45e6-a32b-6899a308dd92.png)
+![dt-revdeps-sig-diffs-new](https://user-images.githubusercontent.com/932850/206806581-0f71d93b-5fbe-4ac9-bc78-daa914e2fc62.png)
 
 The significant differences table is sorted by the first column, which is the first bad commit which git bisect found which causes the problem.
 So you can easily see if there are any revdeps which may have similar issues (resulting from the same data.table commit/pr).
@@ -39,6 +40,9 @@ Steps to report a new revdep check problem:
 * Optionally, add (4) @mentions to people who authored the commit/PR where the problem started happening, and (5) a minimal reproducible example. (sometimes it is not easy to create a MRE, but if you can then it would likely be useful as a test case for `data.table`)
 * Example with minimal info and a mention: https://github.com/Rdatatable/data.table/issues/5544
 * Example with more info/analysis and a minimal reproducible example: https://github.com/Rdatatable/data.table/issues/5536
-* Also make sure that the issue/difference is real, by looking to see (1) if it was found in other recent checks (for example, the previous day), (2) if it occurs in both R-devel and R-release, (3) if result for data.table release equals result from CRAN, and (4) if git bisect found a non-trivial commit (trivial is when parent=same as git bisect old, as in fplot below).
+* Also make sure that the issue/difference is real, by looking to see (1) if it was found in other recent checks (for example, the previous day), (2) if it occurs in both R-devel and R-release, (3) if result for data.table release equals result from CRAN, and (4) if git bisect found a non-trivial commit (trivial is when parent=same as git bisect old, as in fplot below and exDE above).
 
 ![image](https://user-images.githubusercontent.com/932850/204117215-e5d97df0-dd06-43a3-bbab-8e0e49875587.png)
+
+Also see below for an example of how it looks when a significant difference in the previous check has disappeared in the current check:
+![dt-revdeps-newly-fixed](https://user-images.githubusercontent.com/932850/206806711-a008f9f4-fc92-4577-a6ba-e8e2be8e03a5.png)
