@@ -40,7 +40,7 @@ Links are:
 Also see below for an example of how it looks when a significant difference in the previous check has disappeared in the current check:
 ![dt-revdeps-newly-fixed](https://user-images.githubusercontent.com/932850/206806711-a008f9f4-fc92-4577-a6ba-e8e2be8e03a5.png)
 
-## Steps to report a new revdep check problem:
+## Steps to report a new revdep check problem
 
 * First search for the package name in the data table issue tracker, https://github.com/Rdatatable/data.table/issues to make sure there is no existing issue already.
 * Create a new issue with at least (1) a brief description of the problem, (2) how to reproduce it, and (3) a link to the commit/PR where git bisect says the problem started happening (first.bad.commit column).
