@@ -117,10 +117,19 @@ Follow instructions here: <https://mac.r-project.org/openmp/>. Option 1 may be p
 
 ##### Update Makevars
 add the following lines to `~/.R/Makevars`.
+
+**On Intel Macs**:
 ```bash
 CPPFLAGS += -Xclang -fopenmp
 LDFLAGS += -lomp
 ```
+
+**On Apple Silicon Macs** [Issue 5419](https://github.com/Rdatatable/data.table/issues/5419): 
+```bash
+LDFLAGS += -L/opt/homebrew/opt/libomp/lib -lomp
+CPPFLAGS += -I/opt/homebrew/opt/libomp/include -Xclang -fopenmp
+```
+
 
 or simply compile *data.table* directly from the command line with:
 ```bash
