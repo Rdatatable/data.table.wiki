@@ -43,8 +43,9 @@ Also see below for an example of how it looks when a significant difference in t
 ## Steps to report a new revdep check problem
 
 * First make sure that the issue/difference is real, by looking to see (1) if it was found in other recent checks (for example, the previous day), (2) if it occurs in both R-devel and R-release, (3) if result for data.table release equals result from CRAN, and (4) if git bisect found a non-trivial commit (trivial is when commit/parent is same as git bisect new/old, as in exDE above).
-* Then search for the package name in the data table issue tracker, https://github.com/Rdatatable/data.table/issues to make sure there is no existing issue already.
-* Create a new issue with at least (1) a brief description of the problem, (2) how to reproduce it, and (3) a link to the commit/PR where git bisect says the problem started happening (first.bad.commit column).
+* Then search for the package name, and commit/pr where the problem started (we group revdep issues by what commit/pr caused them), in the data table issue tracker, https://github.com/Rdatatable/data.table/issues to make sure there is no existing issue already. If an issue already exists, just add a new comment on that issue. Otherwise, create a new issue.
+* Describe in issue comments at least (1) a brief description of the problem, (2) how to reproduce it, and (3) a link to the commit/PR where git bisect says the problem started happening (first.bad.commit column).
 * Optionally, add (4) @mentions to people who authored the commit/PR where the problem started happening, and (5) a minimal reproducible example. (sometimes it is not easy to create a MRE, but if you can then it would likely be useful as a test case for `data.table`)
 * Example with minimal info and a mention: https://github.com/Rdatatable/data.table/issues/5544
 * Example with more info/analysis and a minimal reproducible example: https://github.com/Rdatatable/data.table/issues/5536
+* If the issue should be fixed by the package which depends on data.table, then please look on CRAN for how to contact the maintainer (github, email, etc), and ask them nicely for a fix using this [revdep issue template].
