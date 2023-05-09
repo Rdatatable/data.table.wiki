@@ -48,4 +48,4 @@ Also see below for an example of how it looks when a significant difference in t
 * Optionally, add (4) @mentions to people who authored the commit/PR where the problem started happening, and (5) a minimal reproducible example. (sometimes it is not easy to create a MRE, but if you can then it would likely be useful as a test case for `data.table`)
 * Example with minimal info and a mention: https://github.com/Rdatatable/data.table/issues/5544
 * Example with more info/analysis and a minimal reproducible example: https://github.com/Rdatatable/data.table/issues/5536
-* If the issue should be fixed by the package which depends on data.table, then please look on CRAN for how to contact the maintainer (github, email, etc), and ask them nicely for a fix using this [revdep issue template].
+* If the issue should be fixed by the package which depends on data.table, then please look on CRAN for how to contact the maintainer (github, email, etc), and ask them nicely for a fix using this [revdep issue template](revdep issue template).
