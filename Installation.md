@@ -269,3 +269,11 @@ and then re-attempting the installation from a clean R-session (see [#4574](http
 #####  error: 'TARGET_OS_IPHONE' is not defined
 
 On macOS 15 you might encounter this error while compiling stdio.h and/or stdlib.h. This is due to the fact that LLVM/Clang 11 automatically adds -Werror,-Wundef-prefix=TARGET_OS_ as default compiler. Apparently TARGET_OS_MAC isn't defined in this compilation environment. Adding -Wno-undef-prefix to the last line of your Makevars file solves the issue.
+
+#####  error: Library not loaded: /opt/X11/lib/libSM.6.dylib
+
+On macOS you might encounter this error `Library not loaded: /opt/X11/lib/libSM.6.dylib` during installation. You may try installing XQuartz using homebrew (see [here](https://community.rstudio.com/t/r-cmd-check-github-action-failing-on-macos-library-not-loaded-opt-x11-lib-libx11-6-dylib/96060)):
+
+```bash
+brew install xquartz --cask
+```
