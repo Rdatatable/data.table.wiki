@@ -160,6 +160,25 @@ Then add GCC version Makevars presented below to the file `~/.R/Makevars`.
 
 This options requires less disk storage (<300MB) than llvm (1.4GB).
 
+**GNU Fortran** compiler (tested on Apple Silicon M1 with macOS Ventura 13.4.1 and GFortran 12.2)
+I had a working data.table with openMP support in macOS Monterey but upgraded to Ventura, needed to install MacPorts for Ventura again, had to install XCode 14.3.1 CLT again.
+
+I also had an old version of GCC which caused the error 
+```bash
+<built-in>: error: unknown value '13.4.0' of '-mmacosx-version-min'
+```
+I downloaded [gfortran-12.2-universal.pkg](https://github.com/R-macos/gcc-12-branch/releases) and adjusted my `.R/Makevars`
+```bash
+LOC = /opt/gfortran
+CC=$(LOC)/bin/aarch64-apple-darwin20.0-gcc -fopenmp
+CXX=$(LOC)/bin/aarch64-apple-darwin20.0-cpp -fopenmp
+CXX11 = $(LOC)/bin/g++ -fopenmp # for fst package
+CFLAGS=-g -O3 -Wall -pedantic -std=gnu99 -mtune=native -pipe
+CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
+LDFLAGS=-L$(LOC)/lib -Wl,-rpath,$(LOC)/lib
+CPPFLAGS=-I$(LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+```
+
 **GCC**
 
 ```bash
@@ -206,6 +225,7 @@ CXXFLAGS=-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -g -O3 -W
 LDFLAGS=-L/opt/local/lib -Wl,-rpath,/opt/local/lib
 CPPFLAGS=-I/opt/local/include
 ```
+See also variant for Macports users on Ventura on Apple Silicon above.
 
 **GCC (Official GNU fortran) ver**
 ```bash
