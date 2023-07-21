@@ -160,14 +160,18 @@ Then add GCC version Makevars presented below to the file `~/.R/Makevars`.
 
 This options requires less disk storage (<300MB) than llvm (1.4GB).
 
-**GNU Fortran** compiler (tested on Apple Silicon M1 with macOS Ventura 13.4.1 and GFortran 12.2)
+**GNU Fortran compiler (tested on Apple Silicon M1 with macOS Ventura 13.4.1 and GFortran 12.2)**
+
 I had a working data.table with openMP support in macOS Monterey but upgraded to Ventura, needed to install MacPorts for Ventura again, had to install XCode 14.3.1 CLT again.
+```bash
+xcode-select --install
+```
 
 I also had an old version of GCC which caused the error 
 ```bash
 <built-in>: error: unknown value '13.4.0' of '-mmacosx-version-min'
 ```
-I downloaded [gfortran-12.2-universal.pkg](https://github.com/R-macos/gcc-12-branch/releases) and adjusted my `.R/Makevars`
+I downloaded [gfortran-12.2-universal.pkg](https://github.com/R-macos/gcc-12-branch/releases) which includes GCC and adjusted my `.R/Makevars` to the actual directories and file names in lines 1--3:
 ```bash
 LOC = /opt/gfortran
 CC=$(LOC)/bin/aarch64-apple-darwin20.0-gcc -fopenmp
@@ -178,6 +182,7 @@ CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
 LDFLAGS=-L$(LOC)/lib -Wl,-rpath,$(LOC)/lib
 CPPFLAGS=-I$(LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
 ```
+This worked to install data.table 1.14.9. 
 
 **GCC**
 
