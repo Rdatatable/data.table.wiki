@@ -182,8 +182,10 @@ CXXFLAGS=-g -O3 -Wall -pedantic -std=c++11 -mtune=native -pipe
 LDFLAGS=-L$(LOC)/lib -Wl,-rpath,$(LOC)/lib
 CPPFLAGS=-I$(LOC)/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
 ```
-This worked to install data.table 1.14.9. 
-
+This worked to install data.table 1.14.9 from source in RStudio and also in a terminal R session:
+```bash
+install.packages("data.table", type = "source", repos = "https://Rdatatable.gitlab.io/data.table")
+```
 **GCC**
 
 ```bash
