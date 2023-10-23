@@ -10,6 +10,12 @@ Montevideo, Uruguay,
 
 ## Past talks
 
+ 
+*2020.04*: Manejo eficiente de grandes volúmenes de datos usando el paquete data.table en R - [Nestor Montano](https://github.com/nestormontano),  
+[Diapositivas](https://github.com/nestormontano/2020_04_Taller_R_DataTable)  
+[Youtube Playlist](https://youtube.com/playlist?list=PL2PpISw8vp_oJlVXpYYowclogCCLtEOfX&si=fvPz3WPgnWL6Wtou)  
+[Facebook Playlist](https://www.facebook.com/watch/244345022631279/2906793142750357)  
+
 *2020.04*: Data wrangling and cleaning with data.table - [Grant McDermott](https://github.com/grantmcdermott), [Big Data in Economics (UOregon)](https://github.com/uo-ec510-2020-spring/lectures#big-data-in-economics-ec-410510)<br>
 <a href="https://raw.githack.com/uo-ec510-2020-spring/lectures/master/05-datatable/05-datatable.html"><img src="https://i.imgur.com/RHqSu0M.png" height="25%" width="25%"></a>
 
