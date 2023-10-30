@@ -8,7 +8,7 @@
 [Toby Dylan Hocking](https://github.com/tdhock), 
 [LatinR meeting](https://latin-r.com/cronograma/tutoriales/#using-and-contributing-to-the-data.table-package-for-efficient-big-data-analysis),
 Montevideo, Uruguay,
-[google slides](https://docs.google.com/presentation/d/1ypW1LUMmcrUTMF6B9h9s8qbvW5BSbN1IW6CEgqX01Co/edit?usp=sharing).
+[google slides](https://docs.google.com/presentation/d/1ypW1LUMmcrUTMF6B9h9s8qbvW5BSbN1IW6CEgqX01Co/edit?usp=sharing), [Spanish translation](https://github.com/MaraDestefanis/latinrdatatransforme_spanish) by [Mara Destefanis](https://github.com/MaraDestefanis).
  
 *2020.04*: Manejo eficiente de grandes volúmenes de datos usando el paquete data.table en R - [Nestor Montano](https://github.com/nestormontano),  
 [Diapositivas](https://github.com/nestormontano/2020_04_Taller_R_DataTable)  
