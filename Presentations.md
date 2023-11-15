@@ -4,11 +4,8 @@
 
 ## Past talks
 
-*2023.10.18*: Using and contributing to the data.table package for efficient big data analysis - 
-[Toby Dylan Hocking](https://github.com/tdhock), 
-[LatinR meeting](https://latin-r.com/cronograma/tutoriales/#using-and-contributing-to-the-data.table-package-for-efficient-big-data-analysis),
-Montevideo, Uruguay,
-* [google slides](https://docs.google.com/presentation/d/1ypW1LUMmcrUTMF6B9h9s8qbvW5BSbN1IW6CEgqX01Co/edit?usp=sharing), [source files](https://github.com/tdhock/2023-10-LatinR-data.table).
+*2023.10.18*: Using and contributing to the data.table package for efficient big data analysis - [LatinR meeting](https://latin-r.com/cronograma/tutoriales/#using-and-contributing-to-the-data.table-package-for-efficient-big-data-analysis), Montevideo, Uruguay.
+* Original presentation by [Toby Dylan Hocking](https://github.com/tdhock), [google slides](https://docs.google.com/presentation/d/1ypW1LUMmcrUTMF6B9h9s8qbvW5BSbN1IW6CEgqX01Co/edit?usp=sharing), [source files](https://github.com/tdhock/2023-10-LatinR-data.table).
 * [Spanish translation](https://github.com/MaraDestefanis/latinrdatatransforme_spanish) by [Mara Destefanis](https://github.com/MaraDestefanis).
  
 *2020.04*: Manejo eficiente de grandes volúmenes de datos usando el paquete data.table en R - [Nestor Montano](https://github.com/nestormontano),  
