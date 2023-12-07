@@ -1,5 +1,6 @@
 **[[Wiki Home|Home]]**<br>
 **[[Getting started]]**<br>
+**[[Triage Management]]**<br>
 **[[Events: Videos & Slides | Presentations]]**<br>
 **[[Articles]]**<br>
 **[[Installation]]**<br>
