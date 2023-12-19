@@ -1,5 +1,7 @@
 This page describes the plan for performance testing.
 
+*Current state and notes*
+
 Currently performance testing is ad-hoc, meaning that it is not systematically done for each PR/release.
 However it has been done in some cases:
 
@@ -12,4 +14,11 @@ The discussions/code above use R package [[https://github.com/tdhock/atime][atim
 - [[https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources says that win/mac/linux]] images are provided by github actions.
 - would be good to have a database of performance tests that could be run for every PR.
 
-Running comparative performance benchmarks to portray the relative efficiency of operations (i.e., in contrast to other packages that achieve similar functionality as data.table) can be immensely helpful. Writing blog posts to document such (with code to run the benchmarks provisioned therein) is always welcome and tends to be a great resource for the community. For example: [[https://tdhock.github.io/blog/2023/dt-atime-figures/]]
+*Related roles*
+
+A separate role (namely, 'Performance Testing Manager') would be assigned to one who is actively involved with the performance testing aspects of data.table. Responsibilities that fall under this specialized role can include, but are not restricted to:
+- Evaluating the scalability of data.table functions to track how they perform as datasets grow (say asymptotically).
+- Running comparative performance benchmarks to portray the relative efficiency of operations (i.e., in contrast to other packages that achieve similar functionality as data.table) can be immensely helpful. 
+- Writing open-source material like blog posts to document such benchmarks (with code to run the benchmarks provisioned therein), as they would tend to be a great resource for the community. For example: [[https://tdhock.github.io/blog/2023/dt-atime-figures/]]
+- Designing test scenarios to measure performance, such as handling large datasets, performing complex queries, having concurrent operations, etc.
+- Staying informed with the latest developments in R programming and performance testing methodologies to bring such updates to data.table.
