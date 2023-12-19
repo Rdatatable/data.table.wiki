@@ -1,6 +1,5 @@
 **[[Wiki Home|Home]]**<br>
 **[[Getting started]]**<br>
-**[[Triage Management]]**<br>
 **[[Events: Videos & Slides | Presentations]]**<br>
 **[[Articles]]**<br>
 **[[Installation]]**<br>
@@ -11,6 +10,8 @@
 **[[fread for small data|Convenience features of fread]]**<br>
 **[[Benchmarks : Grouping]]**<br>
 **[[Do's and Don'ts]]**<br>
+**[[Performance Testing]]**<br>
+**[[Triage Management]]**<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**#rdatatable**](https://twitter.com/hashtag/rdatatable)<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@MattDowle**](https://twitter.com/MattDowle)<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**@arun_sriniv**](https://twitter.com/arun_sriniv)<br>
