@@ -11,3 +11,5 @@ The discussions/code above use R package [[https://github.com/tdhock/atime][atim
 - Michael says that it is important to run perf tests on several platforms, [[https://github.com/Rdatatable/data.table/pull/5549#discussion_r1041855236]]
 - [[https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources says that win/mac/linux]] images are provided by github actions.
 - would be good to have a database of performance tests that could be run for every PR.
+
+Running comparative performance benchmarks to portray the relative efficiency of operations (i.e., in contrast to other packages that achieve similar functionality as data.table) can be immensely helpful. Writing blog posts to document such (with code to run the benchmarks provisioned therein) is always welcome and tends to be a great resource for the community. For example: [[https://tdhock.github.io/blog/2023/dt-atime-figures/]]
