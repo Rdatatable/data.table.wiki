@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Hocking
 [2022.11](https://www.tidyverse.org/blog/2022/11/dplyr-1-1-0-is-coming-soon/) | dplyr 1.1.0 is coming soon | Davis Vaughan
 [2022.11](https://redwallanalytics.com/2022/11/27/setting-up-and-exploring-a-larger-than-memory-arrow-table/) | Handling larger than memory data with {arrow} and {duckdb} | David Lucey
 [2022.10](https://blog.rwhitedwarf.com/post/comparison_dplyr_vs_base_r/) | Efficiency comparison of dplyr and tidyr functions vs base R | Manuel Teodoro Tenango
