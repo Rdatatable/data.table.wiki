@@ -1,5 +1,7 @@
 ## Future talks
 
+*2024.02.29*: David Shilane, R Programming: Introduction to data.table, course at [Conference on Statistical Practice](https://ww2.amstat.org/meetings/csp/2024/courses.cfm) (CSP2024).
+
 ---
 
 ## Past talks
