@@ -6,6 +6,9 @@ Link | Title | Author
 ---- | ----- | ------
 [2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Hocking
 [2023.12](https://www.johnmackintosh.net/blog/2023-12-22-non-equi-joins/) | non-equi joins in data.table | John MacKintosh
+[2023.11](https://onlinelibrary.wiley.com/doi/full/10.1111/test.12361) | Some pedagogical elements of computer programming for data science: A comparison of three approaches to teaching the R language |
+[David Shilane](https://onlinelibrary.wiley.com/authored-by/Shilane/David), [Nicole Di Crecchio](https://onlinelibrary.wiley.com/authored-by/Di+Crecchio/Nicole), [Nicole L. Lorenzetti](https://onlinelibrary.wiley.com/authored-by/Lorenzetti/Nicole+L.)
+[2023.03](https://ieeexplore.ieee.org/document/10099092) | A Coding Translation to Increase the Efficiency of Programmatic Data Analyses | David Shilane
 [2023.02](https://www.johnmackintosh.net/blog/2023-02-20-tidydt-pivot/) | Pivoting data in R with tidyr and data.table | John MacKintosh
 [2022.11](https://www.tidyverse.org/blog/2022/11/dplyr-1-1-0-is-coming-soon/) | dplyr 1.1.0 is coming soon | Davis Vaughan
 [2022.11](https://redwallanalytics.com/2022/11/27/setting-up-and-exploring-a-larger-than-memory-arrow-table/) | Handling larger than memory data with {arrow} and {duckdb} | David Lucey
