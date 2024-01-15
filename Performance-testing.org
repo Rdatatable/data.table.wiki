@@ -2,7 +2,7 @@ This page describes the plan for performance testing.
 
 *Current state and notes*
 
-Currently performance testing is ad-hoc, meaning that it is not systematically done for each PR/release.
+At present, performance testing is ad-hoc, meaning that it is not systematically done for each PR/release.
 However it has been done in some cases:
 
 - dcast issue plots [[https://github.com/Rdatatable/data.table/pull/5549#discussion_r1042563544]] code [[https://github.com/tdhock/atime/blob/da2272a1f5e2b87e7f420644c6fe008ae33cec99/vignettes/data.table.Rmd]]
