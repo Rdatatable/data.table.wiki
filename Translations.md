@@ -1,0 +1,1 @@
+After achieving a well-revised state for the documentation in English, translations for `data.table` should be undertaken.
