@@ -6,7 +6,7 @@
 
 ## Past talks
 
-*2024.01.26*: Rolling statistics - [Edinburgh R user group meeting](https://www.meetup.com/edinbr/events/298492818/), Edinburgh, United Kingdom, by [Jan Gorecki](https://github.com/jangoreecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-01-26_Edinburgh_Rolling-statistics/Rolling-statistics.pdf)
+*2024.01.26*: Rolling statistics - [Edinburgh R user group meeting](https://www.meetup.com/edinbr/events/298492818/), Edinburgh, United Kingdom, by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-01-26_Edinburgh_Rolling-statistics/Rolling-statistics.pdf)
 
 *2023.10.18*: Using and contributing to the data.table package for efficient big data analysis - [LatinR meeting](https://latin-r.com/cronograma/tutoriales/#using-and-contributing-to-the-data.table-package-for-efficient-big-data-analysis), Montevideo, Uruguay.
 * Original presentation by [Toby Dylan Hocking](https://github.com/tdhock), [google slides](https://docs.google.com/presentation/d/1ypW1LUMmcrUTMF6B9h9s8qbvW5BSbN1IW6CEgqX01Co/edit?usp=sharing), [source files](https://github.com/tdhock/2023-10-LatinR-data.table).
