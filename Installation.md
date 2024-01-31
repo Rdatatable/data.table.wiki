@@ -42,7 +42,7 @@ The full suite of over 5,000 tests runs locally on your machine and should not t
 
 ### **Linux and Mac**
 
-Linux users usually have all tools already installed by default. Mac users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#macOS-packages) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html), see [OpenMP below](#openmp-enabled-compiler-for-mac). 
+Linux users usually have all tools already installed by default. Mac users will need the [correct version](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#macOS-packages) of [Xcode Command Line Tools](http://railsapps.github.io/xcode-command-line-tools.html), see [OpenMP below](#Enable-openmp-for-macos). 
 
 From a clean session (make sure data.table package isn't loaded):
 
@@ -75,7 +75,7 @@ SHLIB_OPENMP_CFLAGS = -fopenmp
 ```
 Prior to this, make sure that `gcc64` and `libgomp` (or equivalent) are present on your system.
 
-### **enable OpenMP for macOS**
+### **Enable OpenMP for macOS**
 The *clang* compiler included in XCode and Command Line Tools does not include an OpenMP runtime. However, the OpenMP runtime can be installed with [homebrew](http://brew.sh/) or from <https://mac.r-project.org/openmp/>. Or, you can install an OpenMP enabled compiler like LLVM's clang or GCC.
 
 The basic steps are:
