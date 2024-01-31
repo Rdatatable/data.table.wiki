@@ -1,4 +1,4 @@
-## v1.14.0 on CRAN 21 Feb 2021
+## v1.15.0 on CRAN 30 Jan 2024
 
 Linux, Mac and Windows
 
