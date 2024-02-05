@@ -4,6 +4,9 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2024.02](https://johnmackintosh.net/blog/2024-02-05-dt-programming/) | new programming with data.table | John MacKintosh
+[2024.02](https://johnmackintosh.net/blog/2024-02-03-more-dot-I/) | more .I in data.table | John MacKintosh
+[2024.01](https://johnmackintosh.net/blog/2024-01-03-dot-I/) | .I in data.table | John MacKintosh
 [2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Hocking
 [2023.12](https://www.johnmackintosh.net/blog/2023-12-22-non-equi-joins/) | non-equi joins in data.table | John MacKintosh
 [2023.11](https://onlinelibrary.wiley.com/doi/full/10.1111/test.12361) | Some pedagogical elements of computer programming for data science: A comparison of three approaches to teaching the R language | [David Shilane](https://onlinelibrary.wiley.com/authored-by/Shilane/David), [Nicole Di Crecchio](https://onlinelibrary.wiley.com/authored-by/Di+Crecchio/Nicole), [Nicole L. Lorenzetti](https://onlinelibrary.wiley.com/authored-by/Lorenzetti/Nicole+L.)
