@@ -64,7 +64,7 @@ Link | Title | Author
 [2020.09](https://www.brodrigues.co/blog/2020-09-05-tidytable/) | Gotta go fast with "{tidytable}" | Bruno Rodrigues
 [2020.09](https://shrishtivaish-rblogs.netlify.app/2020/09/task-1-retail-strategy-and-analytics/) | Task 2 - Retail Strategy and Analytics | Shrishti Vaish
 [2020.08](https://johnmackintosh.com/2020-08-11-short-problems/) | Solving small data problems with data.table | John MacKintosh
-[2020.08](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/08/13/Replicating-.SD-within-pydatatable.html) | Replicating .SD in Python Datatable | Samuel Oranyeli
+[2020.08](https://samukweku.github.io/data-wrangling-blog/notebooks/Replicating-SD-in-python-datatable.html) | Replicating .SD in Python Datatable | Samuel Oranyeli
 [**2020.08**](https://speakerdeck.com/s_uryu/datatable1130) | Let's Learn `data.table` (日本語) | Uryu Shinya
 [2020.08](https://ryo-n7.github.io/2020-08-03-tokyoR-87-roundup/) | 87th TokyoR Meetup Roundup: {data.table}, Bioconductor, & more! | Ryo Nakagawara
 [**2020.07**](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
@@ -72,7 +72,7 @@ Link | Title | Author
 [2020.07](https://bensstats.wordpress.com/2020/07/20/rvspython-2-pivoting-data-from-long-to-wide-form/) | RvsPython #2: Pivoting Data From Long to Wide Form | Benjamin Smith
 [**2020.06**](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
 [2020.06](https://grantmcdermott.com/reshape-benchmarks/) | Reshape benchmarks | Grant McDermott
-[2020.06](https://samukweku.github.io/data-wrangling-blog/python/pydatatable/rdatatable/2020/06/25/Selecting-and-Grouping-Data-with-Python-Datatable.html) | Selecting and Grouping Data with Python Datatable | Samuel Oranyeli
+[2020.06](https://samukweku.github.io/data-wrangling-blog/notebooks/Selecting-and-Grouping-Data-with-Python-Datatable.html) | Selecting and Grouping Data with Python Datatable | Samuel Oranyeli
 [2020.05](https://iyarlin.github.io/2020/05/26/dtplyr_benchmarks/) | dtplyr speed benchmarks | Iyar Lin
 [2020.05](https://gallery.rcpp.org//articles/creating-a-datatable-in-rcpp/) | Creating a data.table from C++ | David Zimmermann, Leonardo Silvestri, Dirk Eddelbuettel
 [2020.04](https://johnmackintosh.net/blog/2020-04-04-fast-flexible-census-tables/) | patientcounter | John MacKintosh
