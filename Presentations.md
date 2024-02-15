@@ -6,7 +6,7 @@
 
 ## Past talks
 
-*2024.02.08*: intro to data.table at SevillaR. [slides](https://jangorecki.gitlab.io/r-talks/2024-02-08_Sevilla_High-productivity-data-frame-operations-with-data.table/High-productivity-data-frame-operations-with-data.table.pdf), [video](https://www.youtube.com/watch?v=cUFQ9MOE0fM).
+*2024.02.08*: intro to data.table at SevillaR: High productivity data frame operations with data.table, [slides](https://jangorecki.gitlab.io/r-talks/2024-02-08_Sevilla_High-productivity-data-frame-operations-with-data.table/High-productivity-data-frame-operations-with-data.table.pdf), [video](https://www.youtube.com/watch?v=cUFQ9MOE0fM).
 
 *2024.01.26*: Rolling statistics - [Edinburgh R user group meeting](https://www.meetup.com/edinbr/events/298492818/), Edinburgh, United Kingdom, by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-01-26_Edinburgh_Rolling-statistics/Rolling-statistics.pdf)
 
