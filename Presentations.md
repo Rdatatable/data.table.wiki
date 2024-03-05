@@ -6,7 +6,9 @@
 
 ## Past talks
 
-*2024.02.08*: intro to data.table at SevillaR: High productivity data frame operations with data.table, [slides](https://jangorecki.gitlab.io/r-talks/2024-02-08_Sevilla_High-productivity-data-frame-operations-with-data.table/High-productivity-data-frame-operations-with-data.table.pdf), [video](https://www.youtube.com/watch?v=cUFQ9MOE0fM).
+*2024.03.05*: GitHub Actions: Automated performance regression testing on pull requests, by [Ani](https://github.com/Anirban166), [slides](https://docs.google.com/presentation/d/1IOrYQp980-x-zkH5tIInohlh9n_ZAtS1/edit?usp=sharing&ouid=114723374863069972768&rtpof=true&sd=true).
+
+*2024.02.08*: intro to data.table at SevillaR: High productivity data frame operations with data.table, by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-02-08_Sevilla_High-productivity-data-frame-operations-with-data.table/High-productivity-data-frame-operations-with-data.table.pdf), [video](https://www.youtube.com/watch?v=cUFQ9MOE0fM).
 
 *2024.01.26*: Rolling statistics - [Edinburgh R user group meeting](https://www.meetup.com/edinbr/events/298492818/), Edinburgh, United Kingdom, by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-01-26_Edinburgh_Rolling-statistics/Rolling-statistics.pdf)
 
