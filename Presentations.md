@@ -4,7 +4,7 @@
 
 ## Past talks
 
-*2024.02.29*: David Shilane, R Programming: Introduction to data.table, course at [Conference on Statistical Practice](https://ww2.amstat.org/meetings/csp/2024/courses.cfm) (CSP2024), [slides and practice exercises] (https://drive.google.com/drive/folders/138djYKh6o7DKxDMDmQEJOljRIWTpgcId?usp=sharing)
+*2024.02.29*: David Shilane, R Programming: Introduction to data.table, course at [Conference on Statistical Practice](https://ww2.amstat.org/meetings/csp/2024/courses.cfm) (CSP2024), (https://drive.google.com/drive/folders/138djYKh6o7DKxDMDmQEJOljRIWTpgcId?usp=sharing) [slides and practice exercises] 
 
 *2024.03.05*: GitHub Actions: Automated performance regression testing on pull requests, by [Ani](https://github.com/Anirban166), [slides](https://docs.google.com/presentation/d/1IOrYQp980-x-zkH5tIInohlh9n_ZAtS1/edit?usp=sharing&ouid=114723374863069972768&rtpof=true&sd=true).
 
