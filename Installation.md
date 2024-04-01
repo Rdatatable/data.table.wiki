@@ -124,7 +124,7 @@ CPPFLAGS += -Xclang -fopenmp
 LDFLAGS += -lomp
 ```
 
-**On Apple Silicon Macs** [Issue 5419](https://github.com/Rdatatable/data.table/issues/5419): 
+**On Apple Silicon Macs** [Issue 5419](https://github.com/Rdatatable/data.table/issues/5419) (make sure this goes at the end of the file): 
 ```bash
 LDFLAGS += -L/opt/homebrew/opt/libomp/lib -lomp
 CPPFLAGS += -I/opt/homebrew/opt/libomp/include -Xclang -fopenmp
