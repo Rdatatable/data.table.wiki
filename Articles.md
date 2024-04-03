@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2024.02](https://rdatatable-community.github.io/The-Raft/posts/2024-02-18-dt_particularities-toby_hocking/) | Column assignment and reference semantics in `data.table` |
 [2024.02](https://anirban166.github.io/data%20table/) | NSF project activities | Anirban Chetia
 [2024.02](https://johnmackintosh.net/blog/2024-02-05-dt-programming/) | new programming with data.table | John MacKintosh
 [2024.02](https://johnmackintosh.net/blog/2024-02-03-more-dot-I/) | more .I in data.table | John MacKintosh
