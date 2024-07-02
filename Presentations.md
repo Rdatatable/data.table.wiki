@@ -66,7 +66,7 @@
 *2019.07* : Wrangling 4.6M rows of Financial Data (Home Loans Time Series) in R with data.table, [Matt Dancho](https://twitter.com/mdancho84/status/1146152149266718722), [Business Science Learning Lab](https://www.business-science.io/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/MattDancho_201907.jpg)](/Rdatatable/data.table/wiki//talks/MattDancho_201907.pdf)
 
-#2019.07* : data.table: a slide deck showing pipelines [Gina Reynolds](https://www.linkedin.com/in/evangeline-reynolds-150426b/)<br> [slides](https://evamaerey.github.io/little_flipbooks_library/data.table/data.table#1)
+*2019.07* : data.table: a slide deck of data.table piping [Gina Reynolds](https://www.linkedin.com/in/evangeline-reynolds-150426b/), [slides](https://evamaerey.github.io/little_flipbooks_library/data.table/data.table#1)
 
 *2019.06* : why data.table?, Jan Gorecki, [Poznan R User Group](https://www.meetup.com/Poznan-R-User-Group-PAZUR/events/261733766/)<br>
 [![](/Rdatatable/data.table/wiki/pictures/pazur-2019-slides.png)](https://jangorecki.gitlab.io/r-talks/2019-06-18_Poznan_why-data.table/why-data.table.pdf)
