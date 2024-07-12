@@ -30,7 +30,7 @@ Note above that each SHA1 git version is specified with an argument name which w
 * If there is no known point in the past which was fast, then use the argument names Fast and Slow. Fast is a new version after the fix, and Slow is an old version before the fix. 
 # Documentation of historical commits 
 For each historical commit, make sure the corresponding comment has links to github web pages where we can see where this SHA1 came from. There are two such types of links
-* For "First or Last commit in the PR" just provide a link to the PR 
+* For "First or Last commit in the PR" just provide a link to the PR commits tab page https://github.com/Rdatatable/data.table/pull/4501/commits
 * For "Parent of the first commit in PR" use a link to the commit ID of the first commit in that PR https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 is a commit link
   * For example above we have `Before = "3ca83738d70d5597d9e168077f3768e32569c790", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR that fixes the issue`
   * in the PR https://github.com/Rdatatable/data.table/pull/4501/commits we have 74636333d7da965a11dad04c322c752a409db098 as the first commit
