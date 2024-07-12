@@ -55,9 +55,10 @@ plot(refs)
 pred <- predict(refs)
 plot(pred)
 ```
-Also is there a historical commit that caused a regression? If so please add that commit with name "Regression"
-Otherwise if there is no regression (code was always slow in the past) please change Before to Slow and After to Fast.
-I will update the wiki page https://github.com/Rdatatable/data.table/wiki/Performance-testing to document.
+Alternatively you can actually evaluate the code in atime/tests.R and then use `do.call` as below
+```r
+do.call(atime::atime_versions, c(test.list[["setDT improved in #5427"]], pkg.path="path/to/data.table"))
+```
 
 # Past issues
 
