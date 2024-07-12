@@ -28,6 +28,9 @@ A performance test template is
 Note above that each SHA1 git version is specified with an argument name which will appear in the output, and a comment so we can later understand where the SHA1 came from. 
 * If there is a historical commit/PR known to have caused a regression, then use the argument names Before, Regression, Fixed. Before and Fixed should be fast and Regression should be slow.
 * If there is no known point in the past which was fast, then use the argument names Fast and Slow. Fast is a new version after the fix, and Slow is an old version before the fix. 
+
+Also you should use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` because atime tests different versions by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide a special pkg.edit.fun because of the particularities of data.table, https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
+
 # Documentation of historical commits 
 For each historical commit, make sure the corresponding comment has links to github web pages where we can see where this SHA1 came from. There are two such types of links
 * For "Some commit in the PR" just provide a link to the PR commits tab page, such as https://github.com/Rdatatable/data.table/pull/4501/commits
@@ -39,8 +42,6 @@ For each historical commit, make sure the corresponding comment has links to git
   * do not include a link which includes data.table/pull/number/commits/sha (does not show parent) instead use data.table/commit/sha because that page shows the parent 
     * https://github.com/Rdatatable/data.table/pull/4501/commits/74636333d7da965a11dad04c322c752a409db098 does not show parent
     * https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 does show parent
-
-Also you should use data.table:::`[.data.table` instead of `[` because the different versions work by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide pkg.edit.fun https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
 
 # Running locally
   
