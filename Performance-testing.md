@@ -49,17 +49,18 @@ For each historical commit, make sure the corresponding comment has links to git
 * To run a single performance test on your machine, just copy the same arguments as atime_test to atime_versions,
 ```r
 vinfo <- atime::atime_versions(
-   pkg.edit.fun = pkg.edit.fun, 
-    N = 10^seq(1, 7, by=0.5),
-    setup = {
-        L = as.data.table(as.character(rnorm(N, 1L, 0.5)))
-        setkey(L, V1)
-    },
-    expr = {
-        data.table:::`[.data.table`(L, , .SD)
-    },
-    Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR that fixes the issue 
-    Fast = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
+  pkg.path="path/to/data.table",
+  pkg.edit.fun = pkg.edit.fun, 
+  N = 10^seq(1, 7, by=0.5),
+  setup = {
+    L = as.data.table(as.character(rnorm(N, 1L, 0.5)))
+    setkey(L, V1)
+  },
+  expr = {
+    data.table:::`[.data.table`(L, , .SD)
+  },
+  Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR that fixes the issue 
+  Fast = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
 )
 plot(vinfo)
 refs <- atime::references_best(vinfo)
