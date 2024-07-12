@@ -1,12 +1,14 @@
-# Revdep checks
-
 Revdep (reverse dependency) checks are required by CRAN, to ensure that any new version of `data.table` does not break other CRAN packages that depend on it.
 
-## Run on your local machine
+# Related team
+
+https://github.com/orgs/Rdatatable/teams/revdep-managers
+
+# Run on your local machine
 
 If you want to run revdep checks on your local machine, there is some code here: https://github.com/Rdatatable/data.table/blob/master/.dev/revdep.R but that may take a long time if not parallelized (10-20 days).
 
-## Interpret results computed on NAU Monsoon
+# Interpret results computed on NAU Monsoon
 
 Toby Dylan Hocking @tdhock maintains a revdep check system which publishes the results on web pages linked in this directory https://rcdata.nau.edu/genomic-ml/data.table-revdeps/analyze/
 This system runs each of the 1400+ revdep checks in parallel on the NAU Monsoon compute cluster, so we can get all results in less than 12 hours.
@@ -35,7 +37,7 @@ Links are:
 * Package: log file from running the revdep checks on monsoon -- search this log for the new bad check to see additional details.
 * CRAN: current check results on CRAN using data.table release on a linux machine, for comparison (hopefully should be same as release column which was computed on Monsoon).
 
-### Significant differences fixed since last check
+## Significant differences fixed since last check
 
 Also see below for an example of how it looks when a significant difference in the previous check has disappeared in the current check:
 ![dt-revdeps-newly-fixed](https://user-images.githubusercontent.com/932850/206806711-a008f9f4-fc92-4577-a6ba-e8e2be8e03a5.png)
