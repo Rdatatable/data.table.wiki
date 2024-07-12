@@ -21,13 +21,24 @@ A performance test template is
     expr = {
         x[, .SD]
     },
-    Before = "3ca83738d70d5597d9e168077f3768e32569c790" # Parent of the first commit in the PR that fixes the issue (https://github.com/Rdatatable/data.table/commit/3ca83738d70d5597d9e168077f3768e32569c790)
-    After = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR that fixes the issue (https://github.com/Rdatatable/data.table/pull/4501/commits)
-  )
+    Before = "3ca83738d70d5597d9e168077f3768e32569c790", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR that fixes the issue 
+    After = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
+)
 ```
 Note above that each SHA1 git version is specified with an argument name which will appear in the output, and a comment so we can later understand where the SHA1 came from. 
 * If there is a historical commit/PR known to have caused a regression, then use the argument names Before, Regression, Fixed. Before and Fixed should be fast and Regression should be slow.
 * If there is no known point in the past which was fast, then use the argument names Fast and Slow. Fast is a new version after the fix, and Slow is an old version before the fix. 
+
+For each historical commit, make sure the corresponding comment has links to github web pages where we can see where this SHA1 came from. There are two such types of links
+* For "First or Last commit in the PR" just provide a link to the PR 
+* For "Parent of the first commit in PR" use a link to the commit ID of the first commit in that PR https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 is a commit link
+  * For example above we have `Before = "3ca83738d70d5597d9e168077f3768e32569c790", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR that fixes the issue`
+  * in the PR https://github.com/Rdatatable/data.table/pull/4501/commits we have 74636333d7da965a11dad04c322c752a409db098 as the first commit
+  * and the https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 page shows that 3ca83738d70d5597d9e168077f3768e32569c790 is the parent
+  * do not include the link to the parent commit https://github.com/Rdatatable/data.table/commit/3ca83738d70d5597d9e168077f3768e32569c790 as that does not help understanding how the commit is related to the PR/issue, and it is redundant with the code which already has that ID.
+  * do not include a link which includes data.table/pull/number/commits/sha (does not show parent) instead use data.table/commit/sha because that page shows the parent 
+    * https://github.com/Rdatatable/data.table/pull/4501/commits/74636333d7da965a11dad04c322c752a409db098 does not show parent
+    * https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 does show parent
 
 Also you should use data.table:::`[.data.table` instead of `[` because the different versions work by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide pkg.edit.fun https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
 
@@ -46,7 +57,7 @@ vinfo <- atime::atime_versions(
     expr = {
         data.table:::`[.data.table`(L, , .SD)
     },
-    Before = "3ca83738d70d5597d9e168077f3768e32569c790", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/3ca83738d70d5597d9e168077f3768e32569c790) in the PR that fixes the issue 
+    Before = "3ca83738d70d5597d9e168077f3768e32569c790", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR that fixes the issue 
     After = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
 )
 plot(vinfo)
