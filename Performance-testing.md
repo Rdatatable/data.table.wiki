@@ -63,7 +63,7 @@ A great example is the setDT performance test, which currently shows the result 
 
 # Running locally
   
-* To run all performance tests locally on your machine, use `atime::atime_pkg("path/to/data.table")`
+* To run all performance tests locally on your machine, use `atime::atime_pkg("path/to/data.table",".ci")`
 * To run a single performance test on your machine, just copy the same arguments as atime_test to atime_versions,
 ```r
 vinfo <- atime::atime_versions(
