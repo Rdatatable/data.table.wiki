@@ -44,6 +44,23 @@ For each historical commit, make sure the corresponding comment has links to git
     * https://github.com/Rdatatable/data.table/pull/4501/commits/74636333d7da965a11dad04c322c752a409db098 does not show parent
     * https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 does show parent
 
+## Why do we include historical references at all? Don't they just add visual clutter? 
+
+Discussion from https://github.com/Rdatatable/data.table/pull/4501#issuecomment-2227321671
+
+It is true that Slow and Fast (and other historical references) are not strictly necessary to see future regressions, and they could add visual clutter, but they also essential to answer an important question: is the current performance as good/bad (or better than) the bad/good performance we have seen in the past? (at the time the issue was created/fixed)
+
+
+> the bad performance might still clutter things up in other PRs. After all, we fixed it! ...
+
+you are right about the clutter but the benefit of being able to easily/immediately see the historical references outweighs the drawback of clutter. 
+
+We want to be able to see if future changes undo the historical fix. most of the time all of the different versions in a PR will all be the same as the "Fast" or "Fixed" commit but if there is some difference, we want to be able to easily/immediately see if it is as bad as we saw when the fix PR was merged.
+
+A great example is the setDT performance test, which currently shows the result below. Without the "Slow" reference we may wonder if CRAN is faster or slower than the historical bad performance we had seen in the past. But with that reference it is clear that CRAN performance is the same as the historical bad performance that we are trying to fix. 
+![image](https://github.com/user-attachments/assets/b1901a0b-7af9-468c-8d9d-9230be09edb4)
+
+
 # Running locally
   
 * To run all performance tests locally on your machine, use `atime::atime_pkg("path/to/data.table")`
