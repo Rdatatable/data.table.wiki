@@ -34,10 +34,11 @@ Also you should use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` b
 
 # Documentation of historical commits 
 For each historical commit, make sure the corresponding comment has links to github web pages where we can see where this SHA1 came from. There are two such types of links
-* For "Some commit in the PR" just provide a link to the PR commits tab page, such as https://github.com/Rdatatable/data.table/pull/4501/commits
-* For "Parent of some commit" use a link to the commit ID, such as https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 is a commit link
+* For "Last commit in the PR (PR_LINK) that fixes the issue" (the commit is in a related PR), just provide a link to the PR commits tab page, such as https://github.com/Rdatatable/data.table/pull/4501/commits
+* For "Parent of first commit (COMMIT_LINK) in the PR (PR_LINK) which VERBS the issue" (commit is not in a related PR), then COMMIT_LINK should be a link to the commit ID, such as https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 
   * For example above we have `Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue`
-  * If a PR is mentioned, make sure to include a link to its commits tab, such as https://github.com/Rdatatable/data.table/pull/4501/commits so we can see that 74636333d7da965a11dad04c322c752a409db098 is really the first commit in that PR
+  * If a PR is mentioned, make sure to include a PR_LINK to its commits tab, such as https://github.com/Rdatatable/data.table/pull/4501/commits so we can see that 74636333d7da965a11dad04c322c752a409db098 is really the first commit in that PR
+  * VERBS should be fixes or causes
   * and the https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 page shows that cacdc92df71b777369a217b6c902c687cf35a70d is the parent
   * do not include the link to the parent commit https://github.com/Rdatatable/data.table/commit/cacdc92df71b777369a217b6c902c687cf35a70d as that does not help understanding how the commit is related to the PR/issue, and it is redundant with the code which already has that ID.
   * do not include a link which includes data.table/pull/number/commits/sha (does not show parent) instead use data.table/commit/sha because that page shows the parent 
