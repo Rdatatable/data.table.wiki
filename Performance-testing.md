@@ -39,7 +39,7 @@ For each historical commit, make sure the corresponding comment has links to git
   * Or "Commit which caused the regression in the PR (PR_LINK)"
 * For "Parent of first commit (COMMIT_LINK) in the PR (PR_LINK) which VERBS the issue" (commit is not in a related PR), then COMMIT_LINK should be a link to the commit ID, such as https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 
   * For example above we have `Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue`
-  * If a PR is mentioned, make sure to include a PR_LINK to its commits tab, such as https://github.com/Rdatatable/data.table/pull/4501/commits so we can see that 74636333d7da965a11dad04c322c752a409db098 is really the first commit in that PR
+  * Make sure to include a PR_LINK to its commits tab, such as https://github.com/Rdatatable/data.table/pull/4501/commits so we can see that the commit is in that PR. In this case, we see that 74636333d7da965a11dad04c322c752a409db098 is really the first commit in that PR.
   * VERBS should be fixes or causes
   * and the https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 page shows that cacdc92df71b777369a217b6c902c687cf35a70d is the parent
   * do not include the link to the parent commit https://github.com/Rdatatable/data.table/commit/cacdc92df71b777369a217b6c902c687cf35a70d as that does not help understanding how the commit is related to the PR/issue, and it is redundant with the code which already has that ID.
