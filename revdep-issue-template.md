@@ -7,4 +7,6 @@ And then running R CMD check on YOUR_PACKAGE, I get the following new failure, (
 ```
 OUTPUT_FROM_FAILING_CHECK
 ```
-data.table needs to ensure that updates do not break dependent packages like YOUR_PACKAGE, before uploading new versions to CRAN, so can you please submit an updated version of YOUR_PACKAGE to CRAN, that fixes this test failure? In particular, I would suggest to avoid DOING_WHAT_YOU_ARE_DOING_CURRENTLY, and instead DOING_SOMETHING_MORE_ROBUST.
+Before uploading new versions to CRAN, data.table needs to ensure that updates do not break CRAN checks in dependent packages like YOUR_PACKAGE.
+So can you please submit an updated version of YOUR_PACKAGE to CRAN, that fixes this check issue? 
+In particular, I would suggest to avoid DOING_WHAT_YOU_ARE_DOING_CURRENTLY, and instead DOING_SOMETHING_MORE_ROBUST.
