@@ -9,8 +9,9 @@ We use atime on GitHub actions for performance testing.
 A performance test template is 
 ```r
   # Comments with links to related issues/PRs (delete this line)
-  # Issue reported in https://github.com/Rdatatable/data.table/issues/4498
-  # To be fixed in: https://github.com/Rdatatable/data.table/pull/4501
+  # Issue with FUN short description https://github.com/Rdatatable/data.table/issues/4498
+  # Caused by: TODO add PR link or delete this line if cause unknown
+  # Fixed in: https://github.com/Rdatatable/data.table/pull/4501
   "Short test name" = atime::atime_test(
     # arguments (N, setup, expr, pkg.edit.fun) to pass to atime_versions (delete this line)
     N = 10^seq(5, 7),
@@ -19,7 +20,7 @@ A performance test template is
         setkey(L, V1)
     },
     expr = {
-        x[, .SD]
+        data.table:::`[.data.table`(L, , .SD)
     },
     Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
     Fast = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
