@@ -3,7 +3,7 @@ After installing data.table from github master,
 ```r
 data.table::update_dev_pkg()
 ```
-And then running R CMD check on YOUR_PACKAGE, I get the following new failure, (which is not present if you use data.table from CRAN)
+And then running R CMD check on YOUR_PACKAGE, I get the following new failure, (which is not present if you use data.table from CRAN) https://github.com/Rdatatable/data.table/issues/REVDEP_ISSUE_NUMBER
 ```
 OUTPUT_FROM_FAILING_CHECK
 ```
