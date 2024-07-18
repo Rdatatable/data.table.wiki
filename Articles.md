@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2024.07](https://tdhock.github.io/blog/2024/atime-showProgress/) | Benchmarking a change in data.table | Toby Dylan Hocking
 [2024.06](https://joshhwuu.github.io/) | data.table for the Google Summer of Code 2024 (Joshua Wu) | Joshua Wu
 [2024.02](https://rdatatable-community.github.io/The-Raft/posts/2024-02-18-dt_particularities-toby_hocking/) | Column assignment and reference semantics in `data.table` | Toby Dylan Hocking
 [2024.02](https://anirban166.github.io/data%20table/) | NSF project activities | Anirban Chetia
@@ -13,10 +14,13 @@ Link | Title | Author
 [2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Hocking
 [2023.12](https://www.johnmackintosh.net/blog/2023-12-22-non-equi-joins/) | non-equi joins in data.table | John MacKintosh
 [2023.11](https://onlinelibrary.wiley.com/doi/full/10.1111/test.12361) | Some pedagogical elements of computer programming for data science: A comparison of three approaches to teaching the R language | [David Shilane](https://onlinelibrary.wiley.com/authored-by/Shilane/David), [Nicole Di Crecchio](https://onlinelibrary.wiley.com/authored-by/Di+Crecchio/Nicole), [Nicole L. Lorenzetti](https://onlinelibrary.wiley.com/authored-by/Lorenzetti/Nicole+L.)
+[2023.11](https://tdhock.github.io/blog/2023/dt-cran-diffs/)| data.table CRAN diffs: Verifying consistency between CRAN and github | Toby Dylan Hocking
+[2023.10](https://tdhock.github.io/blog/2023/dt-atime-figures/)| data.table asymptotic timings| Toby Dylan Hocking
 [2023.03](https://ieeexplore.ieee.org/document/10099092) | A Coding Translation to Increase the Efficiency of Programmatic Data Analyses | David Shilane
 [2023.02](https://www.johnmackintosh.net/blog/2023-02-20-tidydt-pivot/) | Pivoting data in R with tidyr and data.table | John MacKintosh
 [2022.11](https://www.tidyverse.org/blog/2022/11/dplyr-1-1-0-is-coming-soon/) | dplyr 1.1.0 is coming soon | Davis Vaughan
 [2022.11](https://redwallanalytics.com/2022/11/27/setting-up-and-exploring-a-larger-than-memory-arrow-table/) | Handling larger than memory data with {arrow} and {duckdb} | David Lucey
+[2022.11](https://tdhock.github.io/blog/2022/release-history/) | R Package Release History: Extracting and plotting data from CRAN web site| Toby Dylan Hocking
 [2022.10](https://blog.rwhitedwarf.com/post/comparison_dplyr_vs_base_r/) | Efficiency comparison of dplyr and tidyr functions vs base R | Manuel Teodoro Tenango
 [2022.08](https://www.johnmackintosh.net/blog/2022-08-30-lapply/) | modifying columns in datatable with lapply | John MacKintosh
 [2022.08](https://www.rdatagen.net/post/2022-08-09-simulating-data-from-a-non-linear-function-by-specifying-some-points-on-the-curve/) | Simulating data from a non-linear function by specifying a handful of points | Keith Goldfeld
@@ -40,7 +44,9 @@ Link | Title | Author
 [2021.08](https://www.inwt-statistics.com/read-blog/code-performance-in-r-working-with-large-datasets.html) | Code performance in R: Working with large datasets | Mira Céline Klein
 [2021.07](https://novyden.blogspot.com/2021/07/time-travel-with-py-datatable-10.html) | Time Travel with py datatable 1.0 | Gregory Kanevsky
 [2021.06](https://hutsons-hacks.info/dtplyr-easier-data-table-for-dplyr-users) | DTPlyr – easier data.table for DPLYR users | Gary Hutson
+[2021.06](https://tdhock.github.io/blog/2021/missing-list-element/) | Stress testing reshape operations on list columns | Toby Dylan Hocking
 [2021.06](https://journal.r-project.org/archive/2021/RJ-2021-029/RJ-2021-029.pdf) | Wide-to-tall Data Reshaping Using Regular Expressions and the nc Package | Toby Dylan Hocking
+[2021.05](https://tdhock.github.io/blog/2021/data-reshape-viz-update/) | Update about data reshaping and visualization in R and python | Toby Dylan Hocking
 [2021.05](https://www.youtube.com/watch?v=_zu2GfDZqYo) | Hamburg RUG: A professional trading research system in R | Daniel Brandt
 [2021.05](https://eliocamp.github.io/codigo-r/en/2021/05/r-pipa-nativa/) | The new R pipe | Elio Campitelli
 [2021.04](https://predictivehacks.com/10-tips-and-tricks-for-data-scientists-vol-6/) | 10 Tips And Tricks For Data Scientists Vol.6 | George Pipis
@@ -56,10 +62,10 @@ Link | Title | Author
 [2021.01](http://www.mbel.io/2021/01/18/how-to-create-a-stock-screener/) | How to create a stock screener | Martin Bel
 [2020.12](https://github.com/shrektan/you-only-need-library-data.table/raw/main/你只需要library(data.table).pdf) |  You only need `library(data.table)` / 你只需要`library(data.table)` (in Chinese) | Xianying Tan (@shrektan)
 [2020.11](https://martinctc.github.io/blog/comparing-common-operations-in-dplyr-and-data.table/) | Comparing Common Operations in dplyr and data.table | Martin Chan
-[**2020.11**](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
-[**2020.10**](https://www.infoworld.com/article/3575086/the-ultimate-r-datatable-cheat-sheet.html) | The ultimate R data.table cheat sheet | Sharon Machlis
-[**2020.10**](https://rfriend.tistory.com/557) | What is R data.table and Why is R data.table? (In Korean, 한국어) | HongDon Lee
-[**2020.10**](https://johnmackintosh.net/blog/2020-08-11-quick-hit/) | Solving small problems with data.table | John MacKintosh
+[2020.11](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
+[2020.10](https://www.infoworld.com/article/3575086/the-ultimate-r-datatable-cheat-sheet.html) | The ultimate R data.table cheat sheet | Sharon Machlis
+[2020.10](https://rfriend.tistory.com/557) | What is R data.table and Why is R data.table? (In Korean, 한국어) | HongDon Lee
+[2020.10](https://johnmackintosh.net/blog/2020-08-11-quick-hit/) | Solving small problems with data.table | John MacKintosh
 [2020.10](https://www.business-science.io/code-tools/2020/10/30/python-and-r-exploring-data.html) | Python and R – Part 1: Exploring Data with Datatable | David Lucey
 [2020.10](https://tonyelhabr.rbind.io/post/decomposition-smoothing-soccer/) | Decomposition and Smoothing with data.table, reticulate, and spatstat | Tony ElHabr
 [2020.09](https://predictivehacks.com/the-fastest-way-to-read-and-write-file-in-r/) | The Fastest Way To Read And Write Files In R | George Pipis
@@ -73,11 +79,12 @@ Link | Title | Author
 [**2020.07**](https://www.infoworld.com/article/3566384/5-handy-options-in-r-datatables-fread.html) | 5 handy options in R data.table’s fread | Sharon Machlis
 [2020.07](https://grantmcdermott.com/2020/07/02/even-more-reshape/) | Even more reshape benchmarks | Grant McDermott
 [2020.07](https://bensstats.wordpress.com/2020/07/20/rvspython-2-pivoting-data-from-long-to-wide-form/) | RvsPython #2: Pivoting Data From Long to Wide Form | Benjamin Smith
-[**2020.06**](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
+[2020.06](https://atrebas.github.io/post/2020-06-17-datatable-introduction/) | A gentle introduction to data.table | @atrebas
 [2020.06](https://grantmcdermott.com/reshape-benchmarks/) | Reshape benchmarks | Grant McDermott
 [2020.06](https://samukweku.github.io/data-wrangling-blog/notebooks/Selecting-and-Grouping-Data-with-Python-Datatable.html) | Selecting and Grouping Data with Python Datatable | Samuel Oranyeli
 [2020.05](https://iyarlin.github.io/2020/05/26/dtplyr_benchmarks/) | dtplyr speed benchmarks | Iyar Lin
 [2020.05](https://gallery.rcpp.org//articles/creating-a-datatable-in-rcpp/) | Creating a data.table from C++ | David Zimmermann, Leonardo Silvestri, Dirk Eddelbuettel
+[2020.04](https://tdhock.github.io/blog/2020/data-manipulation/) | Data manipulation libraries: Translating between data.table, pandas, dplyr | Toby Dylan Hocking
 [2020.04](https://johnmackintosh.net/blog/2020-04-04-fast-flexible-census-tables/) | patientcounter | John MacKintosh
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
 [2020.04](http://www.deeplytrivial.com/2020/04/w-is-for-write-and-read-data-fast.html) | W is for Write and Read Data – Fast | Sara Locatelli
