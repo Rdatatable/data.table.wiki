@@ -1,6 +1,6 @@
 ## Software Tools
 
-TODO add details about what software tools were used by the various translation teams, to make it easier to generate the translated files.
+TODO summarize discussion about tools here https://github.com/Rdatatable/data.table/pull/6199#issuecomment-2258795350 and add details about what software tools were used by the various translation teams, to make it easier to generate the translated files.
 
 TODO is it possible to join forces with base R's weblate? https://contributor.r-project.org/translations/
 
