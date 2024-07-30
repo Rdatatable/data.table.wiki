@@ -4,6 +4,8 @@ TODO add details about what software tools were used by the various translation 
 
 TODO is it possible to join forces with base R's weblate? https://contributor.r-project.org/translations/
 
+Please check https://contributor.r-project.org/translations/Conventions_for_Languages/#languages-and-contributions to see if your language already has translation guidelines in base R.
+
 ## Teams
 
 * Collective: https://github.com/orgs/Rdatatable/teams/translators (all translators; mention with `@Rdatatable/translators`)
