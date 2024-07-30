@@ -1,3 +1,7 @@
+## Software Tools
+
+TODO add details about what software tools were used by the various translation teams, to make it easier to generate the translated files.
+
 ## Teams
 
 * Collective: https://github.com/orgs/Rdatatable/teams/translators (all translators; mention with `@Rdatatable/translators`)
