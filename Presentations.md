@@ -6,6 +6,8 @@
 
 *2024.07.09*: Tyson S. Barrett, "The Past, Present, and Future of data.table", useR! 2024 presentation in Salzburg, Austria [slides](https://tysonstanley.github.io/assets/useR_2024/Barrett_userR_2024.pdf)
 
+*2024.05.18*: Tyson S. Barrett, "data.table: New Developments", R Finance 2024 presentation in Chicago [slides](https://tysonbarrett.com/assets/r_finance_2024/Barrett_rfinance_nointro_2024.pdf)
+
 *2024.03.28*: Toby Dylan Hocking, R Project in Google Summer of Code, virtual talk for Chicago R User Group, [slides](https://docs.google.com/presentation/d/1VfLRSdU7Toe77l6BJNfMHmQkixdyldxRvMfutaxb_fY/edit#slide=id.p1).
 
 *2024.02.29*: David Shilane, R Programming: Introduction to data.table, course at [Conference on Statistical Practice](https://ww2.amstat.org/meetings/csp/2024/courses.cfm) (CSP2024), [slides and practice exercises](https://drive.google.com/drive/folders/138djYKh6o7DKxDMDmQEJOljRIWTpgcId?usp=sharing) 
