@@ -51,3 +51,13 @@ Also see below for an example of how it looks when a significant difference in t
 * Example with minimal info and a mention: https://github.com/Rdatatable/data.table/issues/5544
 * Example with more info/analysis and a minimal reproducible example: https://github.com/Rdatatable/data.table/issues/5536
 * If the issue should be fixed by the package which depends on data.table, then please look on CRAN for how to contact the maintainer (github, email, etc), and ask them nicely for a fix using this [revdep issue template](https://github.com/Rdatatable/data.table/wiki/revdep-issue-template). 
+
+# When is a breaking change warranted?
+
+* editing exports in a way that affect blanket importers, with plenty of time to fix, https://github.com/Rdatatable/data.table/issues/6000#issuecomment-2040178462 
+* names(.SD) with downstream PR filed https://github.com/Rdatatable/data.table/issues/6033#issuecomment-2257477441
+
+not warranted 
+
+* increasing consistency, which results in a breaking change, without at least one release that has a warning, https://github.com/Rdatatable/data.table/issues/6071#issuecomment-2258784483
+* bringing code up to date with docs, which results in a breaking change, without at leasst one release that has a warning, https://github.com/Rdatatable/data.table/issues/6032
