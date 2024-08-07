@@ -72,7 +72,7 @@ A great example is the setDT performance test, which currently shows the result 
 
 # Running locally
   
-* To run all performance tests locally on your machine, use `atime::atime_pkg("path/to/data.table",".ci")`
+* To run all performance tests locally on your machine, use `atime::atime_pkg("path/to/data.table",".ci")` which will save result figures to the `data.table/.ci/atime` directory.
 * To run a single performance test on your machine, just copy the same arguments as atime_test to atime_versions,
 ```r
 vinfo <- atime::atime_versions(
@@ -97,7 +97,7 @@ plot(pred)
 ```
 Alternatively you can actually evaluate the code in atime/tests.R and then use `do.call` as below
 ```r
-do.call(atime::atime_versions, c(test.list[["setDT improved in #5427"]], pkg.path="path/to/data.table"))
+vinfo <- do.call(atime::atime_versions, c(test.list[["setDT improved in #5427"]], pkg.path="path/to/data.table"))
 ```
 
 # Past issues
