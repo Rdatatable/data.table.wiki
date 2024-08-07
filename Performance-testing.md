@@ -1,4 +1,4 @@
-This page describes the plan for performance testing.
+This page describes the plan for performance testing -- what we do to check that merging a PR will not make the code slower.
 
 # atime overview and example
 
