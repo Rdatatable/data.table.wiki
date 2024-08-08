@@ -4,6 +4,8 @@
 
 ## Past talks
 
+*2024.08.06*: "Creating a self-sustaining ecosystem for data.table" by [Ani](https://github.com/Anirban166), JSM 2024 (Portland, Oregon), [Slides](https://drive.google.com/file/d/15ZybelwXizjk4mofKdOZ2XNs4xBO9UEE/view?usp=drive_link)
+
 *2024.08.06*: Tyson S. Barrett, "Efficient Tools for Your Tidy Workflow: A case for incorporating data.table", JSM 2024 in Portland, OR [slides](https://tysonbarrett.com/assets/JSM_2024/Barrett_JSM2024.pdf)
 
 *2024.07.09*: Tyson S. Barrett, "The Past, Present, and Future of data.table", useR! 2024 presentation in Salzburg, Austria [slides](https://tysonstanley.github.io/assets/useR_2024/Barrett_userR_2024.pdf)
@@ -12,9 +14,9 @@
 
 *2024.03.28*: Toby Dylan Hocking, R Project in Google Summer of Code, virtual talk for Chicago R User Group, [slides](https://docs.google.com/presentation/d/1VfLRSdU7Toe77l6BJNfMHmQkixdyldxRvMfutaxb_fY/edit#slide=id.p1).
 
-*2024.02.29*: David Shilane, R Programming: Introduction to data.table, course at [Conference on Statistical Practice](https://ww2.amstat.org/meetings/csp/2024/courses.cfm) (CSP2024), [slides and practice exercises](https://drive.google.com/drive/folders/138djYKh6o7DKxDMDmQEJOljRIWTpgcId?usp=sharing) 
+*2024.03.05*: "GitHub Actions: Automated performance regression testing on pull requests" by [Ani](https://github.com/Anirban166), NAU SICCS (Flagstaff, AZ), [Slides](https://drive.google.com/file/d/1_uD0k6vJMpxw9jiLQQSt2H8Da5kdCUb5/view?usp=drive_link)
 
-*2024.03.05*: GitHub Actions: Automated performance regression testing on pull requests, by [Ani](https://github.com/Anirban166), [slides](https://docs.google.com/presentation/d/1IOrYQp980-x-zkH5tIInohlh9n_ZAtS1/edit?usp=sharing&ouid=114723374863069972768&rtpof=true&sd=true).
+*2024.02.29*: David Shilane, R Programming: Introduction to data.table, course at [Conference on Statistical Practice](https://ww2.amstat.org/meetings/csp/2024/courses.cfm) (CSP2024), [slides and practice exercises](https://drive.google.com/drive/folders/138djYKh6o7DKxDMDmQEJOljRIWTpgcId?usp=sharing) 
 
 *2024.02.08*: intro to data.table at SevillaR: High productivity data frame operations with data.table, by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-02-08_Sevilla_High-productivity-data-frame-operations-with-data.table/High-productivity-data-frame-operations-with-data.table.pdf), [video](https://www.youtube.com/watch?v=cUFQ9MOE0fM).
 
