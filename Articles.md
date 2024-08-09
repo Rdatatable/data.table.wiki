@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2024.08](https://tdhock.github.io/blog/2024/collapse-reshape/) | Collapse reshape benchmark | Toby Dylqn Hocking
 [2024.07](https://tdhock.github.io/blog/2024/atime-showProgress/) | Benchmarking a change in data.table | Toby Dylan Hocking
 [2024.06](https://joshhwuu.github.io/) | data.table for the Google Summer of Code 2024 (Joshua Wu) | Joshua Wu
 [2024.02](https://rdatatable-community.github.io/The-Raft/posts/2024-02-18-dt_particularities-toby_hocking/) | Column assignment and reference semantics in `data.table` | Toby Dylan Hocking
@@ -11,7 +12,8 @@ Link | Title | Author
 [2024.02](https://johnmackintosh.net/blog/2024-02-05-dt-programming/) | new programming with data.table | John MacKintosh
 [2024.02](https://johnmackintosh.net/blog/2024-02-03-more-dot-I/) | more .I in data.table | John MacKintosh
 [2024.01](https://johnmackintosh.net/blog/2024-01-03-dot-I/) | .I in data.table | John MacKintosh
-[2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Hocking
+[2024.01](https://tdhock.github.io/blog/2024/reshape-performance/) | Reshape performance comparison | Toby Dylan Hocking
+[2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Dylan Hocking
 [2023.12](https://www.johnmackintosh.net/blog/2023-12-22-non-equi-joins/) | non-equi joins in data.table | John MacKintosh
 [2023.11](https://onlinelibrary.wiley.com/doi/full/10.1111/test.12361) | Some pedagogical elements of computer programming for data science: A comparison of three approaches to teaching the R language | [David Shilane](https://onlinelibrary.wiley.com/authored-by/Shilane/David), [Nicole Di Crecchio](https://onlinelibrary.wiley.com/authored-by/Di+Crecchio/Nicole), [Nicole L. Lorenzetti](https://onlinelibrary.wiley.com/authored-by/Lorenzetti/Nicole+L.)
 [2023.11](https://tdhock.github.io/blog/2023/dt-cran-diffs/)| data.table CRAN diffs: Verifying consistency between CRAN and github | Toby Dylan Hocking
