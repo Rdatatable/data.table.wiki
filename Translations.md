@@ -1,3 +1,21 @@
+## Role Definition
+
+Translating vignettes, messages, etc., from English to another language makes one a 'Translator'.
+ 
+Translators are encouraged to offer feedback on the quality and user-friendliness of English-language messages as well. 
+They don't necessarily have to understand any `data.table` internals, though of course familiarity with the package will help lead to higher-quality translations.
+
+The Translation Manager should be more familiar with `data.table` internals, and will need to understand the basics of `gettext()` and its interface through R, including possibly through the `potools` package.
+
+## Communication between devs and translation teams
+
+Best way to communicate with data.table devs is by creating an issue, https://github.com/Rdatatable/data.table/issues/new
+
+There are several teams that can be mentioned in issues:
+
+* Collective: https://github.com/orgs/Rdatatable/teams/translators (all translators; mention with `@Rdatatable/translators`)
+* Language-specific: https://github.com/orgs/Rdatatable/teams/translators/teams (mention with `@Rdatatable/<Language>`, for e.g. `@Rdatatable/French`)
+
 ## Software Tools
 
 Translating the `data.table` messages from zero can be easier if `data.table.pot` and `R-data.table.pot` are split in multiple, smaller files. For that, place `split.R` and `combine.R` in an empty directory created "besides" the data.table source code (so that, setting the working directory as that new one, `../data.table` points to the source code), set `MY_LOCALE` to something like `"zh_CN"` or `"es"`, and make sure you have installed the `{potools}` package and the `gettext` utilities. Run `split.R` to create the split PO files, and then translate all of them. After that, and making sure the POT files in `../data.table/po/` are current, run `combine.R` to create the two combined PO files, which you can then move to `../data.table/po/`. Check the beginning of the PO files (the part before the first translated message) with a text editor and make any necessary adjustments. **Disclaimer**: the scripts were tested on Linux only, and depend on a hardcoded list of source files with no messages. They were created for the Brazilian Portuguese translation and later made more general, but were attached to the wiki before being tested by other translation teams.
@@ -9,18 +27,6 @@ TODO add details about what software tools were used by the various translation 
 TODO is it possible to join forces with base R's weblate? https://contributor.r-project.org/translations/ https://github.com/Rdatatable/data.table/pull/6199#issuecomment-2259220924 
 
 Please check https://contributor.r-project.org/translations/Conventions_for_Languages/#languages-and-contributions to see if your language already has translation guidelines in base R.
-
-## Teams
-
-* Collective: https://github.com/orgs/Rdatatable/teams/translators (all translators; mention with `@Rdatatable/translators`)
-* Language-specific: https://github.com/orgs/Rdatatable/teams/translators/teams (mention with `@Rdatatable/<Language>`, for e.g. `@Rdatatable/French`)
-
-Translating vignettes, messages, etc., from English to another language makes one a 'Translator'.
- 
-Translators are encouraged to offer feedback on the quality and user-friendliness of English-language messages as well. 
-They don't necessarily have to understand any `data.table` internals, though of course familiarity with the package will help lead to higher-quality translations.
-
-The Translation Manager should be more familiar with `data.table` internals, and will need to understand the basics of `gettext()` and its interface through R, including possibly through the `potools` package.
 
 ## Addend
 
