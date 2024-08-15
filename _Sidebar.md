@@ -4,7 +4,7 @@
 **[[Articles]]**<br>
 **[[Installation]]**<br>
 **[[Support]]**<br>
-**[[Release management and revdep checks]]**<br>
+**[[Revdep checks]]**<br>
 **[?data.table](http://www.rdocumentation.org/packages/data.table/functions/data.table) [?fread](http://www.rdocumentation.org/packages/data.table/functions/fread) [?fwrite](http://www.rdocumentation.org/packages/data.table/functions/fwrite)**<br>
 **[[fread for small data|Convenience features of fread]]**<br>
 **[[Do's and Don'ts]]**<br>
