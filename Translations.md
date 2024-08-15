@@ -6,7 +6,7 @@ The `{potools}` website lists [applications for translating PO files](https://mi
 
 TODO add details about what software tools were used by the various translation teams, to make it easier to generate the translated files.
 
-TODO is it possible to join forces with base R's weblate? https://contributor.r-project.org/translations/
+TODO is it possible to join forces with base R's weblate? https://contributor.r-project.org/translations/ https://github.com/Rdatatable/data.table/pull/6199#issuecomment-2259220924 
 
 Please check https://contributor.r-project.org/translations/Conventions_for_Languages/#languages-and-contributions to see if your language already has translation guidelines in base R.
 
