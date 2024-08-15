@@ -1,0 +1,1 @@
+Moved to [Revdep checks](https://github.com/Rdatatable/data.table/wiki/Revdep-checks)
