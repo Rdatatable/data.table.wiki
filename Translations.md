@@ -2,7 +2,7 @@
 
 There are two roles which are related to translations:
 
-* [Translation Manager](https://github.com/orgs/Rdatatable/teams/translators/members): should be familiar with `data.table` internals, and will need to understand the basics of `gettext()` and its interface through R, including possibly through the `potools` package.
+* [Translation Manager](https://github.com/orgs/Rdatatable/teams/translators/members): responsible for reviewing translation-related PRs, including creating CI for checking, as in [PR#6358](https://github.com/Rdatatable/data.table/pull/6358). should be familiar with `data.table` internals, and will need to understand the basics of `gettext()` and its interface through R, including possibly through the `potools` package.
 * [Translator](https://github.com/orgs/Rdatatable/teams/translators/teams): a project member involved with translating vignettes, messages, etc., from English to another language. Translators are encouraged to offer feedback on the quality and user-friendliness of English-language messages. They don't necessarily have to understand any `data.table` internals, though of course familiarity with the package will help lead to higher-quality translations.
 
 
