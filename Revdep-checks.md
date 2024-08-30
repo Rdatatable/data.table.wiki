@@ -66,4 +66,4 @@ A common trend in the examples above is that we create PRs for revdeps, and give
 ## When is a breaking change not warranted?
 
 * increasing consistency, which results in a breaking change, without at least one release that has a warning, https://github.com/Rdatatable/data.table/issues/6071#issuecomment-2258784483
-* bringing code up to date with docs, which results in a breaking change, without at leasst one release that has a warning, https://github.com/Rdatatable/data.table/issues/6032
+* bringing code up to date with docs, which results in a breaking change, without at least one release that has a warning, https://github.com/Rdatatable/data.table/issues/6032
