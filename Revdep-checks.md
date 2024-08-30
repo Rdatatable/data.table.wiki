@@ -54,11 +54,16 @@ Also see below for an example of how it looks when a significant difference in t
 
 # When is a breaking change warranted?
 
+Here are some historical examples of breaking changes that have been allowed:
+
 * editing exports in a way that affect blanket importers, with plenty of time to fix, https://github.com/Rdatatable/data.table/issues/6000#issuecomment-2040178462 
 * names(.SD) with downstream PR filed https://github.com/Rdatatable/data.table/issues/6033#issuecomment-2257477441
 * change to index-related attributes, with downstream PR filed https://github.com/Rdatatable/data.table/issues/6349
+* adding an argument which broke a revdep using partial matching, with downstream PR filed https://github.com/Rdatatable/data.table/issues/6098
 
-not warranted 
+A common trend in the examples above is that we create PRs for revdeps, and give plenty of time to revdeps to merge/fix, before we submit new `data.table` to CRAN.
+
+## When is a breaking change not warranted?
 
 * increasing consistency, which results in a breaking change, without at least one release that has a warning, https://github.com/Rdatatable/data.table/issues/6071#issuecomment-2258784483
 * bringing code up to date with docs, which results in a breaking change, without at leasst one release that has a warning, https://github.com/Rdatatable/data.table/issues/6032
