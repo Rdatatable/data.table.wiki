@@ -56,6 +56,7 @@ Also see below for an example of how it looks when a significant difference in t
 
 * editing exports in a way that affect blanket importers, with plenty of time to fix, https://github.com/Rdatatable/data.table/issues/6000#issuecomment-2040178462 
 * names(.SD) with downstream PR filed https://github.com/Rdatatable/data.table/issues/6033#issuecomment-2257477441
+* change to index-related attributes, with downstream PR filed https://github.com/Rdatatable/data.table/issues/6349
 
 not warranted 
 
