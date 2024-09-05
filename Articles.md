@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2024.09](https://anirban166.github.io/data%20table/Mutation%20Testing/) | Mutation testing for `data.table` | Anirban Chetia
 [2024.08](https://tdhock.github.io/blog/2024/collapse-reshape/) | Collapse reshape benchmark | Toby Dylqn Hocking
 [2024.07](https://tdhock.github.io/blog/2024/atime-showProgress/) | Benchmarking a change in data.table | Toby Dylan Hocking
 [2024.06](https://joshhwuu.github.io/) | data.table for the Google Summer of Code 2024 (Joshua Wu) | Joshua Wu
