@@ -222,6 +222,11 @@ CPPFLAGS=-I$(HOMEBREW_LOC)/opt/gettext/include -I$(LLVM_LOC)/include -I/Library/
 If you also intend to use the `fst` package, please refer to [this issue](https://github.com/fstpackage/fst/issues/263#issuecomment-996324626).
 
 **Variant for Macports users**
+With OpenMP enabled as above, simply install r-data.table with OpenMP option.  On Intel mac with OS 14.6.1, this works without any Makevars setting.
+```bash
+sudo port install r-data.table +openmp
+``` 
+
 ```bash
 CC=/opt/local/bin/clang -fopenmp
 CXX=/opt/local/bin/clang++ -fopenmp
