@@ -10,8 +10,8 @@ A performance test template is
 ```r
   # Comments with links to related issues/PRs (delete this line)
   # Issue with FUN short description https://github.com/Rdatatable/data.table/issues/4498
-  # Caused by: TODO add PR link or delete this line if cause unknown
-  # Fixed in: https://github.com/Rdatatable/data.table/pull/4501
+  # Caused by TODO add PR link or delete this line if cause unknown
+  # test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.
   "Short test name" = atime::atime_test(
     # arguments (N, setup, expr, pkg.edit.fun) to pass to atime_versions (delete this line)
     N = 10^seq(5, 7),
@@ -37,6 +37,8 @@ Error in revparse_single(object, branch): Error in 'git2r_revparse_single': Requ
 ```
 
 Also you should use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` because atime tests different versions by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide a special pkg.edit.fun because of the particularities of data.table, https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
+
+Also if there is some issue/PR comment with benchmark code that was used to derive the atime test, please include a link, as above `test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.`
 
 # Documentation of historical commits 
 For each historical commit, make sure the corresponding comment has links to github web pages where we can see where this SHA1 came from. There are two such types of links
