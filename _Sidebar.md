@@ -11,6 +11,7 @@
 **[[Performance Testing]]**<br>
 **[[Triage Management]]**<br>
 **[[Translations]]**<br>
+**[[Hindi Translations Planning]]**<br>
 ![](/Rdatatable/data.table/wiki/icons/twitter-bird-16x16.png)&nbsp;[**#rdatatable**](https://twitter.com/hashtag/rdatatable)<br>
 ![](/Rdatatable/data.table/wiki/icons/so-icon.png)[![](/Rdatatable/data.table/wiki/icons/so-tag.png)](http://stackoverflow.com/questions/tagged/data.table)
 
