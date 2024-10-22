@@ -4,7 +4,7 @@
 
 ## Past talks
 
-*2024.10.15*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, "Women in Statistics and Data Science conference 2024" Presentation by [Speed Talk](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/Performance%20Testing%20and%20Comparative%20Benchmarking%20for%20Creating%20a%20Self-Sustaining%20Ecosystem%20for%20data.table(WSDS)_new.pptx) and [Poster Presentation](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/WSDS_POSTER_Presentation.pdf)
+*2024.10.15*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, "Women in Statistics and Data Science conference 2024" Presentation [Speed Talk](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/Performance%20Testing%20and%20Comparative%20Benchmarking%20for%20Creating%20a%20Self-Sustaining%20Ecosystem%20for%20data.table(WSDS)_new.pptx) and [Poster Presentation](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/WSDS_POSTER_Presentation.pdf)
 
 *2024.08.06*: "Creating a self-sustaining ecosystem for data.table" by [Ani](https://github.com/Anirban166), JSM 2024 (Portland, Oregon), [Slides](https://drive.google.com/file/d/15ZybelwXizjk4mofKdOZ2XNs4xBO9UEE/view?usp=drive_link)
 
