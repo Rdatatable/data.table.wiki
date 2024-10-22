@@ -10,7 +10,7 @@
 
 *2024.08.06*: Tyson S. Barrett, "Efficient Tools for Your Tidy Workflow: A case for incorporating data.table", JSM 2024 in Portland, OR [slides](https://tysonbarrett.com/assets/JSM_2024/Barrett_JSM2024.pdf)
 
-*2024.07.11*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, useR! 2024 online presentation [video](https://www.youtube.com/watch?v=AuuGzUSSjpI), useR! 2024 presentation in Salzburg, Austria [slides](https://github.com/DorisAmoakohene/Slides-and-Blogs/blob/main/useR2024_Doris%20Amoakohene_Benchmarking%20Performnace%20for%20DT.pdf)
+*2024.07.11*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, useR! 2024 online presentation [video](https://www.youtube.com/watch?v=AuuGzUSSjpI), useR! 2024 presentation in Salzburg, Austria [slides](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/useR2024_Doris%20Amoakohene_Benchmarking%20Performnace%20for%20Data.table.pptx)
 
 *2024.07.09*: Tyson S. Barrett, "The Past, Present, and Future of data.table", useR! 2024 presentation in Salzburg, Austria [slides](https://tysonstanley.github.io/assets/useR_2024/Barrett_userR_2024.pdf)
 
