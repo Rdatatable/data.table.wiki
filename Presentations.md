@@ -4,11 +4,13 @@
 
 ## Past talks
 
+*2024.10.15*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, "Women in Statistics and Data Science conference 2024" Presentation by [Speed Talk](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/Performance%20Testing%20and%20Comparative%20Benchmarking%20for%20Creating%20a%20Self-Sustaining%20Ecosystem%20for%20data.table(WSDS)_new.pptx) and [Poster Presentation](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/WSDS_POSTER_Presentation.pdf)
+
 *2024.08.06*: "Creating a self-sustaining ecosystem for data.table" by [Ani](https://github.com/Anirban166), JSM 2024 (Portland, Oregon), [Slides](https://drive.google.com/file/d/15ZybelwXizjk4mofKdOZ2XNs4xBO9UEE/view?usp=drive_link)
 
 *2024.08.06*: Tyson S. Barrett, "Efficient Tools for Your Tidy Workflow: A case for incorporating data.table", JSM 2024 in Portland, OR [slides](https://tysonbarrett.com/assets/JSM_2024/Barrett_JSM2024.pdf)
 
-*2024.07.11*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, useR! 2024 online presentation [video](https://www.perplexity.ai/search/despite-the-availability-of-to-sFcpiRKzR_C_fZyWPe88sg), useR! 2024 presentation in Salzburg, Austria [slides](https://github.com/DorisAmoakohene/Slides-and-Blogs/blob/main/useR2024_Doris%20Amoakohene_Benchmarking%20Performnace%20for%20DT.pdf)
+*2024.07.11*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, useR! 2024 online presentation [video](https://www.youtube.com/watch?v=AuuGzUSSjpI), useR! 2024 presentation in Salzburg, Austria [slides](https://github.com/DorisAmoakohene/Slides-and-Blogs/blob/main/useR2024_Doris%20Amoakohene_Benchmarking%20Performnace%20for%20DT.pdf)
 
 *2024.07.09*: Tyson S. Barrett, "The Past, Present, and Future of data.table", useR! 2024 presentation in Salzburg, Austria [slides](https://tysonstanley.github.io/assets/useR_2024/Barrett_userR_2024.pdf)
 
