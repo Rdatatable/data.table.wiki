@@ -7,9 +7,10 @@ Link | Title | Author
 [2024.11](https://stata2r.github.io/data_table/) | Data wrangling with data.table | Stata2R: [Kyle Butts](https://github.com/kylebutts), [Nick Huntington-Klein](https://github.com/NickCH-K), and [Grant McDermott](https://github.com/grantmcdermott)
 [2024.11](https://dataframes.juliadata.org/stable/man/comparisons/#Comparison-with-the-R-package-data.table) | Julia `DataFrames.jl` comparison with `data.table` | authors of `DataFrames.jl` docs
 [2024.11](https://anirban166.github.io/data%20table/data.table.threads/) | data.table.threads | Anirban Chetia
+[2024.10](https://rdatatable-community.github.io/The-Raft/posts/2024-10-17-duckdb_polars_reshape-toby_hocking/) | Comparing `data.table` reshape to `duckdb` and `polars` | Toby Dylan Hocking
 [2024.10](https://roald-arboel.com/blog/posts/2024/10/03/Benchmark-rolling/) | Benchmarking rolling window functions in R | Mikkel Roald-Arbøl
 [2024.09](https://anirban166.github.io/data%20table/Mutation%20Testing/) | Mutation testing for `data.table` | Anirban Chetia
-[2024.08](https://tdhock.github.io/blog/2024/collapse-reshape/) | Collapse reshape benchmark | Toby Dylqn Hocking
+[2024.08](https://tdhock.github.io/blog/2024/collapse-reshape/) | Collapse reshape benchmark | Toby Dylan Hocking
 [2024.07](https://tdhock.github.io/blog/2024/atime-showProgress/) | Benchmarking a change in data.table | Toby Dylan Hocking
 [2024.06](https://joshhwuu.github.io/) | data.table for the Google Summer of Code 2024 (Joshua Wu) | Joshua Wu
 [2024.02](https://rdatatable-community.github.io/The-Raft/posts/2024-02-18-dt_particularities-toby_hocking/) | Column assignment and reference semantics in `data.table` | Toby Dylan Hocking
