@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2024.11](https://dataframes.juliadata.org/stable/man/comparisons/#Comparison-with-the-R-package-data.table) | Julia `DataFrames.jl` comparison with `data.table` | authors of `DataFrames.jl` docs
 [2024.11](https://anirban166.github.io/data%20table/data.table.threads/) | data.table.threads | Anirban Chetia
 [2024.10](https://roald-arboel.com/blog/posts/2024/10/03/Benchmark-rolling/) | Benchmarking rolling window functions in R | Mikkel Roald-Arbøl
 [2024.09](https://anirban166.github.io/data%20table/Mutation%20Testing/) | Mutation testing for `data.table` | Anirban Chetia
