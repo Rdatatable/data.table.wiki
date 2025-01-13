@@ -72,6 +72,9 @@ We want to be able to see if future changes undo the historical fix. most of the
 A great example is the setDT performance test, which currently shows the result below. Without the "Slow" reference we may wonder if CRAN is faster or slower than the historical bad performance we had seen in the past. But with that reference it is clear that CRAN performance is the same as the historical bad performance that we are trying to fix. 
 ![image](https://github.com/user-attachments/assets/b1901a0b-7af9-468c-8d9d-9230be09edb4)
 
+# Can not be run from forks
+
+Any pull request sent from a fork can not be perfomance tested, because the Github action requires permission to create artifacts in the `rdatatable/data.table` repo. So it is normal that the action fails for pull requests from forks.
 
 # Running locally
   
