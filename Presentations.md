@@ -1,8 +1,16 @@
 ## Future talks
 
+[data.table tutorial at Recontres R, Mons, Belgium, 19 May 2025](https://rr2025.sciencesconf.org/resource/page/id/4)
+
 ---
 
 ## Past talks
+
+*2025.5.8*: Toby Hocking, [Using and contributing to the data.table package for efficient big data analysis](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), for Zurich Applied Statistics seminar.
+
+*2025.2* Toby Hocking, Madrid R User Group, [Video](https://vimeo.com/1061999204).
+
+*2024.12* Toby Hocking, PyData Global, Dec 2024, [Video](https://www.youtube.com/watch?v=l_7FXnppu-g).
 
 *2024.10.15*: Doris Afriyie Amoakohene, Performance Testing and Comparative Benchmarking for data.table, "Women in Statistics and Data Science conference 2024" Presentation [Speed Talk](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/Performance%20Testing%20and%20Comparative%20Benchmarking%20for%20Creating%20a%20Self-Sustaining%20Ecosystem%20for%20data.table(WSDS)_new.pptx) and [Poster Presentation](https://github.com/DorisAmoakohene/Conference-Presentation-Slides/blob/main/WSDS_POSTER_Presentation.pdf)
 
