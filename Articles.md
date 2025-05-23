@@ -4,7 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
-[2024.11](https://arelbundock.com/dt_df_tb.html) | Syntax conversion: data.table vs. base vs. dplyr | [Vincent Arel-Bundock](https://github.com/vincentarelbundock)
+[2024.11](https://arelbundock.com/posts/dt_tb_df/index.html) | Syntax conversion: data.table vs. base vs. dplyr | [Vincent Arel-Bundock](https://github.com/vincentarelbundock)
 [2024.11](https://stata2r.github.io/data_table/) | Data wrangling with data.table | Stata2R: [Kyle Butts](https://github.com/kylebutts), [Nick Huntington-Klein](https://github.com/NickCH-K), and [Grant McDermott](https://github.com/grantmcdermott)
 [2024.11](https://dataframes.juliadata.org/stable/man/comparisons/#Comparison-with-the-R-package-data.table) | Julia `DataFrames.jl` comparison with `data.table` | authors of `DataFrames.jl` docs
 [2024.11](https://anirban166.github.io/data%20table/data.table.threads/) | data.table.threads | Anirban Chetia
