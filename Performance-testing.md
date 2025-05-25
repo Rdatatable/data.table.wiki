@@ -6,6 +6,8 @@ We use atime on GitHub actions for performance testing.
 * the action is defined in https://github.com/Rdatatable/data.table/blob/master/.github/workflows/performance-tests.yml 
 - the test cases are in https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R 
 
+When you add a feature PR, you can either add a performance test in the same PR (in which we should see the performance improvement), or in a follow-up PR (easier to review two smaller PRs than one big PR).
+
 A performance test template is 
 ```r
   # Comments with links to related issues/PRs (delete this line)
