@@ -14,7 +14,7 @@ A performance test template is
   # test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.
   "Short test name" = atime::atime_test(
     # arguments (N, setup, expr, pkg.edit.fun) to pass to atime_versions (delete this line)
-    N = 10^seq(5, 7),
+    N = 10^seq(1, 7, by=0.2),
     setup = {
         L = as.data.table(as.character(rnorm(N, 1L, 0.5)))
         setkey(L, V1)
