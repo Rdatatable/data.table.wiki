@@ -1,12 +1,12 @@
 ## Future talks
 
-[data.table tutorial at Recontres R, Mons, Belgium, 19 May 2025](https://rr2025.sciencesconf.org/resource/page/id/4)
 
 ---
 
 ## Past talks
 
-*2025.5.19*: Toby Hocking, French [slides](https://docs.google.com/presentation/d/1ebLJxY57OdFm7v_G6feoVFypwBe1PiG6Mf7v7UL6WCw), `data.table` pour la traitement efficace des grands jeux de données.
+*2025.5.19*: Toby Hocking, French [slides](https://docs.google.com/presentation/d/1ebLJxY57OdFm7v_G6feoVFypwBe1PiG6Mf7v7UL6WCw) for [data.table tutorial at Recontres R, Mons, Belgium](https://rr2025.sciencesconf.org/resource/page/id/4), `data.table` pour la traitement efficace des grands jeux de données. 
+
 
 *2025.5.8*: Toby Hocking, [Using and contributing to the data.table package for efficient big data analysis](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), for Zurich Applied Statistics seminar.
 
