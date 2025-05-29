@@ -5,14 +5,14 @@
 
 ## Past talks
 
-*2025.5.19*: Toby Hocking, French [slides](https://docs.google.com/presentation/d/1ebLJxY57OdFm7v_G6feoVFypwBe1PiG6Mf7v7UL6WCw) for [data.table tutorial at Recontres R, Mons, Belgium](https://rr2025.sciencesconf.org/resource/page/id/4), `data.table` pour la traitement efficace des grands jeux de données. 
+*2025.05.19*: Toby Hocking, French [slides](https://docs.google.com/presentation/d/1ebLJxY57OdFm7v_G6feoVFypwBe1PiG6Mf7v7UL6WCw) for [data.table tutorial at Recontres R, Mons, Belgium](https://rr2025.sciencesconf.org/resource/page/id/4), `data.table` pour la traitement efficace des grands jeux de données. 
 
 
-*2025.5.8*: Toby Hocking, [Using and contributing to the data.table package for efficient big data analysis](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), for Zurich Applied Statistics seminar.
+*2025.05.8*: Toby Hocking, [Using and contributing to the data.table package for efficient big data analysis](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), for Zurich Applied Statistics seminar.
 
-*2025.3* Toby Hocking, Short talk about `data.table` for Julie Josse lab in Montpellier, [slides](https://docs.google.com/presentation/d/1ss6kTGgMklN377i_QsTAktiLdiLKFIfFb9gQdFFCE_o)
+*2025.03* Toby Hocking, Short talk about `data.table` for Julie Josse lab in Montpellier, [slides](https://docs.google.com/presentation/d/1ss6kTGgMklN377i_QsTAktiLdiLKFIfFb9gQdFFCE_o)
 
-*2025.2* Toby Hocking, Madrid R User Group, [Video](https://vimeo.com/1061999204).
+*2025.02* Toby Hocking, Madrid R User Group, [Video](https://vimeo.com/1061999204).
 
 *2024.12* Toby Hocking, PyData Global, Dec 2024, [Video](https://www.youtube.com/watch?v=l_7FXnppu-g).
 
