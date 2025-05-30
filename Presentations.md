@@ -7,8 +7,9 @@
 
 *2025.05.19*: Toby Hocking, French [slides](https://docs.google.com/presentation/d/1ebLJxY57OdFm7v_G6feoVFypwBe1PiG6Mf7v7UL6WCw) for [data.table tutorial at Recontres R, Mons, Belgium](https://rr2025.sciencesconf.org/resource/page/id/4), `data.table` pour la traitement efficace des grands jeux de données. 
 
+*2025.05.15*: Toby Hocking, Using and contributing to the data.table package for efficient big data analysis, for Bernd Bischl's lab meeting at LMU in Munich, [slides](https://docs.google.com/presentation/d/1mHTFR6Eg7OdKi6yJcAvMk5_B8hjtMmsczs8Ewxt2xT8).
 
-*2025.05.08*: Toby Hocking, [Using and contributing to the data.table package for efficient big data analysis](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), for Zurich Applied Statistics seminar.
+*2025.05.08*: Toby Hocking, Using and contributing to the data.table package for efficient big data analysis, for Zurich Applied Statistics seminar, [announcement](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), [slides](https://docs.google.com/presentation/d/1mHTFR6Eg7OdKi6yJcAvMk5_B8hjtMmsczs8Ewxt2xT8).
 
 *2025.03* Toby Hocking, Short talk about `data.table` for Julie Josse lab in Montpellier, [slides](https://docs.google.com/presentation/d/1ss6kTGgMklN377i_QsTAktiLdiLKFIfFb9gQdFFCE_o)
 
