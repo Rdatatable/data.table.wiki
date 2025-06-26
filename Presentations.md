@@ -1,5 +1,6 @@
 ## Future talks
 
+*2025.06.27*: Toby Hocking, Time and memory efficient R programming, French [slides](https://docs.google.com/presentation/d/1Jau3OIkvq3KF6w163dwRu2l6urC2NxfdnntC1BPa9F4) for R Ladies Paris online meetup.
 
 ---
 
