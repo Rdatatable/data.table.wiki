@@ -6,6 +6,8 @@
 
 ## Past talks
 
+*2025.06.24*: What makes R strong - Atelier Global Actuarial Conference, Zurich, Switzerland - by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2025-06-24_Zurich_What-makes-R-strong/2025-06-24_Zurich_What-makes-R-strong.html).
+
 *2025.05.19*: Toby Hocking, French [slides](https://docs.google.com/presentation/d/1ebLJxY57OdFm7v_G6feoVFypwBe1PiG6Mf7v7UL6WCw) for [data.table tutorial at Recontres R, Mons, Belgium](https://rr2025.sciencesconf.org/resource/page/id/4), `data.table` pour la traitement efficace des grands jeux de données. 
 
 *2025.05.15*: Toby Hocking, Using and contributing to the data.table package for efficient big data analysis, for Bernd Bischl's lab meeting at LMU in Munich, [slides](https://docs.google.com/presentation/d/1mHTFR6Eg7OdKi6yJcAvMk5_B8hjtMmsczs8Ewxt2xT8).
