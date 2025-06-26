@@ -14,11 +14,11 @@
 
 *2025.05.08*: Toby Hocking, Using and contributing to the data.table package for efficient big data analysis, for Zurich Applied Statistics seminar, [announcement](https://math.ethz.ch/sfs/news-and-events/seminar-applied-statistics.html?s=fs25#e_21823), [slides](https://docs.google.com/presentation/d/1mHTFR6Eg7OdKi6yJcAvMk5_B8hjtMmsczs8Ewxt2xT8).
 
-*2025.03* Toby Hocking, Short talk about `data.table` for Julie Josse lab in Montpellier, [slides](https://docs.google.com/presentation/d/1ss6kTGgMklN377i_QsTAktiLdiLKFIfFb9gQdFFCE_o)
+*2025.03*: Toby Hocking, Short talk about `data.table` for Julie Josse lab in Montpellier, [slides](https://docs.google.com/presentation/d/1ss6kTGgMklN377i_QsTAktiLdiLKFIfFb9gQdFFCE_o)
 
-*2025.02* Toby Hocking, Madrid R User Group, [Video](https://vimeo.com/1061999204).
+*2025.02*: Toby Hocking, Madrid R User Group, [Video](https://vimeo.com/1061999204).
 
-*2024.12* Toby Hocking, PyData Global, Dec 2024, [Video](https://www.youtube.com/watch?v=l_7FXnppu-g).
+*2024.12*: Toby Hocking, PyData Global, Dec 2024, [Video](https://www.youtube.com/watch?v=l_7FXnppu-g).
 
 *2024.11.07*: R package dependencies in production - III Congress & XIV R User Conference, Sevilla, Spain - by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2024-11-07_Sevilla_R-package-dependencies-in-production/R-package-dependencies-in-production.html).
 
