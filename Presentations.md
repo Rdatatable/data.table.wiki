@@ -1,10 +1,11 @@
 ## Future talks
 
-*2025.06.27*: Toby Hocking, Time and memory efficient R programming, French [slides](https://docs.google.com/presentation/d/1Jau3OIkvq3KF6w163dwRu2l6urC2NxfdnntC1BPa9F4) for R Ladies Paris online meetup.
 
 ---
 
 ## Past talks
+
+*2025.06.27*: Toby Hocking, Time and memory efficient R programming, French [slides](https://docs.google.com/presentation/d/1Jau3OIkvq3KF6w163dwRu2l6urC2NxfdnntC1BPa9F4) for R Ladies Paris online meetup, [video](https://www.youtube.com/watch?v=OSCf0MxwQbc).
 
 *2025.06.24*: What makes R strong - Atelier Global Actuarial Conference, Zurich, Switzerland - by [Jan Gorecki](https://github.com/jangorecki), [slides](https://jangorecki.gitlab.io/r-talks/2025-06-24_Zurich_What-makes-R-strong/2025-06-24_Zurich_What-makes-R-strong.html).
 
