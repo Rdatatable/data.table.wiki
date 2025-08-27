@@ -127,6 +127,90 @@ The discussions/code above make use of the [atime](https://github.com/tdhock/ati
 - Michael says that it is important to run perf tests on several platforms - [link](https://github.com/Rdatatable/data.table/pull/5549#discussion_r1041855236) and on GitHub CI as of 2024 we are actually only using Linux.
 - The [doc](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources) says that win/mac/linux images are provided by GitHub Actions.
 
+## error for `atime_versions`
+
+If you see an error like below,
+```
+* installing *source* package 'data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1' ...
+** this is package 'data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1' version '1.17.99'
+** using staged installation
+
+   **********************************************
+   WARNING: this package has a configure script
+         It probably needs manual configuration
+   **********************************************
+
+
+** libs
+using C compiler: 'gcc.exe (GCC) 14.2.0'
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c assign.c -o assign.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c between.c -o between.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c bmerge.c -o bmerge.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c chmatch.c -o chmatch.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c cj.c -o cj.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c coalesce.c -o coalesce.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c dogroups.c -o dogroups.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fastmean.c -o fastmean.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fcast.c -o fcast.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fifelse.c -o fifelse.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fmelt.c -o fmelt.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c forder.c -o forder.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c frank.c -o frank.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fread.c -o fread.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c freadR.c -o freadR.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c froll.c -o froll.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c frollR.c -o frollR.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c frolladaptive.c -o frolladaptive.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fsort.c -o fsort.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fwrite.c -o fwrite.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c fwriteR.c -o fwriteR.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c gsumm.c -o gsumm.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c idatetime.c -o idatetime.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c ijoin.c -o ijoin.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c init.c -o init.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c inrange.c -o inrange.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c mergelist.c -o mergelist.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c nafill.c -o nafill.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c negate.c -o negate.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c nqrecreateindices.c -o nqrecreateindices.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c openmp-utils.c -o openmp-utils.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c programming.c -o programming.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c quickselect.c -o quickselect.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c rbindlist.c -o rbindlist.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c reorder.c -o reorder.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c shift.c -o shift.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c snprintf.c -o snprintf.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c subset.c -o subset.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c transpose.c -o transpose.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c types.c -o types.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c uniqlist.c -o uniqlist.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c utils.c -o utils.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c vecseq.c -o vecseq.o
+gcc  -I"c:/PROGRA~1/R/R-45~1.1/include" -DNDEBUG     -I"C:/rtools45/x86_64-w64-mingw32.static.posix/include"   -fopenmp   -O2 -Wall -std=gnu2x  -mfpmath=sse -msse2 -mstackrealign   -c wrappers.c -o wrappers.o
+gcc -shared -s -static-libgcc -o data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1.dll tmp.def assign.o between.o bmerge.o chmatch.o cj.o coalesce.o dogroups.o fastmean.o fcast.o fifelse.o fmelt.o forder.o frank.o fread.o freadR.o froll.o frollR.o frolladaptive.o fsort.o fwrite.o fwriteR.o gsumm.o idatetime.o ijoin.o init.o inrange.o mergelist.o nafill.o negate.o nqrecreateindices.o openmp-utils.o programming.o quickselect.o rbindlist.o reorder.o shift.o snprintf.o subset.o transpose.o types.o uniqlist.o utils.o vecseq.o wrappers.o -fopenmp -lz -LC:/rtools45/x86_64-w64-mingw32.static.posix/lib/x64 -LC:/rtools45/x86_64-w64-mingw32.static.posix/lib -Lc:/PROGRA~1/R/R-45~1.1/bin/x64 -lR
+mv data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1.dll data_table.dll
+installing to C:/Users/hoct2726/AppData/Local/R/win-library/4.5/00LOCK-data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1/00new/data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1/libs/x64
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Error: package or namespace load failed for 'data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1' in library.dynam(lib, package, package.lib):
+ DLL 'data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1' not found: maybe not installed for this architecture?
+Error: loading failed
+Execution halted
+ERROR: loading failed
+* removing 'C:/Users/hoct2726/AppData/Local/R/win-library/4.5/data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1'
+Error in atime_versions_install(Package, normalizePath(pkg.path), new.Package.vec,  : 
+  "c:/PROGRA~1/R/R-45~1.1/bin/R" CMD INSTALL -l "C:/Users/hoct2726/AppData/Local/R/win-library/4.5" "C:\Users\hoct2726\AppData\Local\Temp\Rtmpghpffd\file3dfc43fd3793/data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1" returned error status code 1
+Timing stopped at: 0.45 1.5 52.41
+```
+it means that R is looking for a DLL for the modified `data.table` package, for a specific version, but it can't find it.
+The fix is to provide `pkg.edit.fun` which is defined here https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R
+
 # Related team
 
 A team, [Performance Testers](https://github.com/orgs/Rdatatable/teams/performance-testers) is assigned to one who is actively involved with the performance testing aspects of `data.table`. Responsibilities that fall under this specialized role can include, but are not restricted to:
