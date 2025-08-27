@@ -130,7 +130,26 @@ The discussions/code above make use of the [atime](https://github.com/tdhock/ati
 ## error for `atime_versions`
 
 If you see an error like below,
-```
+```r
+vlist <- atime::atime_versions(
+  "~/R/data.table",
+  setup={
+    set.seed(108)
+    setDTthreads(1)
+    x = data.table(
+      value = cumsum(rnorm(N, 0.1)),
+      end_window = 1:N + sample(50:500, N, TRUE),
+      row = 1:N
+    )[
+    , "end_window" := pmin(end_window, .N)
+    ][
+    , "len_window" := end_window-row+1L
+    ]
+  },
+  expr=data.table:::`[.data.table`(x, , data.table:::frollapply(value, len_window, max, adaptive=TRUE, align="left")),
+  PR7264="0bf97fce3f4d72a1c32118feb355e37766f134b1",
+  beforePR="a850eed4a469b1217ed920e703d876596a237188")
+
 * installing *source* package 'data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1' ...
 ** this is package 'data.table.0bf97fce3f4d72a1c32118feb355e37766f134b1' version '1.17.99'
 ** using staged installation
