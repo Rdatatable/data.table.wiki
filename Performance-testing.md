@@ -230,6 +230,72 @@ Timing stopped at: 0.45 1.5 52.41
 it means that R is looking for a DLL for the modified `data.table` package, for a specific version, but it can't find it.
 The fix is to provide `pkg.edit.fun` which is defined here https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R
 
+## Requested object could not be found
+
+When running `atime_versions` to prototype a new performance test, as in the code below:
+```r
+## Adapted from https://github.com/Rdatatable/data.table/issues/6662#issue-2737165196
+alist <- atime::atime_versions(
+  "~/R/data.table",
+  pkg.edit.fun = function(old.Package, new.Package, sha, new.pkg.path) {
+    pkg_find_replace <- function(glob, FIND, REPLACE) {
+      atime::glob_find_replace(file.path(new.pkg.path, glob), FIND, REPLACE)
+    }
+    Package_regex <- gsub(".", "_?", old.Package, fixed = TRUE)
+    Package_ <- gsub(".", "_", old.Package, fixed = TRUE)
+    new.Package_ <- paste0(Package_, "_", sha)
+    pkg_find_replace(
+      "DESCRIPTION",
+      paste0("Package:\\s+", old.Package),
+      paste("Package:", new.Package))
+    pkg_find_replace(
+      file.path("src", "Makevars.*in"),
+      Package_regex,
+      new.Package_)
+    pkg_find_replace(
+      file.path("R", "onLoad.R"),
+      Package_regex,
+      new.Package_)
+    pkg_find_replace(
+      file.path("R", "onLoad.R"),
+      sprintf('packageVersion\\("%s"\\)', old.Package),
+      sprintf('packageVersion\\("%s"\\)', new.Package))
+    pkg_find_replace(
+      file.path("src", "init.c"),
+      paste0("R_init_", Package_regex),
+      paste0("R_init_", gsub("[.]", "_", new.Package_)))
+    # allow compilation on new R versions where 'Calloc' is not defined
+    pkg_find_replace(
+      file.path("src", "*.c"),
+      "\\b(Calloc|Free|Realloc)\\b",
+      "R_\\1")
+    pkg_find_replace(
+      "NAMESPACE",
+      sprintf('useDynLib\\("?%s"?', Package_regex),
+      paste0('useDynLib(', new.Package_))
+  },  
+  Fast="ee44ef45814115003d1499284227af6f5e487ad3",# Last commit in the PR (https://github.com/Rdatatable/data.table/pull/6679/commits) that implemented the new feature.
+  Slow="4a2474b59637aad9e032b1eaee6e9bdcfc4df949",# Parent of the first commit (https://github.com/Rdatatable/data.table/commit/60828522cb1dbf696ce32a7323464d9d8870b9f6) in the PR (https://github.com/Rdatatable/data.table/pull/6679/commits) that implemented the new feature.
+  setup={
+    set.seed(1234)
+    DT <- data.table(x=runif(N),y=runif(N))
+  },
+  expr=data.table:::sort_by.data.table(DT, ~ x + y))
+```
+it is possible to get an error like below:
+```
+Error in value[[3L]](cond) : 
+  Error in revparse_single(object, branch): Error in 'git2r_revparse_single': Requested object could not be found
+
+ when trying to checkout ee44ef45814115003d1499284227af6f5e487ad3
+Timing stopped at: 0.48 1.15 4.38
+```
+This indicates that the commit can not be found in the git repo. In this case the commit is the Fast commit, in the PR which implemented the new feature.
+This happens because for most branches, `data.table` devs will click on the "Delete branch" button on the PR page, after merging the PR.
+The fix is to go to the PR page, and click the "Restore branch" button.
+If you don't know what branch it is, then you can go to the commit page, <https://github.com/Rdatatable/data.table/commit/ee44ef45814115003d1499284227af6f5e487ad3> in this example, and there should be a link to the corresponding PR, as shown below.
+<img width="857" height="347" alt="image" src="https://github.com/user-attachments/assets/c2456ce1-246e-4ec2-b2bc-5c2543fbe0c5" />
+
 # Related team
 
 A team, [Performance Testers](https://github.com/orgs/Rdatatable/teams/performance-testers) is assigned to one who is actively involved with the performance testing aspects of `data.table`. Responsibilities that fall under this specialized role can include, but are not restricted to:
