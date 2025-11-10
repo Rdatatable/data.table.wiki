@@ -135,6 +135,14 @@ or simply compile *data.table* directly from the command line with:
 PKG_CPPFLAGS='-Xclang -fopenmp' PKG_LIBS=-lomp R CMD INSTALL path/to/data.table_<VERSION>.tar.gz
 ```
 
+On an M2 Mac with Sequoia 15.6+: This combination of flags at the end of the Makevars appeared to fix a recent issue (issue seems to be based on a mismatch between Homebrew's version and R's built-in libomp).
+
+```bash
+CPPFLAGS += -I/opt/homebrew/opt/libomp/include -I/opt/homebrew/opt/gettext/include -Xclang -fopenmp
+LDFLAGS += -L/opt/homebrew/opt/gettext/lib
+PKG_LIBS += /opt/homebrew/opt/libomp/lib/libomp.dylib -Wl,-rpath,/opt/homebrew/opt/libomp/lib
+```
+
 #### Option 2: Use an OpenMP enabled compiler
 Choose one of the following OpenMP enabled compiler installs:
 
