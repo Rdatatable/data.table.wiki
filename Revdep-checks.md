@@ -23,7 +23,7 @@ For each version of R, each revdep is checked with data.table master and release
 
 ### Significant differences table
 
-If there are any differences found in the check results, then there will be a row in the "significant differences" table, example below:
+If there are any differences found in the check results (between data.table release and master), then there will be a row in the "significant differences" table, example below:
 
 ![dt-revdeps-sig-diffs-top](https://user-images.githubusercontent.com/932850/206806886-92d8a2e0-11b3-4d49-8fba-bc29cbba6999.png)
 ![dt-revdeps-sig-diffs-new](https://user-images.githubusercontent.com/932850/206806581-0f71d93b-5fbe-4ac9-bc78-daa914e2fc62.png)
