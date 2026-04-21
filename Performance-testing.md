@@ -21,11 +21,11 @@ A performance test template is
         L = as.data.table(as.character(rnorm(N, 1L, 0.5)))
         setkey(L, V1)
     },
+    Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
+    Fast = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461", # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue
     expr = {
         data.table:::`[.data.table`(L, , .SD)
-    },
-    Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
-    Fast = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461" # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
+    } # expr is the only required argument, so it should be last, so that other arguments may be easily commented.
 )
 ```
 Note above that each SHA1 git version is specified with an argument name which will appear in the output, and a comment so we can later understand where the SHA1 came from. 
