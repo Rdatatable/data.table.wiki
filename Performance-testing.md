@@ -15,14 +15,12 @@ A performance test template is
   # Caused by TODO add PR link or delete this line if cause unknown
   # test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.
   "Short test name" = atime::atime_test(
-    # arguments (N, setup, expr, pkg.edit.fun) to pass to atime_versions (delete this line)
-    N = 10^seq(1, 7, by=0.2),
     setup = {
         L = as.data.table(as.character(rnorm(N, 1L, 0.5)))
         setkey(L, V1)
     },
     Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
-    Fast = "353dc7a6b66563b61e44b2fa0d7b73a0f97ca461", # Last commit in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue
+    Fast = "680b5e8e6d3f16a09dfb2f86ac7b2ce5ce70c3f1", # Merge commit of the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue
     expr = {
         data.table:::`[.data.table`(L, , .SD)
     } # expr is the only required argument, so it should be last, so that other arguments may be easily commented.
@@ -32,23 +30,22 @@ Note above that each SHA1 git version is specified with an argument name which w
 * If there is a historical commit/PR known to have caused a regression, then use the argument names Before, Regression, Fixed. Before and Fixed should be fast and Regression should be slow.
 * If there is no known point in the past which was fast, then use the argument names Fast and Slow. Fast is a new version after the fix, and Slow is an old version before the fix. 
 * You can include additional historical references if relevant. For example in https://github.com/Rdatatable/data.table/pull/4501#issuecomment-2226725327 the parent of the first commit was in 2020 (Slower old), and the parent on master of the last commit was in 2024 (Slow new), and the fix was faster than both. So three historical references are relevant (Slower old, Slow new, Fast). But make sure to use the names Slow/Fast, or Before/Regression/Fixed, which are assigned special colors, whereas any other names are shown in grey.
-* Historical references must be in non-deleted branches. So please avoid deleting branches that may be relevant for performance tests. If you get an error like below, it means you need to find the relevant PR on github and click "Restore branch" button.
+* Historical references should be in master. If you get an error like below, it means a performance test is trying to install a deleted branch, and you should change the corresponding sha hash to a merge commit (in master).
 ```r
 Error in revparse_single(object, branch): Error in 'git2r_revparse_single': Requested object could not be found
  when trying to checkout 353dc7a6b66563b61e44b2fa0d7b73a0f97ca461
 ```
 
-Also you should use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` because atime tests different versions by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide a special pkg.edit.fun because of the particularities of data.table, https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
+**Use triple-colon prefix to test square brackets.** Also you should use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` because atime tests different versions by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide a special pkg.edit.fun because of the particularities of data.table, https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
 
-Also if there is some issue/PR comment with benchmark code that was used to derive the atime test, please include a link, as above `test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.`
+**Include link to original benchmark code.** If there is some issue/PR comment with benchmark code that was used to derive the atime test, please include a link, as above `test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.`
 
 # Documentation of historical commits 
 For each historical commit, make sure the corresponding comment has links to github web pages where we can see where this SHA1 came from. There are two such types of links
-* For "Last commit in the PR (PR_LINK) that fixes the issue" (the commit is in a related PR), just provide a link to the PR commits tab page, such as https://github.com/Rdatatable/data.table/pull/4501/commits
-  * Can also be "Parent of the commit which caused the regression in the PR (PR_LINK)"
-  * Or "Commit which caused the regression in the PR (PR_LINK)"
+* For "Merge commit of the PR (PR_LINK) that fixes the issue" (the commit is in a related PR), just provide a link to the PR conversation page, such as https://github.com/Rdatatable/data.table/pull/4501
+  * Avoid non-merge commits like "Parent of the commit in the PR which caused the regression" or "Commit in the PR which caused the regression"
   * Make sure we can see the commit ID when we go to PR_LINK
-* For "Parent of first commit (COMMIT_LINK) in the PR (PR_LINK) which VERBS the issue" (commit is not in a related PR), then COMMIT_LINK should be a link to the commit ID, such as https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098 
+* For "Parent of first commit (COMMIT_LINK) in the PR (PR_LINK) which VERBS the issue" (parent is on master, not in a related PR branch), then COMMIT_LINK should be a link to the commit ID, such as https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098
   * For example above we have `Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue`
   * Make sure to include a PR_LINK to its commits tab, such as https://github.com/Rdatatable/data.table/pull/4501/commits so we can see that the commit is in that PR. In this case, we see that 74636333d7da965a11dad04c322c752a409db098 is really the first commit in that PR.
   * VERBS should be fixes or causes
