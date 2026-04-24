@@ -21,9 +21,8 @@ A performance test template is
     },
     Slow = "cacdc92df71b777369a217b6c902c687cf35a70d", # Parent of the first commit (https://github.com/Rdatatable/data.table/commit/74636333d7da965a11dad04c322c752a409db098) in the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue 
     Fast = "680b5e8e6d3f16a09dfb2f86ac7b2ce5ce70c3f1", # Merge commit of the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue
-    expr = {
-        data.table:::`[.data.table`(L, , .SD)
-    } # expr is the only required argument, so it should be last, so that other arguments may be easily commented.
+    # expr is the only required argument, so it should be last, so that other arguments may be easily commented.
+    expr = data.table:::`[.data.table`(L, , .SD)
 )
 ```
 Note above that each SHA1 git version is specified with an argument name which will appear in the output, and a comment so we can later understand where the SHA1 came from. 
