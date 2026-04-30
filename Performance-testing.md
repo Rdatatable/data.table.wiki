@@ -115,8 +115,6 @@ plot(one.result)
 
 A team, [Performance Testers](https://github.com/orgs/Rdatatable/teams/performance-testers) is assigned to one who is actively involved with the performance testing aspects of `data.table`. Responsibilities that fall under this specialized role can include, but are not restricted to:
 
-- Evaluating the scalability of `data.table` functions to track how they perform as datasets grow asymptotically.
-- Running comparative performance benchmarks to portray the relative efficiency of operations, i.e., in contrast to other packages that achieve similar functionality as `data.table`.
-- Writing open-source material like blog posts to document such (with code to run the benchmarks provisioned therein), as they would tend to be a great resource for the community. Examples: [df-atime-figures](https://tdhock.github.io/blog/2023/dt-atime-figures/), [df-partial-match](https://tdhock.github.io/blog/2023/df-partial-match/)
-- Designing test scenarios to measure performance, such as handling large datasets, performing complex queries, having concurrent operations, etc.
-- Staying informed with the latest developments in R programming and performance testing methodologies to bring such updates to `data.table`.
+- Running comparative performance benchmarks, comparing with other packages with similar functionality as `data.table`, and writing open-source material like blog posts to document. Examples: [df-atime-figures](https://tdhock.github.io/blog/2023/dt-atime-figures/), [df-partial-match](https://tdhock.github.io/blog/2023/df-partial-match/)
+- Reviewing PRs related to performance and creating new performance test cases.
+- Training others about how to use atime and interpret the results.
