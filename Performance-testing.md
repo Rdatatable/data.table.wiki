@@ -113,7 +113,7 @@ plot(one.result)
 
 # Related team
 
-A team, [Performance Testers](https://github.com/orgs/Rdatatable/teams/performance-testers) is assigned to one who is actively involved with the performance testing aspects of `data.table`. Responsibilities that fall under this specialized role can include, but are not restricted to:
+A team, [Performance Testers](https://github.com/orgs/Rdatatable/teams/performance-testers) is assigned to one who is actively involved with the performance testing aspects of `data.table`. Responsibilities that fall under this specialized role include:
 
 - Running comparative performance benchmarks, comparing with other packages with similar functionality as `data.table`, and writing open-source material like blog posts to document. Examples: [df-atime-figures](https://tdhock.github.io/blog/2023/dt-atime-figures/), [df-partial-match](https://tdhock.github.io/blog/2023/df-partial-match/)
 - Reviewing PRs related to performance and creating new performance test cases.
