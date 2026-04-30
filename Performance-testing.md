@@ -35,7 +35,7 @@ Error in revparse_single(object, branch): Error in 'git2r_revparse_single': Requ
  when trying to checkout 353dc7a6b66563b61e44b2fa0d7b73a0f97ca461
 ```
 
-**Use triple-colon prefix to test square brackets.** Also you should use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` because atime tests different versions by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide a special pkg.edit.fun because of the particularities of data.table, https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
+**Use triple-colon prefix to test square brackets.** In the `expr=` argument, we need to use ``data.table:::`[.data.table`(x,i,j)`` instead of `x[i,j]` because atime tests different versions by substituting `data.table::` with `data.table.someSHAversion::` (a different package name is created and installed for each version, and to have that package work you need to provide a special pkg.edit.fun because of the particularities of data.table, https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R#L43)
 
 **Include link to original benchmark code.** If there is some issue/PR comment with benchmark code that was used to derive the atime test, please include a link, as above `test case adapted from https://github.com/Rdatatable/data.table/pull/4501#issue-625311918 which is the fix PR.`
 
