@@ -3,9 +3,9 @@ This page describes the plan for performance testing -- what we do to check that
 # atime overview and example
 
 We use atime on GitHub actions for performance testing.
+* read [Amoakohene et al, R Journal (2026)](https://rjournal.github.io/articles/RJ-2026-013/) paper for an introduction to atime.
 * the action is defined in https://github.com/Rdatatable/data.table/blob/master/.github/workflows/performance-tests.yml 
 * the test cases are in https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R 
-* read [Amoakohene et al, R Journal (2026)](https://rjournal.github.io/articles/RJ-2026-013/) paper for an introduction to atime.
 
 When you add a feature PR that can affect performance, you may want to also add a new performance test.
 In that case, we recommend using two PRs.
