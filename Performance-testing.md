@@ -6,7 +6,11 @@ We use atime on GitHub actions for performance testing.
 * the action is defined in https://github.com/Rdatatable/data.table/blob/master/.github/workflows/performance-tests.yml 
 - the test cases are in https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R 
 
-When you add a feature PR, you can either add a performance test in the same PR (in which we should see the performance improvement), or in a follow-up PR (easier to review two smaller PRs than one big PR).
+When you add a feature PR that can affect performance, you may want to also add a new performance test.
+In that case, we recommend using two PRs.
+
+* In the first PR, push the performance improvement, but not the atime test case. Put the `atime_versions()` code and result figure in a PR comment to show the performance improvement.
+* After the first PR is merged, add the test case in a second PR, with the merge commit from the first PR as a historical SHA (Fast or Fixed) of the test case.
 
 A performance test template is 
 ```r
@@ -23,7 +27,7 @@ A performance test template is
     Fast = "680b5e8e6d3f16a09dfb2f86ac7b2ce5ce70c3f1", # Merge commit of the PR (https://github.com/Rdatatable/data.table/pull/4501/commits) that fixes the issue
     # expr is the only required argument, so it should be last, so that other arguments may be easily commented.
     expr = data.table:::`[.data.table`(L, , .SD)
-)
+  )
 ```
 Note above that each SHA1 git version is specified with an argument name which will appear in the output, and a comment so we can later understand where the SHA1 came from. 
 * If there is a historical commit/PR known to have caused a regression, then use the argument names Before, Regression, Fixed. Before and Fixed should be fast and Regression should be slow.
