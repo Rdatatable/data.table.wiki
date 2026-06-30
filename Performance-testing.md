@@ -84,9 +84,11 @@ Any pull request sent from a fork can not be perfomance tested, because the Gith
 * To run all performance tests locally on your machine, use `atime::atime_pkg("path/to/data.table",".ci")` which will save result figures to the `data.table/.ci/atime` directory -- the main result figure is `tests_all_facet.png`.
 * To run a single performance test on your machine, just copy the same arguments as atime_test to atime_versions,
 ```r
+tinfo <- atime::atime_pkg_test_info("~/R/data.table")
+pkg.edit.fun <- tinfo$test.list[[1]]$pkg.edit.fun
 vinfo <- atime::atime_versions(
   pkg.path="path/to/data.table",
-  pkg.edit.fun = pkg.edit.fun, 
+  pkg.edit.fun = pkg.edit.fun,
   N = 10^seq(1, 7, by=0.5),
   setup = {
     L = as.data.table(as.character(rnorm(N, 1L, 0.5)))
