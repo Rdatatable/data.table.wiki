@@ -1,5 +1,6 @@
 ## Future talks
 
+*2026.07.08*: Benjamin Schwendinger - useR! 2026: Growable Vectors and In-Place Row Operations: A data.table Perspective - [link](https://events.digital-research.academy/event/109/contributions/398/)
 
 ---
 
