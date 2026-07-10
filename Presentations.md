@@ -4,7 +4,7 @@
 
 ## Past talks
 
-*2026.07.08*: Benjamin Schwendinger - useR! 2026: Growable Vectors and In-Place Row Operations: A data.table Perspective - [slides](https://events.digital-research.academy/event/109/contributions/398/)
+*2026.07.08*: Benjamin Schwendinger - useR! 2026: Growable Vectors and In-Place Row Operations: A data.table Perspective - [slides](https://events.digital-research.academy/event/109/contributions/398/attachments/172/381/growable_vectors_useR2026.pdf)
 
 *2025.06.27*: Toby Hocking, Time and memory efficient R programming, French [slides](https://docs.google.com/presentation/d/1Jau3OIkvq3KF6w163dwRu2l6urC2NxfdnntC1BPa9F4) for R Ladies Paris online meetup, [video](https://www.youtube.com/watch?v=OSCf0MxwQbc).
 
