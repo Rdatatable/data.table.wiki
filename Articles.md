@@ -17,9 +17,9 @@ Link | Title | Author
 [2024.06](https://joshhwuu.github.io/) | data.table for the Google Summer of Code 2024 (Joshua Wu) | Joshua Wu
 [2024.02](https://rdatatable-community.github.io/The-Raft/posts/2024-02-18-dt_particularities-toby_hocking/) | Column assignment and reference semantics in `data.table` | Toby Dylan Hocking
 [2024.02](https://anirban166.github.io/data%20table/) | NSF project activities | Anirban Chetia
-[2024.02](https://johnmackintosh.net/blog/2024-02-05-dt-programming/) | new programming with data.table | John MacKintosh
-[2024.02](https://johnmackintosh.net/blog/2024-02-03-more-dot-I/) | more .I in data.table | John MacKintosh
-[2024.01](https://johnmackintosh.net/blog/2024-01-03-dot-I/) | .I in data.table | John MacKintosh
+[2024.02](https://johnmackintosh.com/archive/dt-programming/) | new programming with data.table | John MacKintosh
+[2024.02](https://johnmackintosh.com/archive/more-dot-i/) | more .I in data.table | John MacKintosh
+[2024.01](https://johnmackintosh.com/archive/dot-i/) | .I in data.table | John MacKintosh
 [2024.01](https://tdhock.github.io/blog/2024/reshape-performance/) | Reshape performance comparison | Toby Dylan Hocking
 [2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Dylan Hocking
 [2023.12](https://www.johnmackintosh.net/blog/2023-12-22-non-equi-joins/) | non-equi joins in data.table | John MacKintosh
