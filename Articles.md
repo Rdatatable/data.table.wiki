@@ -59,7 +59,7 @@ Link | Title | Author
 [2021.05](https://eliocamp.github.io/codigo-r/en/2021/05/r-pipa-nativa/) | The new R pipe | Elio Campitelli
 [2021.04](https://predictivehacks.com/10-tips-and-tricks-for-data-scientists-vol-6/) | 10 Tips And Tricks For Data Scientists Vol.6 | George Pipis
 [2021.04](https://www.business-science.io/code-tools/2021/04/13/dtplyr-datatable-dplyr-backend.html) | Not data.table vs dplyr... data.table + dplyr! | Matt Dancho
-[2021.03](https://johnmackintosh.com/2021-03-22-some-data-table-tips/) | Some data.table tips | John MacKintosh
+[2021.03](https://johnmackintosh.com/archive/some-data-table-tips/) | Some data.table tips | John MacKintosh
 [2021.03](https://hutsons-hacks.info/data-table-everything-you-need-to-know-to-get-you-started-in-r) | Data.Table – everything you need to know to get you started in R | Gary Hutson
 [2021.02](https://www.ritchievink.com/blog/2021/02/28/i-wrote-one-of-the-fastest-dataframe-libraries/) | I wrote one of the fastest DataFrame libraries [(hacker news)](https://news.ycombinator.com/item?id=26451894) | Ritchie Vink
 [2021.02](https://themockup.blog/posts/2021-02-13-joins-vs-casewhen-speed-and-memory-tradeoffs/) | Joins vs case whens - speed and memory tradeoffs | Thomas Mock
@@ -73,7 +73,6 @@ Link | Title | Author
 [2020.11](https://scitilab.com/post_data/non_equi_joins/2020_11_17_non_equi_merge/) | non-equi merge in data.table and epidemiology | Denis Mongin
 [2020.10](https://www.infoworld.com/article/3575086/the-ultimate-r-datatable-cheat-sheet.html) | The ultimate R data.table cheat sheet | Sharon Machlis
 [2020.10](https://rfriend.tistory.com/557) | What is R data.table and Why is R data.table? (In Korean, 한국어) | HongDon Lee
-[2020.10](https://johnmackintosh.net/blog/2020-08-11-quick-hit/) | Solving small problems with data.table | John MacKintosh
 [2020.10](https://www.business-science.io/code-tools/2020/10/30/python-and-r-exploring-data.html) | Python and R – Part 1: Exploring Data with Datatable | David Lucey
 [2020.10](https://tonyelhabr.rbind.io/post/decomposition-smoothing-soccer/) | Decomposition and Smoothing with data.table, reticulate, and spatstat | Tony ElHabr
 [2020.09](https://predictivehacks.com/the-fastest-way-to-read-and-write-file-in-r/) | The Fastest Way To Read And Write Files In R | George Pipis
@@ -93,14 +92,13 @@ Link | Title | Author
 [2020.05](https://iyarlin.github.io/2020/05/26/dtplyr_benchmarks/) | dtplyr speed benchmarks | Iyar Lin
 [2020.05](https://gallery.rcpp.org//articles/creating-a-datatable-in-rcpp/) | Creating a data.table from C++ | David Zimmermann, Leonardo Silvestri, Dirk Eddelbuettel
 [2020.04](https://tdhock.github.io/blog/2020/data-manipulation/) | Data manipulation libraries: Translating between data.table, pandas, dplyr | Toby Dylan Hocking
-[2020.04](https://johnmackintosh.net/blog/2020-04-04-fast-flexible-census-tables/) | patientcounter | John MacKintosh
+[2020.04](https://johnmackintosh.com/archive/fast-flexible-census-tables/) | patientcounter | John MacKintosh
 [2020.04](https://hope-data-science.github.io/tidyft/articles/Introduction.html) | Fastest data operations with least memory in tidy syntax| Tian-Yuan Huang
 [2020.04](http://www.deeplytrivial.com/2020/04/w-is-for-write-and-read-data-fast.html) | W is for Write and Read Data – Fast | Sara Locatelli
 [2020.03](https://hope-data-science.github.io/tidyfst/articles/english_tutorial.html) | Use data.table the tidy way: An ultimate tutorial of tidyfst | Tian-Yuan Huang
 [**2020.03**](https://www.infoworld.com/article/3530348/r-datatable-symbols-and-operators-you-should-know.html) | R data.table symbols and operators you should know | Sharon Machlis
 [2020.03](https://linogaliana.netlify.app/post/datatable/datatable-nse/) | Variable name in functions, it's easy with datatable | Lino Galiana
 [2020.02](https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/) | stringsAsFactors | Kurt Hornik
-[**2020.01**](https://johnmackintosh.com/2020-01-27-flexible-datatable-functions/) | Programming with data.table | John MacKintosh
 [**2020.01**](https://towardsdatascience.com/blazing-fast-data-wrangling-with-r-data-table-de5045cc4b4d) | Blazing Fast Data Wrangling With R data.table | Thu Vu
 [2020.01](https://win-vector.com/2020/01/02/new-timings-for-a-grouped-in-place-aggregation-task/) | New Timings for a Grouped In-Place Aggregation Task | John Mount
 [2020.01](https://wetlandscapes.com/blog/a-comparison-of-r-dialects/#functional-programming-iterators-an-alternative-to-imperative-loops) | Base R, the tidyverse, and data.table: a comparison of R dialects to wrangle your data | Jason Mercer
@@ -140,7 +138,7 @@ Link | Title | Author
 [2019.07](https://cdmuir.netlify.app/post/2019-07-09-tidyverse/) | Why I like the Tidyverse | Chris Muir
 [2019.07](https://github.com/matloff/TidyverseSkeptic/tree/f7b99a0aea5770b273a3f1d9b6b4dfa500a0a917) | An opinionated view of the Tidyverse "dialect" of the R language, and its promotion by RStudio<br><sub>Circa this revision on GitHub was in effect at the time and widely shared; e.g. [HackerNews](https://news.ycombinator.com/item?id=20362626). Revision announced [2022.04](https://matloff.wordpress.com/2022/04/02/greatly-revised-edition-of-tidyverse-skeptic/).</sub> | Norm Matloff
 [**2019.06**](https://atrebas.github.io/post/2019-06-16-learning-japanese/) | Learning Japanese with data.table and ggplot2 | Atrebas
-[**2019.06**](https://www.johnmackintosh.com/2019-06-30-datatable-by-a-dummy/) | data.table by a dummy | John MacKintosh
+[**2019.06**](https://johnmackintosh.com/archive/datatable-by-a-dummy/) | data.table from scratch - a dummies guide | John MacKintosh
 [**2019.06**](http://www.win-vector.com/blog/2019/06/my-favorite-data-table-feature/) | My Favorite data.table Feature | John Mount
 [2019.06](https://r-posts.com/coke-vs-pepsi-data-table-vs-tidy-part-2/) | Coke vs. Pepsi? data.table vs. tidy? Part 2) | Beth Milhollin, Russell Zaretzki, and Audris Mockus
 [2019.06](https://edwinth.github.io/blog/flamewars/) | The Psychology of Flame Wars | Edwin Thoen
