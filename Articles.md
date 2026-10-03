@@ -22,17 +22,16 @@ Link | Title | Author
 [2024.01](https://johnmackintosh.com/archive/dot-i/) | .I in data.table | John MacKintosh
 [2024.01](https://tdhock.github.io/blog/2024/reshape-performance/) | Reshape performance comparison | Toby Dylan Hocking
 [2023.12](https://tdhock.github.io/blog/2023/df-partial-match/) | Comparing data table to frame for row subset | Toby Dylan Hocking
-[2023.12](https://www.johnmackintosh.net/blog/2023-12-22-non-equi-joins/) | non-equi joins in data.table | John MacKintosh
+[2023.12](https://johnmackintosh.com/archive/non-equi-joins/) | non-equi joins in data.table | John MacKintosh
 [2023.11](https://onlinelibrary.wiley.com/doi/full/10.1111/test.12361) | Some pedagogical elements of computer programming for data science: A comparison of three approaches to teaching the R language | [David Shilane](https://onlinelibrary.wiley.com/authored-by/Shilane/David), [Nicole Di Crecchio](https://onlinelibrary.wiley.com/authored-by/Di+Crecchio/Nicole), [Nicole L. Lorenzetti](https://onlinelibrary.wiley.com/authored-by/Lorenzetti/Nicole+L.)
 [2023.11](https://tdhock.github.io/blog/2023/dt-cran-diffs/)| data.table CRAN diffs: Verifying consistency between CRAN and github | Toby Dylan Hocking
 [2023.10](https://tdhock.github.io/blog/2023/dt-atime-figures/)| data.table asymptotic timings| Toby Dylan Hocking
 [2023.03](https://ieeexplore.ieee.org/document/10099092) | A Coding Translation to Increase the Efficiency of Programmatic Data Analyses | David Shilane
-[2023.02](https://www.johnmackintosh.net/blog/2023-02-20-tidydt-pivot/) | Pivoting data in R with tidyr and data.table | John MacKintosh
 [2022.11](https://www.tidyverse.org/blog/2022/11/dplyr-1-1-0-is-coming-soon/) | dplyr 1.1.0 is coming soon | Davis Vaughan
 [2022.11](https://redwallanalytics.com/2022/11/27/setting-up-and-exploring-a-larger-than-memory-arrow-table/) | Handling larger than memory data with {arrow} and {duckdb} | David Lucey
 [2022.11](https://tdhock.github.io/blog/2022/release-history/) | R Package Release History: Extracting and plotting data from CRAN web site| Toby Dylan Hocking
 [2022.10](https://blog.rwhitedwarf.com/post/comparison_dplyr_vs_base_r/) | Efficiency comparison of dplyr and tidyr functions vs base R | Manuel Teodoro Tenango
-[2022.08](https://www.johnmackintosh.net/blog/2022-08-30-lapply/) | modifying columns in datatable with lapply | John MacKintosh
+[2022.08](https://johnmackintosh.com/archive/lapply/) | modifying columns in datatable with lapply | John MacKintosh
 [2022.08](https://www.rdatagen.net/post/2022-08-09-simulating-data-from-a-non-linear-function-by-specifying-some-points-on-the-curve/) | Simulating data from a non-linear function by specifying a handful of points | Keith Goldfeld
 [2022.06](https://tshafer.com/blog/2022/06/timing-data-table-ops) | Timing data.table Operations | Thomas Shafer
 [2022.06](https://tshafer.com/blog/2022/06/shuffling-columns-data-table) | Shuffling Columns With data.table | Thomas Shafer
@@ -44,13 +43,12 @@ Link | Title | Author
 [2021.12](https://nhsrcommunity.com/blog/optimising-dplyr/) | Optimising dplyr | Tom Jemmett
 [2021.11](https://blog.rmhogervorst.nl/blog/2021/11/08/should-i-move-to-a-database/) | Should I Move to a Database? | Roel M. Hogervorst
 [2021.10](https://medium.datadriveninvestor.com/most-starred-and-forked-github-repos-for-r-in-data-science-fb87a54d2a6a) | Most Starred and Forked GitHub Repos for Data Science and R | Kenneth Leung
-[2021.10](https://www.johnmackintosh.net/blog/2021-10-05-fwf/) | fwf without the faff | John MacKintosh
+[2021.10](https://johnmackintosh.com/archive/fwf/) | fwf without the faff | John MacKintosh
 [2021.10](https://www.jhelvy.com/posts/2021-10-19-monte-carlo-bridge-game/) | Simulating the Squid Game bridge scene in R | John Paul Helveston
-[2021.09](https://johnmackintosh.net/blog/2021-09-17-hotel-occupancy/) | Calculating hotel occupancy with R | John MacKintosh
+[2021.09](https://johnmackintosh.com/archive/hotel-occupancy/) | Calculating hotel occupancy with R | John MacKintosh
 [2021.08](https://redwallanalytics.com/2021/08/29/exploring-stock-market-listing-mortality-since-1986/) | Exploring Stock Market Listing Mortality since 1986 | David Lucey
 [2021.08](https://sebkrantz.github.io/Rblog/2021/08/13/fastverse/) | Introducing the fastverse: An Extensible Suite of High-Performance and Low-Dependency Packages for Statistical Computing and Data Manipulation | Sebastian Krantz
-[2021.08](https://johnmackintosh.net/blog/2021-08-12-well-well-well-my-excel/) | Well Well Well My Excel | John MacKintosh
-[2021.08](https://johnmackintosh.net/blog/2021-08-09-code-redux-with-dplyr-and-datatable/) | Cutting down code in dplyr and data.table | John MacKintosh
+[2021.08](https://johnmackintosh.com/archive/import-from-excel/) | Well Well Well My Excel | John MacKintosh
 [2021.08](https://www.inwt-statistics.com/read-blog/code-performance-in-r-working-with-large-datasets.html) | Code performance in R: Working with large datasets | Mira Céline Klein
 [2021.07](https://novyden.blogspot.com/2021/07/time-travel-with-py-datatable-10.html) | Time Travel with py datatable 1.0 | Gregory Kanevsky
 [2021.06](https://hutsons-hacks.info/dtplyr-easier-data-table-for-dplyr-users) | DTPlyr – easier data.table for DPLYR users | Gary Hutson
