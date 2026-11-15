@@ -4,6 +4,8 @@
 
 ## Past talks
 
+*2026.11.15*: Toby Hocking - R data.table community and testing [slides](https://docs.google.com/presentation/d/1LB469Rp8N8cwIipQlw3SfUBMUzVQR46Gg2mq5rgUFBg)
+
 *2026.11.15*: Jan Gorecki - 20 Years of data.table: Rolling functions - advanced - [slides](https://jangorecki.gitlab.io/r-talks/2026-11-15_20-Years-of-data.table/2026-11-15_20-Years-of-data.table-rolling.html)
 
 *2026.07.08*: Benjamin Schwendinger - useR! 2026: Growable Vectors and In-Place Row Operations: A data.table Perspective - [slides](https://events.digital-research.academy/event/109/contributions/398/attachments/172/381/growable_vectors_useR2026.pdf)
