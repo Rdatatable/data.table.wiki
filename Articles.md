@@ -4,6 +4,7 @@ These articles either focus on data.table (**bold**) or mention/use it (perhaps 
 
 Link | Title | Author
 ---- | ----- | ------
+[2026.12](https://atrebas.github.io/post/2026-12-05-datatable-i-still-love-you/) | data.table, I still love you | Atrebas
 [2025.09](https://book.utilitr.org/03_Fiches_thematiques/Fiche_datatable.html) | Manipuler des données avec data.table | [Pierre-Yves Berrard, Lino Galiana et Olivier Meslin](https://book.utilitr.org/01_R_Insee/presentation_utilitr.html#contributeurs-du-projet)
 [2025.05](https://arelbundock.com/posts/dt_tb_df/index.html) | Syntax conversion: data.table vs. base vs. dplyr | [Vincent Arel-Bundock](https://github.com/vincentarelbundock)
 [2024.11](https://stata2r.github.io/data_table/) | Data wrangling with data.table | Stata2R: [Kyle Butts](https://github.com/kylebutts), [Nick Huntington-Klein](https://github.com/NickCH-K), and [Grant McDermott](https://github.com/grantmcdermott)
